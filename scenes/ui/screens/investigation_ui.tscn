@@ -4,19 +4,58 @@
 [ext_resource type="FontFile" uid="uid://d1au1rdbdrl5o" path="res://assets/fonts/articles_5/CormorantGaramond-VariableFont_wght.ttf" id="2_he6iw"]
 [ext_resource type="FontFile" uid="uid://ci5xe0ac5gp6q" path="res://assets/fonts/articles_2/NotoSerif-VariableFont_wdth,wght.ttf" id="3_oturi"]
 [ext_resource type="Texture2D" uid="uid://ctb2qsh27c0ho" path="res://assets/icons/Loupe.png" id="4_42qvo"]
+[ext_resource type="Texture2D" uid="uid://dkliipjfospux" path="res://assets/textures/ui/skibidiloading.png" id="5_he6iw"]
+[ext_resource type="Script" uid="uid://mjbooyfv7044" path="res://scenes/ui/screens/rotating_item.gd" id="6_rtspn"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
 bg_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_duko6"]
+bg_color = Color(0.23753911, 0.23753914, 0.23753902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oturi"]
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.80784315)
+corner_radius_top_left = 124
+corner_radius_top_right = 124
+corner_radius_bottom_right = 124
+corner_radius_bottom_left = 124
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t7725"]
+bg_color = Color(0.099985994, 0.099985994, 0.09998598, 0.80784315)
+corner_radius_top_left = 124
+corner_radius_top_right = 124
+corner_radius_bottom_right = 124
+corner_radius_bottom_left = 124
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bjdpk"]
+bg_color = Color(0.1254902, 0.1254902, 0.1254902, 0.41568628)
+corner_radius_top_left = 124
+corner_radius_top_right = 124
+corner_radius_bottom_right = 124
+corner_radius_bottom_left = 124
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_42qvo"]
+content_margin_left = 13.0
+bg_color = Color(0.2665752, 0.26657522, 0.26657507, 1)
+corner_radius_top_left = 124
+corner_radius_top_right = 124
+corner_radius_bottom_right = 124
+corner_radius_bottom_left = 124
+
 [sub_resource type="LabelSettings" id="LabelSettings_sdpoi"]
 font = ExtResource("2_he6iw")
 font_size = 90
-font_color = Color(0.26293245, 0.26293245, 0.26293245, 1)
+font_color = Color(0.8745098, 0.09019608, 0.047058824, 1)
 outline_size = 6
 outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
+content_margin_left = 5.0
 bg_color = Color(0.58103293, 0.581033, 0.58103275, 1)
+corner_radius_top_left = 124
+corner_radius_top_right = 124
+corner_radius_bottom_right = 124
+corner_radius_bottom_left = 124
 expand_margin_left = 6.0
 expand_margin_right = 6.0
 
@@ -24,6 +63,52 @@ expand_margin_right = 6.0
 default_font = ExtResource("2_he6iw")
 default_font_size = 24
 LinkButton/colors/font_color = Color(0.00036868156, 0.22950602, 0.7526127, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sqera"]
+bg_color = Color(0.6830772, 0.6830774, 0.6830771, 1)
+expand_margin_top = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ma2tj"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.35309732, 0.60479313, 0.33713707, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k8fqt"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.28292447, 0.49560755, 0.26979813, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ujwo"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.28292447, 0.49560755, 0.26979813, 1)
+corner_radius_top_left = 20
+corner_radius_bottom_left = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6g76j"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.71431583, 0.31346714, 0.24359882, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g07ip"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.6147912, 0.25919658, 0.19697633, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5gdv"]
+content_margin_left = 10.0
+content_margin_right = 10.0
+bg_color = Color(0.6147912, 0.25919658, 0.19697633, 1)
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
 
 [node name="InvestigationUI" type="CanvasLayer" unique_id=1669939648]
 script = ExtResource("1_s44ce")
@@ -36,8 +121,118 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_sdpoi")
 
+[node name="VBoxContainer" type="VBoxContainer" parent="BGPanel" unique_id=874925359]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBarPanel" type="Panel" parent="BGPanel/VBoxContainer" unique_id=859124515]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_duko6")
+
+[node name="MarginContainer" type="MarginContainer" parent="BGPanel/VBoxContainer/TopBarPanel" unique_id=1731150380]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BGPanel/VBoxContainer/TopBarPanel/MarginContainer" unique_id=834898023]
+layout_mode = 2
+
+[node name="UndoButton" type="Button" parent="BGPanel/VBoxContainer/TopBarPanel/MarginContainer/HBoxContainer" unique_id=693483879]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(54, 0)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_oturi")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_t7725")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_bjdpk")
+disabled = true
+text = "<-"
+
+[node name="TopSearchBarLineEdit" type="LineEdit" parent="BGPanel/VBoxContainer/TopBarPanel/MarginContainer/HBoxContainer" unique_id=1824306019]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/read_only = SubResource("StyleBoxFlat_42qvo")
+placeholder_text = "INVESTIGATION_SEARCH"
+editable = false
+
+[node name="ReasearchContainer" type="VBoxContainer" parent="BGPanel/VBoxContainer" unique_id=1273899096]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GoogoleContainer" type="MarginContainer" parent="BGPanel/VBoxContainer/ReasearchContainer" unique_id=1478661428]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 24
+metadata/_edit_use_anchors_ = true
+
+[node name="MainContainer" type="VBoxContainer" parent="BGPanel/VBoxContainer/ReasearchContainer/GoogoleContainer" unique_id=682238282]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="TitleLabel" type="Label" parent="BGPanel/VBoxContainer/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=507257559]
+layout_mode = 2
+text = "GOOGOLE"
+label_settings = SubResource("LabelSettings_sdpoi")
+
+[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/VBoxContainer/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=1738597991]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_oturi")
+theme_override_styles/normal = SubResource("StyleBoxFlat_m8dyk")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_m8dyk")
+placeholder_text = "INVESTIGATION_SEARCH"
+editable = false
+right_icon = ExtResource("4_42qvo")
+icon_expand_mode = 2
+right_icon_scale = 0.65
+
+[node name="MarginContainer" type="MarginContainer" parent="BGPanel/VBoxContainer/ReasearchContainer" unique_id=1224382496]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 28
+
+[node name="SearchScrollContainer" type="ScrollContainer" parent="BGPanel/VBoxContainer/ReasearchContainer/MarginContainer" unique_id=1681618548]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ArticlesVBoxContainer" type="VBoxContainer" parent="BGPanel/VBoxContainer/ReasearchContainer/MarginContainer/SearchScrollContainer" unique_id=1856352303]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ArticleContainer" type="MarginContainer" parent="BGPanel/VBoxContainer" unique_id=2038835399]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
 [node name="GoogoleContainer" type="MarginContainer" parent="BGPanel" unique_id=1482406958]
 unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.33455345
@@ -81,74 +276,79 @@ layout_mode = 2
 theme = SubResource("Theme_s44ce")
 theme_override_constants/separation = 6
 
-[node name="ReasearchContainer" type="VBoxContainer" parent="BGPanel" unique_id=1273899096]
+[node name="LoadingPanel" type="Panel" parent="BGPanel" unique_id=2097306701]
 unique_name_in_owner = true
 visible = false
+z_index = 1000
+layout_mode = 0
+offset_top = 68.0
+offset_right = 1366.0
+offset_bottom = 758.0
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_sqera")
+script = ExtResource("6_rtspn")
+
+[node name="LoadingCircleTextureRect" type="TextureRect" parent="BGPanel/LoadingPanel" unique_id=654163387]
+unique_name_in_owner = true
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("5_he6iw")
+stretch_mode = 5
 
-[node name="GoogoleContainer" type="MarginContainer" parent="BGPanel/ReasearchContainer" unique_id=1478661428]
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-theme_override_constants/margin_left = 22
-theme_override_constants/margin_top = 24
+[node name="LoadingTimer" type="Timer" parent="BGPanel/LoadingPanel" unique_id=155540850]
+unique_name_in_owner = true
+wait_time = 0.8
+one_shot = true
+
+[node name="ArticleButtons" type="HBoxContainer" parent="." unique_id=189689230]
+unique_name_in_owner = true
+visible = false
+z_index = 100
+anchors_preset = -1
+anchor_top = 0.8852243
+anchor_right = 1.0
+anchor_bottom = 0.969657
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+size_flags_vertical = 8
+alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="MainContainer" type="VBoxContainer" parent="BGPanel/ReasearchContainer/GoogoleContainer" unique_id=682238282]
+[node name="ValidateButton" type="Button" parent="ArticleButtons" unique_id=1213672380]
+custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_ma2tj")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_k8fqt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_7ujwo")
+text = "INVESTIGATION_VALIDATE"
 
-[node name="TitleLabel" type="Label" parent="BGPanel/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=507257559]
+[node name="IgnoreButton" type="Button" parent="ArticleButtons" unique_id=4945663]
+custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
-text = "GOOGOLE"
-label_settings = SubResource("LabelSettings_sdpoi")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_6g76j")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_g07ip")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v5gdv")
+text = "INVESTIGATION_IGNORE"
 
-[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=1738597991]
-unique_name_in_owner = true
-layout_mode = 2
-theme_override_fonts/font = ExtResource("3_oturi")
-theme_override_styles/normal = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/focus = SubResource("StyleBoxFlat_m8dyk")
-placeholder_text = "INVESTIGATION_SEARCH"
-editable = false
-right_icon = ExtResource("4_42qvo")
-icon_expand_mode = 2
-right_icon_scale = 0.65
-
-[node name="MarginContainer" type="MarginContainer" parent="BGPanel/ReasearchContainer" unique_id=1224382496]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/margin_left = 28
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 28
-
-[node name="SearchScrollContainer" type="ScrollContainer" parent="BGPanel/ReasearchContainer/MarginContainer" unique_id=1681618548]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="ArticlesVBoxContainer" type="VBoxContainer" parent="BGPanel/ReasearchContainer/MarginContainer/SearchScrollContainer" unique_id=1856352303]
-unique_name_in_owner = true
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="ArticleContainer" type="MarginContainer" parent="BGPanel" unique_id=2038835399]
-unique_name_in_owner = true
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
+[connection signal="pressed" from="BGPanel/VBoxContainer/TopBarPanel/MarginContainer/HBoxContainer/UndoButton" to="." method="_on_undo_button_pressed"]
+[connection signal="visibility_changed" from="BGPanel/LoadingPanel" to="BGPanel/LoadingPanel" method="_on_visibility_changed"]
+[connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel" method="_on_loading_timer_timeout"]
+[connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel/LoadingCircleTextureRect" method="_on_loading_timer_timeout"]
+[connection signal="pressed" from="ArticleButtons/ValidateButton" to="." method="_on_validate_button_pressed"]
+[connection signal="pressed" from="ArticleButtons/IgnoreButton" to="." method="_on_ignore_button_pressed"]

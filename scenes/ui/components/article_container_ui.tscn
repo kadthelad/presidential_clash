@@ -40,12 +40,13 @@ label_settings = SubResource("LabelSettings_2crn3")
 [node name="TitleLinkButton" type="LinkButton" parent="." unique_id=743408394]
 unique_name_in_owner = true
 layout_mode = 2
+theme_override_colors/font_color = Color(0.11827075, 0.42343658, 0.8681139, 1)
 text = "ARTICLE_TITLE"
 
 [node name="SubtitleLabel" type="RichTextLabel" parent="." unique_id=99451650]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(284, 100)
 layout_mode = 2
-theme_override_colors/default_color = Color(0.7121294, 0.7121294, 0.71212935, 1)
+theme_override_colors/default_color = Color(0.47397572, 0.47397572, 0.47397572, 1)
 theme_override_font_sizes/normal_font_size = 18
 text = "article_subtitle"
