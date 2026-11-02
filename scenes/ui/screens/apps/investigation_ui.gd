@@ -1,4 +1,5 @@
-extends CanvasLayer
+class_name InvestigationUI
+extends App
 
 var article_container_ui_scene := preload("uid://dcfc3xa8cwbil")
 var article_content_container_ui_scene := preload("uid://dt6cnth0hibtc")

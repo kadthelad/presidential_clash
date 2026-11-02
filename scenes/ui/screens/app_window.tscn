@@ -1,11 +1,18 @@
 [gd_scene format=3 uid="uid://dkdaqfcpsrtb4"]
 
+[ext_resource type="Script" uid="uid://ef4p563v427a" path="res://scenes/ui/screens/app_window.gd" id="1_on17c"]
+
 [node name="AppWindow" type="PanelContainer" unique_id=2049608147]
+custom_minimum_size = Vector2(900, 500)
+custom_maximum_size = Vector2(900, 500)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_on17c")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=760475029]
 layout_mode = 2
@@ -32,7 +39,7 @@ size_flags_vertical = 0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 text = "X"
 
-[node name="Content" type="Control" parent="VBoxContainer" unique_id=175245634]
+[node name="Content" type="Control" parent="VBoxContainer" unique_id=2047700566]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3

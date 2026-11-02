@@ -1,10 +1,9 @@
 class_name SettingsUI
-extends CanvasLayer
+extends App
 
 # Autres
 @onready var save_cooldown_timer: Timer = %SaveCooldownTimer ## Cooldown pour sauvegarder
 @onready var status_label: Label = %StatusLabel ## Status de sauvegarde des paramètres
-@onready var main_margin_container: MarginContainer = %MainMarginContainer
 
 # Controls pour les paramètres
 @onready var principal_h_slider: HSlider = %PrincipalHSlider
@@ -42,8 +41,8 @@ const RESOLUTIONS: Array[String] = [
 
 # Script
 func _ready() -> void:
-	main_margin_container.scale = Vector2.ZERO
-	UiAnimationHandler.animate_pop(main_margin_container)
+	scale = Vector2.ZERO
+	UiAnimationHandler.animate_pop(self)
 	for res: String in RESOLUTIONS:
 		resolution_option_button.add_item(res)
 	
@@ -125,7 +124,7 @@ func _on_save_cooldown_timer_timeout() -> void:
 
 func _on_back_button_pressed() -> void:
 	save_settings()
-	await UiAnimationHandler.animate_shrink(main_margin_container)
+	await UiAnimationHandler.animate_shrink(self)
 	queue_free()
 
 func _on_reset_button_pressed() -> void:

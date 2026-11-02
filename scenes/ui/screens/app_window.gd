@@ -8,10 +8,9 @@ extends PanelContainer
 
 var app: App
 
-func setup(app_scene: PackedScene) -> void:
-	app = app_scene.instantiate() as App
+func setup(i_app: App) -> void:
+	app = i_app
 	content.add_child(app)
-	app.set_anchors_preset(Control.PRESET_FULL_RECT)
 	title_label.text = app.app_name
 	app.on_open()
 
