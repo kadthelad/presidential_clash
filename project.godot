@@ -19,7 +19,8 @@ config/icon="res://assets/icons/icon.svg"
 
 GameGlobal="*uid://dy201lhe8ndd5"
 UiAnimationHandler="*uid://ddqrdjtnx86gw"
-DialogManager="*uid://cqckxu8drhheh"
+DialogueManager="*uid://c3rodes2l3gxb"
+Debat="*uid://bhxmijhrhysg2"
 
 [display]
 
@@ -27,6 +28,10 @@ window/size/viewport_width=1366
 window/size/viewport_height=758
 window/stretch/mode="viewport"
 window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
 
 [file_customization]
 
@@ -60,6 +65,7 @@ game_skip_text={
 [internationalization]
 
 locale/translations=PackedStringArray("res://localization/translations.fr.translation", "res://localization/translations.en.translation")
+locale/translations_pot_files=PackedStringArray("res://dialogues/example.dialogue", "res://dialogues/debat_lea_fontaine.dialogue")
 
 [physics]
 
