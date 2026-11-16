@@ -28,3 +28,15 @@ texture = ExtResource("1_67ws2")
 sprite_frames = SubResource("SpriteFrames_sdpoi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1699914031]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=46604853]
+
+[node name="PopupControl" type="Control" parent="CanvasLayer" unique_id=184874986]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
