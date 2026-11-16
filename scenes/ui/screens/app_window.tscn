@@ -1,37 +1,48 @@
 [gd_scene format=3 uid="uid://dkdaqfcpsrtb4"]
 
 [ext_resource type="Script" uid="uid://ef4p563v427a" path="res://scenes/ui/screens/app_window.gd" id="1_on17c"]
+[ext_resource type="Script" uid="uid://b381qktupt4je" path="res://scenes/ui/screens/resize_panel.gd" id="2_5ymc0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uaxhw"]
+bg_color = Color(0.11119685, 0.11119685, 0.11119678, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ymc0"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [node name="AppWindow" type="PanelContainer" unique_id=2049608147]
-custom_minimum_size = Vector2(900, 500)
-custom_maximum_size = Vector2(900, 500)
+custom_minimum_size = Vector2(500, 400)
+custom_maximum_size = Vector2(1500, 750)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = -466.0
+offset_bottom = -258.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_uaxhw")
 script = ExtResource("1_on17c")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=760475029]
 layout_mode = 2
 
-[node name="TitleBar" type="HBoxContainer" parent="VBoxContainer" unique_id=1763896445]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer" unique_id=827230440]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 3
+
+[node name="TitleBar" type="HBoxContainer" parent="VBoxContainer/MarginContainer" unique_id=1763896445]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 0
 
-[node name="TitleLabel" type="Label" parent="VBoxContainer/TitleBar" unique_id=209323699]
+[node name="TitleLabel" type="Label" parent="VBoxContainer/MarginContainer/TitleBar" unique_id=209323699]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="ReduceButton" type="Button" parent="VBoxContainer/TitleBar" unique_id=1079012049]
-unique_name_in_owner = true
-layout_mode = 2
-text = "_"
-
-[node name="CloseButton" type="Button" parent="VBoxContainer/TitleBar" unique_id=5545763]
+[node name="CloseButton" type="Button" parent="VBoxContainer/MarginContainer/TitleBar" unique_id=5545763]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 8
@@ -43,3 +54,12 @@ text = "X"
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="ResizePanel" type="Panel" parent="." unique_id=2029327480]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_5ymc0")
+script = ExtResource("2_5ymc0")

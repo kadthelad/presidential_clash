@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://75npw6wev3n2"]
+
+[ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="1_67ws2"]
+[ext_resource type="Script" uid="uid://bvqn8bgdtbfh7" path="res://scenes/world/environment/debat_scene_2d.gd" id="1_es6yg"]
+[ext_resource type="PackedScene" uid="uid://b05wsuskxiwqi" path="res://scenes/ui/screens/dialog_ui.tscn" id="2_psnxp"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sdpoi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_67ws2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="DebatScene2D" type="Node2D" unique_id=1513089126]
+script = ExtResource("1_es6yg")
+
+[node name="BGSprite2D" type="Sprite2D" parent="." unique_id=1539575142]
+scale = Vector2(11.71875, 6.421875)
+texture = ExtResource("1_67ws2")
+
+[node name="DialogUI" parent="." unique_id=1508286384 instance=ExtResource("2_psnxp")]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1402811176]
+sprite_frames = SubResource("SpriteFrames_sdpoi")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1699914031]

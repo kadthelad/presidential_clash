@@ -1,5 +1,5 @@
 class_name ArticleContainerUI
-extends VBoxContainer
+extends Panel
 
 @onready var logo_texture_rect: TextureRect = %LogoTextureRect
 @onready var media_name_label: Label = %MediaNameLabel

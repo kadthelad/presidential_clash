@@ -1,5 +1,6 @@
 # Debat
 extends Node
 
-var credibilite:=100
+var credibility:=100
 var viewers:=0
+var bullet_hints: Array[Article]

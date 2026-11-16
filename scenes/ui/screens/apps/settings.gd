@@ -41,8 +41,6 @@ const RESOLUTIONS: Array[String] = [
 
 # Script
 func _ready() -> void:
-	scale = Vector2.ZERO
-	UiAnimationHandler.animate_pop(self)
 	for res: String in RESOLUTIONS:
 		resolution_option_button.add_item(res)
 	
@@ -124,7 +122,6 @@ func _on_save_cooldown_timer_timeout() -> void:
 
 func _on_back_button_pressed() -> void:
 	save_settings()
-	await UiAnimationHandler.animate_shrink(self)
 	queue_free()
 
 func _on_reset_button_pressed() -> void:
