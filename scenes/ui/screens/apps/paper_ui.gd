@@ -1,6 +1,9 @@
+class_name Paper
 extends Button
 
-
+var paper_name: String:
+	set(value):
+		text = value
 
 func _on_mouse_entered() -> void:
 	var tween := create_tween()

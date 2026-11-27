@@ -14,7 +14,7 @@ func _process(delta: float) -> void:
 
 func _on_loading_timer_timeout() -> void:
 	loading_circle_texture_rect.rotation_degrees = 0
-	loading_timer.wait_time = randf_range(0.3, 0.8)
+	loading_timer.wait_time = randf_range(0.2, 0.5)
 	hide()
 
 func _on_visibility_changed() -> void:
