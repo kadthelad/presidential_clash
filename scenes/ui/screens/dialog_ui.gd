@@ -8,6 +8,8 @@ const FLECHE := "⪢"
 @export var auto_start: bool = false
 @export var next_action: StringName = &"game_pass_text"
 @export var skip_action: StringName = &"game_skip_text"
+@onready var dialog_history_panel: Panel = %DialogHistoryPanel
+@onready var v_box_history_container: VBoxContainer = %VBoxHistoryContainer
 
 ## Maps a response's "color" tag (ex. [#color=attack]) to the color its button gets.
 @export var response_colors: Dictionary[String, Color] = {
@@ -29,6 +31,11 @@ var dialogue_line: DialogueLine:
 	set(value):
 		if value:
 			dialogue_line = value
+			
+			var line: HistoryDialogLineUI = preload("uid://dj5sw4mp40pav").instantiate()
+			line.setup(dialogue_line.character, dialogue_line.text)
+			v_box_history_container.add_child(line)
+			
 			apply_dialogue_line()
 		else: # Dialog fini
 			hide()

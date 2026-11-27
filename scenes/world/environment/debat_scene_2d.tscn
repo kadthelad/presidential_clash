@@ -23,6 +23,7 @@ scale = Vector2(11.71875, 6.421875)
 texture = ExtResource("1_67ws2")
 
 [node name="DialogUI" parent="." unique_id=1508286384 instance=ExtResource("2_psnxp")]
+unique_name_in_owner = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1402811176]
 sprite_frames = SubResource("SpriteFrames_sdpoi")
