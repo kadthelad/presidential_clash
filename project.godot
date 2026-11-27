@@ -26,8 +26,7 @@ Debat="*uid://bhxmijhrhysg2"
 
 window/size/viewport_width=1366
 window/size/viewport_height=758
-window/stretch/mode="viewport"
-window/stretch/aspect="expand"
+window/stretch/mode="canvas_items"
 
 [editor_plugins]
 

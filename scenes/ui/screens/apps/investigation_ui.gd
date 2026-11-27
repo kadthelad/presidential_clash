@@ -137,7 +137,9 @@ func _on_undo_button_pressed() -> void:
 
 func _on_validate_button_pressed() -> void:
 	if current_article.is_good_article:
-		Debat.bullet_hints.append(current_article)
+		if (!Debat.bullet_hints.has(current_article)):
+			Debat.bullet_hints.append(current_article)
+		_on_undo_button_pressed()
 	else:
 		print("bad boy")
 
@@ -146,10 +148,6 @@ func _on_ignore_button_pressed() -> void:
 		print("good boy")
 	else:
 		print("bad boy")
-
-
-func _on_folder_button_pressed() -> void:
-	pass # Replace with function body.
 
 
 func _on_verify_button_pressed() -> void:
