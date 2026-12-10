@@ -1,0 +1,165 @@
+[gd_resource type="Resource" script_class="DialogueResource" format=3]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_2v1fo"]
+
+[resource]
+script = ExtResource("1_2v1fo")
+using_states = PackedStringArray()
+cues = {
+"start": "1"
+}
+character_names = PackedStringArray("kadir", "ayoub", "yanis")
+first_cue = "0"
+lines = {
+"0": {
+&"id": "0",
+&"next_id": "1",
+&"type": "cue"
+},
+"1": {
+&"character": "kadir",
+&"id": "1",
+&"next_id": "2",
+&"static_id": "",
+&"text": "Bonjour, ayourt, j'aime ayourt.",
+&"type": "dialogue"
+},
+"10": {
+&"character": "kadir",
+&"id": "10",
+&"next_id": "11",
+&"static_id": "",
+&"text": "J'attaque !",
+&"type": "dialogue"
+},
+"11": {
+&"id": "11",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"12": {
+&"id": "12",
+&"next_id": "13",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Montrer une preuve",
+&"type": "response"
+},
+"13": {
+&"character": "kadir",
+&"id": "13",
+&"next_id": "14",
+&"static_id": "",
+&"text": "Je pare le coup.",
+&"type": "dialogue"
+},
+"14": {
+&"id": "14",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"15": {
+&"id": "15",
+&"next_id": "16",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"16": {
+&"character": "kadir",
+&"id": "16",
+&"next_id": "17",
+&"static_id": "",
+&"text": "Je prends la fuite !",
+&"type": "dialogue"
+},
+"17": {
+&"id": "17",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"18": {
+&"id": "18",
+&"next_id": "19",
+&"type": ""
+},
+"19": {
+&"id": "19",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"2": {
+&"character": "ayoub",
+&"id": "2",
+&"next_id": "3",
+&"static_id": "",
+&"text": "eurw eurw eurw j'aime les eurw.",
+&"type": "dialogue"
+},
+"3": {
+&"character": "yanis",
+&"id": "3",
+&"next_id": "4",
+&"static_id": "",
+&"text": "soniiiiccccccc!!!!!",
+&"type": "dialogue"
+},
+"4": {
+&"character": "ayoub",
+&"id": "4",
+&"next_id": "5",
+&"static_id": "",
+&"text": "Tu es sûr de toi ?",
+&"type": "dialogue"
+},
+"5": {
+&"character": "ayoub",
+&"id": "5",
+&"next_id": "6",
+&"static_id": "",
+&"text": "Il te reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"6": {
+&"id": "6",
+&"next_id": "7",
+&"responses": PackedStringArray("6", "9", "12", "15"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Contre attaque 1",
+&"type": "response"
+},
+"7": {
+&"character": "kadir",
+&"id": "7",
+&"next_id": "8",
+&"static_id": "",
+&"text": "J'attaque !",
+&"type": "dialogue"
+},
+"8": {
+&"id": "8",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"9": {
+&"id": "9",
+&"next_id": "10",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Contre attaque 2",
+&"type": "response"
+}
+}
+metadata/dialogue_manager_version = "4.1.0"

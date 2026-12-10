@@ -1,0 +1,4226 @@
+[gd_resource type="Resource" script_class="DialogueResource" format=3]
+
+[ext_resource type="Script" uid="uid://dbs4435dsf3ry" path="res://addons/dialogue_manager/dialogue_resource.gd" id="1_t3wp6"]
+
+[resource]
+script = ExtResource("1_t3wp6")
+using_states = PackedStringArray()
+cues = {
+"conclusion": "635",
+"fin_phase1": "206",
+"fin_phase2": "352",
+"fin_phase3": "492",
+"p1_e1": "39",
+"p1_e1_choix": "44",
+"p1_e2": "72",
+"p1_e2_choix": "76",
+"p1_e3": "106",
+"p1_e3_choix": "110",
+"p1_e4": "140",
+"p1_e4_choix": "145",
+"p1_e5": "174",
+"p1_e5_choix": "178",
+"p2_e1": "221",
+"p2_e1_choix": "225",
+"p2_e2": "254",
+"p2_e2_choix": "258",
+"p2_e3": "285",
+"p2_e3_choix": "289",
+"p2_e4": "319",
+"p2_e4_choix": "323",
+"p3_e1": "367",
+"p3_e1_choix": "371",
+"p3_e2": "398",
+"p3_e2_choix": "402",
+"p3_e3": "429",
+"p3_e3_choix": "433",
+"p3_e4": "463",
+"p3_e4_choix": "467",
+"p4_e1": "507",
+"p4_e1_choix": "511",
+"p4_e2": "537",
+"p4_e2_choix": "541",
+"p4_e3": "569",
+"p4_e3_choix": "573",
+"p4_e4": "600",
+"p4_e4_choix": "604",
+"phase1": "33",
+"phase2": "215",
+"phase3": "361",
+"phase4": "501",
+"start": "19"
+}
+character_names = PackedStringArray("Joueur", "Léa")
+first_cue = "18"
+lines = {
+"100": {
+&"character": "Léa",
+&"id": "100",
+&"next_id": "101",
+&"static_id": "",
+&"text": "Voilà, 200 000 emplois garantis ! Personne ne peut dire le contraire.",
+&"type": "dialogue"
+},
+"101": {
+&"character": "Joueur",
+&"id": "101",
+&"next_id": "102",
+&"static_id": "",
+&"text": "(Ce n'est pas ce que dit le rapport. J'ai de quoi la corriger.)",
+&"type": "dialogue"
+},
+"102": {
+&"id": "102",
+&"is_snippet": false,
+&"next_id": "76",
+&"next_id_after": "",
+&"type": "goto"
+},
+"104": {
+&"id": "104",
+&"next_id": "105",
+&"type": ""
+},
+"105": {
+&"id": "105",
+&"next_id": "106",
+&"type": "cue"
+},
+"106": {
+&"character": "Léa",
+&"id": "106",
+&"next_id": "107",
+&"static_id": "",
+&"text": "Bon, en tout cas, les énergies renouvelables, elles recrutent déjà aujourd'hui. Ça, c'est concret.",
+&"type": "dialogue"
+},
+"107": {
+&"id": "107",
+&"is_snippet": false,
+&"next_id": "110",
+&"next_id_after": "",
+&"type": "goto"
+},
+"108": {
+&"id": "108",
+&"next_id": "109",
+&"type": ""
+},
+"109": {
+&"id": "109",
+&"next_id": "110",
+&"type": "cue"
+},
+"110": {
+&"character": "Joueur",
+&"id": "110",
+&"next_id": "111",
+&"static_id": "",
+&"text": "Les renouvelables recrutent...",
+&"type": "dialogue"
+},
+"111": {
+&"character": "Joueur",
+&"id": "111",
+&"next_id": "113",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"112": {
+&"id": "112",
+&"next_id": "113",
+&"type": ""
+},
+"113": {
+&"id": "113",
+&"next_id": "114",
+&"responses": PackedStringArray("113", "119", "125", "132"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Des emplois précaires !",
+&"type": "response"
+},
+"114": {
+&"character": "Joueur",
+&"id": "114",
+&"next_id": "115",
+&"static_id": "",
+&"text": "Ouais, enfin, des petits boulots précaires, quoi.",
+&"type": "dialogue"
+},
+"115": {
+&"character": "Léa",
+&"id": "115",
+&"next_id": "116",
+&"static_id": "",
+&"text": "Hein ? Technicien de maintenance éolienne, c'est pas un petit boulot !",
+&"type": "dialogue"
+},
+"116": {
+&"character": "Léa",
+&"id": "116",
+&"next_id": "117",
+&"static_id": "",
+&"text": "Je répète : les renouvelables recrutent déjà. C'est un fait.",
+&"type": "dialogue"
+},
+"117": {
+&"id": "117",
+&"is_snippet": false,
+&"next_id": "110",
+&"next_id_after": "",
+&"type": "goto"
+},
+"118": {
+&"id": "118",
+&"next_id": "119",
+&"type": ""
+},
+"119": {
+&"id": "119",
+&"next_id": "120",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Combien exactement ?",
+&"type": "response"
+},
+"120": {
+&"character": "Joueur",
+&"id": "120",
+&"next_id": "121",
+&"static_id": "",
+&"text": "Combien de postes exactement ? Au chiffre près ?",
+&"type": "dialogue"
+},
+"121": {
+&"character": "Léa",
+&"id": "121",
+&"next_id": "122",
+&"static_id": "",
+&"text": "Au chiffre près ? Euh... Je sais pas, mais il y a plein d'offres, tu peux vérifier !",
+&"type": "dialogue"
+},
+"122": {
+&"character": "Léa",
+&"id": "122",
+&"next_id": "123",
+&"static_id": "",
+&"text": "Bref, ça recrute, c'est tout ce que je dis.",
+&"type": "dialogue"
+},
+"123": {
+&"id": "123",
+&"is_snippet": false,
+&"next_id": "110",
+&"next_id_after": "",
+&"type": "goto"
+},
+"124": {
+&"id": "124",
+&"next_id": "125",
+&"type": ""
+},
+"125": {
+&"id": "125",
+&"next_id": "126",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"126": {
+&"character": "Joueur",
+&"id": "126",
+&"next_id": "127",
+&"static_id": "",
+&"text": "Le rapport de l'ADEME dit que...",
+&"type": "dialogue"
+},
+"127": {
+&"character": "Léa",
+&"id": "127",
+&"next_id": "128",
+&"static_id": "",
+&"text": "Que quoi ? Il ne dit pas que ça ne recrute pas, si ?",
+&"type": "dialogue"
+},
+"128": {
+&"character": "Joueur",
+&"id": "128",
+&"next_id": "129",
+&"static_id": "",
+&"text": "(Non... Ma preuve ne contredit rien du tout.)",
+&"type": "dialogue"
+},
+"129": {
+&"character": "Léa",
+&"id": "129",
+&"next_id": "130",
+&"static_id": "",
+&"text": "Donc oui, les renouvelables recrutent déjà.",
+&"type": "dialogue"
+},
+"130": {
+&"id": "130",
+&"is_snippet": false,
+&"next_id": "110",
+&"next_id_after": "",
+&"type": "goto"
+},
+"131": {
+&"id": "131",
+&"next_id": "132",
+&"type": ""
+},
+"132": {
+&"id": "132",
+&"next_id": "133",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"133": {
+&"character": "Joueur",
+&"id": "133",
+&"next_id": "134",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"134": {
+&"character": "Joueur",
+&"id": "134",
+&"next_id": "135",
+&"static_id": "",
+&"text": "(C'est vrai. Pas besoin de la contredire là-dessus.)",
+&"type": "dialogue"
+},
+"135": {
+&"character": "Léa",
+&"id": "135",
+&"next_id": "136",
+&"static_id": "",
+&"text": "Merci ! Enfin quelqu'un qui ne conteste pas tout par principe.",
+&"type": "dialogue"
+},
+"136": {
+&"id": "136",
+&"is_snippet": false,
+&"next_id": "140",
+&"next_id_after": "",
+&"type": "goto"
+},
+"138": {
+&"id": "138",
+&"next_id": "139",
+&"type": ""
+},
+"139": {
+&"id": "139",
+&"next_id": "140",
+&"type": "cue"
+},
+"140": {
+&"character": "Léa",
+&"id": "140",
+&"next_id": "141",
+&"static_id": "",
+&"text": "De toute façon, contre une transition rapide, il n'y a aucun argument valable.",
+&"type": "dialogue"
+},
+"141": {
+&"character": "Léa",
+&"id": "141",
+&"next_id": "142",
+&"static_id": "",
+&"text": "Ceux qui disent le contraire, c'est juste les lobbys du pétrole !",
+&"type": "dialogue"
+},
+"142": {
+&"id": "142",
+&"is_snippet": false,
+&"next_id": "145",
+&"next_id_after": "",
+&"type": "goto"
+},
+"143": {
+&"id": "143",
+&"next_id": "144",
+&"type": ""
+},
+"144": {
+&"id": "144",
+&"next_id": "145",
+&"type": "cue"
+},
+"145": {
+&"character": "Joueur",
+&"id": "145",
+&"next_id": "146",
+&"static_id": "",
+&"text": "Aucun argument valable... Tous des lobbys ?",
+&"type": "dialogue"
+},
+"146": {
+&"character": "Joueur",
+&"id": "146",
+&"next_id": "148",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"147": {
+&"id": "147",
+&"next_id": "148",
+&"type": ""
+},
+"148": {
+&"id": "148",
+&"next_id": "149",
+&"responses": PackedStringArray("148", "154", "160", "166"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Donc je suis un lobby ?",
+&"type": "response"
+},
+"149": {
+&"character": "Joueur",
+&"id": "149",
+&"next_id": "150",
+&"static_id": "",
+&"text": "Donc si je pose des questions, je suis un lobby, c'est ça ?",
+&"type": "dialogue"
+},
+"150": {
+&"character": "Léa",
+&"id": "150",
+&"next_id": "151",
+&"static_id": "",
+&"text": "Mais non, je ne parlais pas de toi ! Pourquoi tu le prends pour toi ?",
+&"type": "dialogue"
+},
+"151": {
+&"character": "Léa",
+&"id": "151",
+&"next_id": "152",
+&"static_id": "",
+&"text": "Je disais juste qu'il n'y a aucun argument valable contre.",
+&"type": "dialogue"
+},
+"152": {
+&"id": "152",
+&"is_snippet": false,
+&"next_id": "145",
+&"next_id_after": "",
+&"type": "goto"
+},
+"153": {
+&"id": "153",
+&"next_id": "154",
+&"type": ""
+},
+"154": {
+&"id": "154",
+&"next_id": "155",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Et les salariés du pétrole ?",
+&"type": "response"
+},
+"155": {
+&"character": "Joueur",
+&"id": "155",
+&"next_id": "156",
+&"static_id": "",
+&"text": "Et les gens qui travaillent dans les raffineries, ou dans l'industrie fossile ? Ils deviennent quoi, si on va trop vite ?",
+&"type": "dialogue"
+},
+"156": {
+&"character": "Léa",
+&"id": "156",
+&"next_id": "157",
+&"static_id": "",
+&"text": "Ah... Euh. Bon, ça, c'est une vraie question, oui.",
+&"type": "dialogue"
+},
+"157": {
+&"character": "Léa",
+&"id": "157",
+&"next_id": "158",
+&"static_id": "",
+&"text": "Ok, « aucun argument », c'était trop fort. Il faut prévoir leur reconversion, sinon ils sont perdants.",
+&"type": "dialogue"
+},
+"158": {
+&"id": "158",
+&"is_snippet": false,
+&"next_id": "174",
+&"next_id_after": "",
+&"type": "goto"
+},
+"159": {
+&"id": "159",
+&"next_id": "160",
+&"type": ""
+},
+"160": {
+&"id": "160",
+&"next_id": "161",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"161": {
+&"character": "Joueur",
+&"id": "161",
+&"next_id": "162",
+&"static_id": "",
+&"text": "L'ADEME montre que...",
+&"type": "dialogue"
+},
+"162": {
+&"character": "Léa",
+&"id": "162",
+&"next_id": "163",
+&"static_id": "",
+&"text": "Que les lobbys n'existent pas ? Je ne crois pas, non.",
+&"type": "dialogue"
+},
+"163": {
+&"character": "Léa",
+&"id": "163",
+&"next_id": "164",
+&"static_id": "",
+&"text": "Donc je maintiens : aucun argument valable contre une transition rapide.",
+&"type": "dialogue"
+},
+"164": {
+&"id": "164",
+&"is_snippet": false,
+&"next_id": "145",
+&"next_id_after": "",
+&"type": "goto"
+},
+"165": {
+&"id": "165",
+&"next_id": "166",
+&"type": ""
+},
+"166": {
+&"id": "166",
+&"next_id": "167",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"167": {
+&"character": "Joueur",
+&"id": "167",
+&"next_id": "168",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"168": {
+&"character": "Léa",
+&"id": "168",
+&"next_id": "169",
+&"static_id": "",
+&"text": "Tu vois ? Il n'a rien à répondre. C'est bien la preuve !",
+&"type": "dialogue"
+},
+"169": {
+&"character": "Joueur",
+&"id": "169",
+&"next_id": "170",
+&"static_id": "",
+&"text": "(« Aucun », c'est beaucoup trop général. Je dois la faire préciser.)",
+&"type": "dialogue"
+},
+"17": {
+&"id": "17",
+&"next_id": "18",
+&"type": ""
+},
+"170": {
+&"id": "170",
+&"is_snippet": false,
+&"next_id": "145",
+&"next_id_after": "",
+&"type": "goto"
+},
+"172": {
+&"id": "172",
+&"next_id": "173",
+&"type": ""
+},
+"173": {
+&"id": "173",
+&"next_id": "174",
+&"type": "cue"
+},
+"174": {
+&"character": "Léa",
+&"id": "174",
+&"next_id": "175",
+&"static_id": "",
+&"text": "Justement ! Dans mon programme, je prévois 5 milliards d'euros pour la reconversion des travailleurs.",
+&"type": "dialogue"
+},
+"175": {
+&"id": "175",
+&"is_snippet": false,
+&"next_id": "178",
+&"next_id_after": "",
+&"type": "goto"
+},
+"176": {
+&"id": "176",
+&"next_id": "177",
+&"type": ""
+},
+"177": {
+&"id": "177",
+&"next_id": "178",
+&"type": "cue"
+},
+"178": {
+&"character": "Joueur",
+&"id": "178",
+&"next_id": "179",
+&"static_id": "",
+&"text": "5 milliards... C'est bien ce qui est écrit ?",
+&"type": "dialogue"
+},
+"179": {
+&"character": "Joueur",
+&"id": "179",
+&"next_id": "181",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"18": {
+&"id": "18",
+&"next_id": "19",
+&"type": "cue"
+},
+"180": {
+&"id": "180",
+&"next_id": "181",
+&"type": ""
+},
+"181": {
+&"id": "181",
+&"next_id": "182",
+&"responses": PackedStringArray("181", "187", "193", "199"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Tu les sors d'où ?",
+&"type": "response"
+},
+"182": {
+&"character": "Joueur",
+&"id": "182",
+&"next_id": "183",
+&"static_id": "",
+&"text": "Et ces 5 milliards, tu les trouves où ?",
+&"type": "dialogue"
+},
+"183": {
+&"character": "Léa",
+&"id": "183",
+&"next_id": "184",
+&"static_id": "",
+&"text": "Ça, c'est un autre débat ! Je dis juste ce qu'il y a dans mon programme.",
+&"type": "dialogue"
+},
+"184": {
+&"character": "Léa",
+&"id": "184",
+&"next_id": "185",
+&"static_id": "",
+&"text": "5 milliards, c'est écrit noir sur blanc.",
+&"type": "dialogue"
+},
+"185": {
+&"id": "185",
+&"is_snippet": false,
+&"next_id": "178",
+&"next_id_after": "",
+&"type": "goto"
+},
+"186": {
+&"id": "186",
+&"next_id": "187",
+&"type": ""
+},
+"187": {
+&"id": "187",
+&"next_id": "188",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "C'est trop peu !",
+&"type": "response"
+},
+"188": {
+&"character": "Joueur",
+&"id": "188",
+&"next_id": "189",
+&"static_id": "",
+&"text": "5 milliards, c'est rien du tout à l'échelle du pays !",
+&"type": "dialogue"
+},
+"189": {
+&"character": "Léa",
+&"id": "189",
+&"next_id": "190",
+&"static_id": "",
+&"text": "Ah bon ? Bah... c'est déjà pas mal, non ?",
+&"type": "dialogue"
+},
+"19": {
+&"character": "Joueur",
+&"id": "19",
+&"next_id": "20",
+&"static_id": "",
+&"text": "Salut le chat ! Bienvenue sur le live, ce soir on a un duplex un peu spécial.",
+&"type": "dialogue"
+},
+"190": {
+&"character": "Léa",
+&"id": "190",
+&"next_id": "191",
+&"static_id": "",
+&"text": "Bref, 5 milliards pour la reconversion.",
+&"type": "dialogue"
+},
+"191": {
+&"id": "191",
+&"is_snippet": false,
+&"next_id": "178",
+&"next_id_after": "",
+&"type": "goto"
+},
+"192": {
+&"id": "192",
+&"next_id": "193",
+&"type": ""
+},
+"193": {
+&"id": "193",
+&"next_id": "194",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"194": {
+&"character": "Joueur",
+&"id": "194",
+&"next_id": "195",
+&"static_id": "",
+&"text": "J'ai ton programme ici. Page reconversion : il est écrit 2 milliards, pas 5.",
+&"type": "dialogue"
+},
+"195": {
+&"character": "Léa",
+&"id": "195",
+&"next_id": "196",
+&"static_id": "",
+&"text": "Quoi ? Fais voir... Oh non. C'est 2. J'ai confondu avec un autre chiffre.",
+&"type": "dialogue"
+},
+"196": {
+&"character": "Léa",
+&"id": "196",
+&"next_id": "197",
+&"static_id": "",
+&"text": "Désolée tout le monde, c'est bien 2 milliards. Merci de m'avoir corrigée !",
+&"type": "dialogue"
+},
+"197": {
+&"id": "197",
+&"is_snippet": false,
+&"next_id": "206",
+&"next_id_after": "",
+&"type": "goto"
+},
+"198": {
+&"id": "198",
+&"next_id": "199",
+&"type": ""
+},
+"199": {
+&"id": "199",
+&"next_id": "200",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"20": {
+&"character": "Joueur",
+&"id": "20",
+&"next_id": "21",
+&"static_id": "",
+&"text": "Mon invitée, c'est Léa Fontaine, streameuse écolo, qui s'est lancée il y a quelques mois.",
+&"type": "dialogue"
+},
+"200": {
+&"character": "Joueur",
+&"id": "200",
+&"next_id": "201",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"201": {
+&"character": "Léa",
+&"id": "201",
+&"next_id": "202",
+&"static_id": "",
+&"text": "Voilà, 5 milliards ! C'est ça, être ambitieux.",
+&"type": "dialogue"
+},
+"202": {
+&"character": "Joueur",
+&"id": "202",
+&"next_id": "203",
+&"static_id": "",
+&"text": "(J'ai son programme dans mon dossier. Je devrais vérifier.)",
+&"type": "dialogue"
+},
+"203": {
+&"id": "203",
+&"is_snippet": false,
+&"next_id": "178",
+&"next_id_after": "",
+&"type": "goto"
+},
+"204": {
+&"id": "204",
+&"next_id": "205",
+&"type": ""
+},
+"205": {
+&"id": "205",
+&"next_id": "206",
+&"type": "cue"
+},
+"206": {
+&"character": "Joueur",
+&"id": "206",
+&"next_id": "207",
+&"static_id": "",
+&"text": "Ok, on retient : l'écologie peut créer des emplois, mais les gros chiffres dépendent de budgets pas encore votés.",
+&"type": "dialogue"
+},
+"207": {
+&"character": "Léa",
+&"id": "207",
+&"next_id": "208",
+&"static_id": "",
+&"text": "Et il faut accompagner ceux qui changent de métier. Je suis d'accord !",
+&"type": "dialogue"
+},
+"208": {
+&"id": "208",
+&"is_snippet": false,
+&"next_id": "215",
+&"next_id_after": "",
+&"type": "goto"
+},
+"21": {
+&"character": "Léa",
+&"id": "21",
+&"next_id": "22",
+&"static_id": "",
+&"text": "Coucou tout le monde ! Merci pour l'invitation, je suis trop contente d'être là !",
+&"type": "dialogue"
+},
+"213": {
+&"id": "213",
+&"next_id": "214",
+&"type": ""
+},
+"214": {
+&"id": "214",
+&"next_id": "215",
+&"type": "cue"
+},
+"215": {
+&"character": "Joueur",
+&"id": "215",
+&"next_id": "216",
+&"static_id": "",
+&"text": "Deuxième partie : les éoliennes. Sujet qui fâche !",
+&"type": "dialogue"
+},
+"216": {
+&"character": "Léa",
+&"id": "216",
+&"next_id": "217",
+&"static_id": "",
+&"text": "Les éoliennes, je les adore ! Ça tourne, c'est joli, et c'est propre.",
+&"type": "dialogue"
+},
+"217": {
+&"id": "217",
+&"is_snippet": false,
+&"next_id": "221",
+&"next_id_after": "",
+&"type": "goto"
+},
+"219": {
+&"id": "219",
+&"next_id": "220",
+&"type": ""
+},
+"22": {
+&"character": "Léa",
+&"id": "22",
+&"next_id": "23",
+&"static_id": "",
+&"text": "Attends, il est où le bouton pour activer ma caméra... ah, c'est bon, vous me voyez ? Parfait !",
+&"type": "dialogue"
+},
+"220": {
+&"id": "220",
+&"next_id": "221",
+&"type": "cue"
+},
+"221": {
+&"character": "Léa",
+&"id": "221",
+&"next_id": "222",
+&"static_id": "",
+&"text": "Et puis l'éolien, ça produit déjà un tiers de l'électricité en France !",
+&"type": "dialogue"
+},
+"222": {
+&"id": "222",
+&"is_snippet": false,
+&"next_id": "225",
+&"next_id_after": "",
+&"type": "goto"
+},
+"223": {
+&"id": "223",
+&"next_id": "224",
+&"type": ""
+},
+"224": {
+&"id": "224",
+&"next_id": "225",
+&"type": "cue"
+},
+"225": {
+&"character": "Joueur",
+&"id": "225",
+&"next_id": "226",
+&"static_id": "",
+&"text": "Un tiers de notre électricité ? Juste avec l'éolien ?",
+&"type": "dialogue"
+},
+"226": {
+&"character": "Joueur",
+&"id": "226",
+&"next_id": "228",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"227": {
+&"id": "227",
+&"next_id": "228",
+&"type": ""
+},
+"228": {
+&"id": "228",
+&"next_id": "229",
+&"responses": PackedStringArray("228", "234", "239", "246"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Personne n'en veut !",
+&"type": "response"
+},
+"229": {
+&"character": "Joueur",
+&"id": "229",
+&"next_id": "230",
+&"static_id": "",
+&"text": "Bah, vu que personne ne veut d'éoliennes près de chez soi...",
+&"type": "dialogue"
+},
+"23": {
+&"character": "Joueur",
+&"id": "23",
+&"next_id": "24",
+&"static_id": "",
+&"text": "Le thème de ce soir : la transition écologique. Est-ce que les promesses sont tenables ?",
+&"type": "dialogue"
+},
+"230": {
+&"character": "Léa",
+&"id": "230",
+&"next_id": "231",
+&"static_id": "",
+&"text": "C'est pas vrai, il y a plein de communes qui en veulent ! Et ça ne répond pas à ce que j'ai dit.",
+&"type": "dialogue"
+},
+"231": {
+&"character": "Léa",
+&"id": "231",
+&"next_id": "232",
+&"static_id": "",
+&"text": "L'éolien, c'est un tiers de notre électricité.",
+&"type": "dialogue"
+},
+"232": {
+&"id": "232",
+&"is_snippet": false,
+&"next_id": "225",
+&"next_id_after": "",
+&"type": "goto"
+},
+"233": {
+&"id": "233",
+&"next_id": "234",
+&"type": ""
+},
+"234": {
+&"id": "234",
+&"next_id": "235",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Ça dépend du vent !",
+&"type": "response"
+},
+"235": {
+&"character": "Joueur",
+&"id": "235",
+&"next_id": "236",
+&"static_id": "",
+&"text": "Oui mais quand il n'y a pas de vent, ça ne produit rien !",
+&"type": "dialogue"
+},
+"236": {
+&"character": "Léa",
+&"id": "236",
+&"next_id": "237",
+&"static_id": "",
+&"text": "Bah oui, c'est le principe d'une éolienne. Mais sur l'année, ça fait un tiers !",
+&"type": "dialogue"
+},
+"237": {
+&"id": "237",
+&"is_snippet": false,
+&"next_id": "225",
+&"next_id_after": "",
+&"type": "goto"
+},
+"238": {
+&"id": "238",
+&"next_id": "239",
+&"type": ""
+},
+"239": {
+&"id": "239",
+&"next_id": "240",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"24": {
+&"character": "Joueur",
+&"id": "24",
+&"next_id": "25",
+&"static_id": "",
+&"text": "On va découper ça en quatre parties. Et comme d'habitude ici, on vérifie tout ce qui se dit.",
+&"type": "dialogue"
+},
+"240": {
+&"character": "Joueur",
+&"id": "240",
+&"next_id": "241",
+&"static_id": "",
+&"text": "Le bilan de RTE, le gestionnaire du réseau électrique, dit autre chose.",
+&"type": "dialogue"
+},
+"241": {
+&"character": "Joueur",
+&"id": "241",
+&"next_id": "242",
+&"static_id": "",
+&"text": "En 2023, l'éolien c'est environ 10 % de la production. Le tiers, ce serait plutôt toutes les renouvelables réunies, avec l'hydraulique et le solaire, et même là on est un peu en dessous.",
+&"type": "dialogue"
+},
+"242": {
+&"character": "Léa",
+&"id": "242",
+&"next_id": "243",
+&"static_id": "",
+&"text": "Ah ! Oui, j'ai mélangé « éolien » et « renouvelables ». Oups.",
+&"type": "dialogue"
+},
+"243": {
+&"character": "Léa",
+&"id": "243",
+&"next_id": "244",
+&"static_id": "",
+&"text": "Bon, 10 %, c'est déjà bien, et ça augmente ! Mais tu as raison, pas un tiers.",
+&"type": "dialogue"
+},
+"244": {
+&"id": "244",
+&"is_snippet": false,
+&"next_id": "254",
+&"next_id_after": "",
+&"type": "goto"
+},
+"245": {
+&"id": "245",
+&"next_id": "246",
+&"type": ""
+},
+"246": {
+&"id": "246",
+&"next_id": "247",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"247": {
+&"character": "Joueur",
+&"id": "247",
+&"next_id": "248",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"248": {
+&"character": "Léa",
+&"id": "248",
+&"next_id": "249",
+&"static_id": "",
+&"text": "Un tiers ! Et dans dix ans, ce sera la moitié !",
+&"type": "dialogue"
+},
+"249": {
+&"character": "Joueur",
+&"id": "249",
+&"next_id": "250",
+&"static_id": "",
+&"text": "(Le bilan RTE est dans mon dossier. Ce chiffre me semble faux.)",
+&"type": "dialogue"
+},
+"25": {
+&"character": "Léa",
+&"id": "25",
+&"next_id": "26",
+&"static_id": "",
+&"text": "Ça me va ! J'ai rien à cacher, moi. Je veux juste que tout le monde devienne écolo !",
+&"type": "dialogue"
+},
+"250": {
+&"id": "250",
+&"is_snippet": false,
+&"next_id": "225",
+&"next_id_after": "",
+&"type": "goto"
+},
+"252": {
+&"id": "252",
+&"next_id": "253",
+&"type": ""
+},
+"253": {
+&"id": "253",
+&"next_id": "254",
+&"type": "cue"
+},
+"254": {
+&"character": "Léa",
+&"id": "254",
+&"next_id": "255",
+&"static_id": "",
+&"text": "Et tu sais qu'une éolienne rembourse l'énergie qu'il a fallu pour la fabriquer en à peu près un an ?",
+&"type": "dialogue"
+},
+"255": {
+&"id": "255",
+&"is_snippet": false,
+&"next_id": "258",
+&"next_id_after": "",
+&"type": "goto"
+},
+"256": {
+&"id": "256",
+&"next_id": "257",
+&"type": ""
+},
+"257": {
+&"id": "257",
+&"next_id": "258",
+&"type": "cue"
+},
+"258": {
+&"character": "Joueur",
+&"id": "258",
+&"next_id": "259",
+&"static_id": "",
+&"text": "Un an pour rembourser sa fabrication...",
+&"type": "dialogue"
+},
+"259": {
+&"character": "Joueur",
+&"id": "259",
+&"next_id": "261",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"26": {
+&"id": "26",
+&"is_snippet": false,
+&"next_id": "33",
+&"next_id_after": "",
+&"type": "goto"
+},
+"260": {
+&"id": "260",
+&"next_id": "261",
+&"type": ""
+},
+"261": {
+&"id": "261",
+&"next_id": "262",
+&"responses": PackedStringArray("261", "267", "272", "277"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Et le béton ?",
+&"type": "response"
+},
+"262": {
+&"character": "Joueur",
+&"id": "262",
+&"next_id": "263",
+&"static_id": "",
+&"text": "Et tout le béton des fondations, tu en fais quoi ?",
+&"type": "dialogue"
+},
+"263": {
+&"character": "Léa",
+&"id": "263",
+&"next_id": "264",
+&"static_id": "",
+&"text": "Il est compté dedans ! C'est tout le cycle de vie, fabrication comprise.",
+&"type": "dialogue"
+},
+"264": {
+&"character": "Léa",
+&"id": "264",
+&"next_id": "265",
+&"static_id": "",
+&"text": "Donc oui, à peu près un an.",
+&"type": "dialogue"
+},
+"265": {
+&"id": "265",
+&"is_snippet": false,
+&"next_id": "258",
+&"next_id_after": "",
+&"type": "goto"
+},
+"266": {
+&"id": "266",
+&"next_id": "267",
+&"type": ""
+},
+"267": {
+&"id": "267",
+&"next_id": "268",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "C'est quoi ta source ?",
+&"type": "response"
+},
+"268": {
+&"character": "Joueur",
+&"id": "268",
+&"next_id": "269",
+&"static_id": "",
+&"text": "Un an ? Source ?",
+&"type": "dialogue"
+},
+"269": {
+&"character": "Léa",
+&"id": "269",
+&"next_id": "270",
+&"static_id": "",
+&"text": "L'ADEME, encore elle ! Mais franchement, c'est connu, tous les fact-checks le disent.",
+&"type": "dialogue"
+},
+"270": {
+&"id": "270",
+&"is_snippet": false,
+&"next_id": "258",
+&"next_id_after": "",
+&"type": "goto"
+},
+"271": {
+&"id": "271",
+&"next_id": "272",
+&"type": ""
+},
+"272": {
+&"id": "272",
+&"next_id": "273",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"273": {
+&"character": "Joueur",
+&"id": "273",
+&"next_id": "274",
+&"static_id": "",
+&"text": "Le bilan RTE...",
+&"type": "dialogue"
+},
+"274": {
+&"character": "Léa",
+&"id": "274",
+&"next_id": "275",
+&"static_id": "",
+&"text": "Il parle de production, pas de fabrication. Ça ne contredit rien !",
+&"type": "dialogue"
+},
+"275": {
+&"id": "275",
+&"is_snippet": false,
+&"next_id": "258",
+&"next_id_after": "",
+&"type": "goto"
+},
+"276": {
+&"id": "276",
+&"next_id": "277",
+&"type": ""
+},
+"277": {
+&"id": "277",
+&"next_id": "278",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"278": {
+&"character": "Joueur",
+&"id": "278",
+&"next_id": "279",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"279": {
+&"character": "Joueur",
+&"id": "279",
+&"next_id": "280",
+&"static_id": "",
+&"text": "(C'est l'ordre de grandeur donné par les études. Rien à redire.)",
+&"type": "dialogue"
+},
+"280": {
+&"character": "Léa",
+&"id": "280",
+&"next_id": "281",
+&"static_id": "",
+&"text": "Ça, c'est un argument solide, hein ?",
+&"type": "dialogue"
+},
+"281": {
+&"id": "281",
+&"is_snippet": false,
+&"next_id": "285",
+&"next_id_after": "",
+&"type": "goto"
+},
+"283": {
+&"id": "283",
+&"next_id": "284",
+&"type": ""
+},
+"284": {
+&"id": "284",
+&"next_id": "285",
+&"type": "cue"
+},
+"285": {
+&"character": "Léa",
+&"id": "285",
+&"next_id": "286",
+&"static_id": "",
+&"text": "Et en fin de vie, aucun problème : une éolienne, tout part au recyclage. C'est réglé !",
+&"type": "dialogue"
+},
+"286": {
+&"id": "286",
+&"is_snippet": false,
+&"next_id": "289",
+&"next_id_after": "",
+&"type": "goto"
+},
+"287": {
+&"id": "287",
+&"next_id": "288",
+&"type": ""
+},
+"288": {
+&"id": "288",
+&"next_id": "289",
+&"type": "cue"
+},
+"289": {
+&"character": "Joueur",
+&"id": "289",
+&"next_id": "290",
+&"static_id": "",
+&"text": "Tout part au recyclage... Vraiment tout ?",
+&"type": "dialogue"
+},
+"290": {
+&"character": "Joueur",
+&"id": "290",
+&"next_id": "292",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"291": {
+&"id": "291",
+&"next_id": "292",
+&"type": ""
+},
+"292": {
+&"id": "292",
+&"next_id": "293",
+&"responses": PackedStringArray("292", "298", "304", "311"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Même les pales ?",
+&"type": "response"
+},
+"293": {
+&"character": "Joueur",
+&"id": "293",
+&"next_id": "294",
+&"static_id": "",
+&"text": "Tout ? Même les pales en fibre de verre ?",
+&"type": "dialogue"
+},
+"294": {
+&"character": "Léa",
+&"id": "294",
+&"next_id": "295",
+&"static_id": "",
+&"text": "Euh... Les pales aussi, oui. Enfin je crois.",
+&"type": "dialogue"
+},
+"295": {
+&"character": "Léa",
+&"id": "295",
+&"next_id": "296",
+&"static_id": "",
+&"text": "Il y a une loi qui oblige à tout recycler, je l'ai lue quelque part.",
+&"type": "dialogue"
+},
+"296": {
+&"id": "296",
+&"is_snippet": false,
+&"next_id": "319",
+&"next_id_after": "",
+&"type": "goto"
+},
+"297": {
+&"id": "297",
+&"next_id": "298",
+&"type": ""
+},
+"298": {
+&"id": "298",
+&"next_id": "299",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Elles sont enterrées !",
+&"type": "response"
+},
+"299": {
+&"character": "Joueur",
+&"id": "299",
+&"next_id": "300",
+&"static_id": "",
+&"text": "N'importe quoi, elles finissent toutes enterrées dans des champs !",
+&"type": "dialogue"
+},
+"300": {
+&"character": "Léa",
+&"id": "300",
+&"next_id": "301",
+&"static_id": "",
+&"text": "Toutes ? Tu exagères autant que moi, là !",
+&"type": "dialogue"
+},
+"301": {
+&"character": "Léa",
+&"id": "301",
+&"next_id": "302",
+&"static_id": "",
+&"text": "Bref, en fin de vie, tout est recyclé.",
+&"type": "dialogue"
+},
+"302": {
+&"id": "302",
+&"is_snippet": false,
+&"next_id": "289",
+&"next_id_after": "",
+&"type": "goto"
+},
+"303": {
+&"id": "303",
+&"next_id": "304",
+&"type": ""
+},
+"304": {
+&"id": "304",
+&"next_id": "305",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"305": {
+&"character": "Joueur",
+&"id": "305",
+&"next_id": "306",
+&"static_id": "",
+&"text": "Regarde cet arrêté !",
+&"type": "dialogue"
+},
+"306": {
+&"character": "Léa",
+&"id": "306",
+&"next_id": "307",
+&"static_id": "",
+&"text": "Un arrêté ? Sur quoi ? Tu peux préciser ce que tu veux me montrer ?",
+&"type": "dialogue"
+},
+"307": {
+&"character": "Joueur",
+&"id": "307",
+&"next_id": "308",
+&"static_id": "",
+&"text": "(Elle n'a rien dit de précis pour l'instant. Ma preuve tombe à plat.)",
+&"type": "dialogue"
+},
+"308": {
+&"character": "Léa",
+&"id": "308",
+&"next_id": "309",
+&"static_id": "",
+&"text": "Je disais : tout part au recyclage.",
+&"type": "dialogue"
+},
+"309": {
+&"id": "309",
+&"is_snippet": false,
+&"next_id": "289",
+&"next_id_after": "",
+&"type": "goto"
+},
+"31": {
+&"id": "31",
+&"next_id": "32",
+&"type": ""
+},
+"310": {
+&"id": "310",
+&"next_id": "311",
+&"type": ""
+},
+"311": {
+&"id": "311",
+&"next_id": "312",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"312": {
+&"character": "Joueur",
+&"id": "312",
+&"next_id": "313",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"313": {
+&"character": "Léa",
+&"id": "313",
+&"next_id": "314",
+&"static_id": "",
+&"text": "Voilà, c'est 100 % propre, du début à la fin !",
+&"type": "dialogue"
+},
+"314": {
+&"character": "Joueur",
+&"id": "314",
+&"next_id": "315",
+&"static_id": "",
+&"text": "(« Tout », c'est vague. Je devrais la faire préciser.)",
+&"type": "dialogue"
+},
+"315": {
+&"id": "315",
+&"is_snippet": false,
+&"next_id": "289",
+&"next_id_after": "",
+&"type": "goto"
+},
+"317": {
+&"id": "317",
+&"next_id": "318",
+&"type": ""
+},
+"318": {
+&"id": "318",
+&"next_id": "319",
+&"type": "cue"
+},
+"319": {
+&"character": "Léa",
+&"id": "319",
+&"next_id": "320",
+&"static_id": "",
+&"text": "Oui, voilà, une loi oblige à recycler 100 % d'une éolienne. Pales comprises !",
+&"type": "dialogue"
+},
+"32": {
+&"id": "32",
+&"next_id": "33",
+&"type": "cue"
+},
+"320": {
+&"id": "320",
+&"is_snippet": false,
+&"next_id": "323",
+&"next_id_after": "",
+&"type": "goto"
+},
+"321": {
+&"id": "321",
+&"next_id": "322",
+&"type": ""
+},
+"322": {
+&"id": "322",
+&"next_id": "323",
+&"type": "cue"
+},
+"323": {
+&"character": "Joueur",
+&"id": "323",
+&"next_id": "324",
+&"static_id": "",
+&"text": "100 %, pales comprises, d'après la loi...",
+&"type": "dialogue"
+},
+"324": {
+&"character": "Joueur",
+&"id": "324",
+&"next_id": "326",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"325": {
+&"id": "325",
+&"next_id": "326",
+&"type": ""
+},
+"326": {
+&"id": "326",
+&"next_id": "327",
+&"responses": PackedStringArray("326", "332", "338", "345"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Quelle loi ?",
+&"type": "response"
+},
+"327": {
+&"character": "Joueur",
+&"id": "327",
+&"next_id": "328",
+&"static_id": "",
+&"text": "Quelle loi exactement ?",
+&"type": "dialogue"
+},
+"328": {
+&"character": "Léa",
+&"id": "328",
+&"next_id": "329",
+&"static_id": "",
+&"text": "Je sais plus le nom ! Mais elle existe, je te le promets.",
+&"type": "dialogue"
+},
+"329": {
+&"character": "Joueur",
+&"id": "329",
+&"next_id": "330",
+&"static_id": "",
+&"text": "(Je l'ai, ce texte. Pas besoin de tourner autour.)",
+&"type": "dialogue"
+},
+"33": {
+&"character": "Joueur",
+&"id": "33",
+&"next_id": "34",
+&"static_id": "",
+&"text": "Première partie : l'écologie, est-ce que ça crée vraiment des emplois ?",
+&"type": "dialogue"
+},
+"330": {
+&"id": "330",
+&"is_snippet": false,
+&"next_id": "323",
+&"next_id_after": "",
+&"type": "goto"
+},
+"331": {
+&"id": "331",
+&"next_id": "332",
+&"type": ""
+},
+"332": {
+&"id": "332",
+&"next_id": "333",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Les lois, personne les applique",
+&"type": "response"
+},
+"333": {
+&"character": "Joueur",
+&"id": "333",
+&"next_id": "334",
+&"static_id": "",
+&"text": "Une loi, de toute façon, personne ne la respecte.",
+&"type": "dialogue"
+},
+"334": {
+&"character": "Léa",
+&"id": "334",
+&"next_id": "335",
+&"static_id": "",
+&"text": "Ça, c'est un peu facile, non ? Tu n'as rien pour le prouver.",
+&"type": "dialogue"
+},
+"335": {
+&"character": "Léa",
+&"id": "335",
+&"next_id": "336",
+&"static_id": "",
+&"text": "La loi dit 100 %, pales comprises.",
+&"type": "dialogue"
+},
+"336": {
+&"id": "336",
+&"is_snippet": false,
+&"next_id": "323",
+&"next_id_after": "",
+&"type": "goto"
+},
+"337": {
+&"id": "337",
+&"next_id": "338",
+&"type": ""
+},
+"338": {
+&"id": "338",
+&"next_id": "339",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"339": {
+&"character": "Joueur",
+&"id": "339",
+&"next_id": "340",
+&"static_id": "",
+&"text": "La règle, c'est un arrêté de 2020. Il oblige à recycler ou réutiliser au moins 90 % de la masse d'une éolienne démantelée.",
+&"type": "dialogue"
+},
+"34": {
+&"character": "Léa",
+&"id": "34",
+&"next_id": "35",
+&"static_id": "",
+&"text": "Évidemment ! C'est même mon sujet préféré.",
+&"type": "dialogue"
+},
+"340": {
+&"character": "Joueur",
+&"id": "340",
+&"next_id": "341",
+&"static_id": "",
+&"text": "Mais pour les pales, l'objectif est bien plus bas, parce qu'elles sont très difficiles à recycler. Donc pas 100 %.",
+&"type": "dialogue"
+},
+"341": {
+&"character": "Léa",
+&"id": "341",
+&"next_id": "342",
+&"static_id": "",
+&"text": "Ah... 90 %, et moins pour les pales. Bon, c'est beaucoup, mais ce n'est pas « tout ».",
+&"type": "dialogue"
+},
+"342": {
+&"character": "Léa",
+&"id": "342",
+&"next_id": "343",
+&"static_id": "",
+&"text": "Merci, je note. Je ne dirai plus « 100 % », promis !",
+&"type": "dialogue"
+},
+"343": {
+&"id": "343",
+&"is_snippet": false,
+&"next_id": "352",
+&"next_id_after": "",
+&"type": "goto"
+},
+"344": {
+&"id": "344",
+&"next_id": "345",
+&"type": ""
+},
+"345": {
+&"id": "345",
+&"next_id": "346",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"346": {
+&"character": "Joueur",
+&"id": "346",
+&"next_id": "347",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"347": {
+&"character": "Léa",
+&"id": "347",
+&"next_id": "348",
+&"static_id": "",
+&"text": "Donc l'éolien, c'est zéro déchet. Parfait !",
+&"type": "dialogue"
+},
+"348": {
+&"character": "Joueur",
+&"id": "348",
+&"next_id": "349",
+&"static_id": "",
+&"text": "(J'ai le texte de l'arrêté. Il ne dit pas ça.)",
+&"type": "dialogue"
+},
+"349": {
+&"id": "349",
+&"is_snippet": false,
+&"next_id": "323",
+&"next_id_after": "",
+&"type": "goto"
+},
+"35": {
+&"id": "35",
+&"is_snippet": false,
+&"next_id": "39",
+&"next_id_after": "",
+&"type": "goto"
+},
+"350": {
+&"id": "350",
+&"next_id": "351",
+&"type": ""
+},
+"351": {
+&"id": "351",
+&"next_id": "352",
+&"type": "cue"
+},
+"352": {
+&"character": "Joueur",
+&"id": "352",
+&"next_id": "353",
+&"static_id": "",
+&"text": "Pour résumer : l'éolien, c'est environ 10 % de notre électricité, ça rembourse vite sa fabrication, et le recyclage progresse, mais les pales restent un problème.",
+&"type": "dialogue"
+},
+"353": {
+&"character": "Léa",
+&"id": "353",
+&"next_id": "354",
+&"static_id": "",
+&"text": "C'est honnête comme résumé. Je prends !",
+&"type": "dialogue"
+},
+"354": {
+&"id": "354",
+&"is_snippet": false,
+&"next_id": "361",
+&"next_id_after": "",
+&"type": "goto"
+},
+"359": {
+&"id": "359",
+&"next_id": "360",
+&"type": ""
+},
+"360": {
+&"id": "360",
+&"next_id": "361",
+&"type": "cue"
+},
+"361": {
+&"character": "Joueur",
+&"id": "361",
+&"next_id": "362",
+&"static_id": "",
+&"text": "Troisième partie : est-ce que c'est à chacun de nous de changer, ou plutôt à l'État et aux entreprises ?",
+&"type": "dialogue"
+},
+"362": {
+&"character": "Léa",
+&"id": "362",
+&"next_id": "363",
+&"static_id": "",
+&"text": "Aux deux ! Mais d'abord à nous, les citoyens. Moi, je fais tout bien.",
+&"type": "dialogue"
+},
+"363": {
+&"id": "363",
+&"is_snippet": false,
+&"next_id": "367",
+&"next_id_after": "",
+&"type": "goto"
+},
+"365": {
+&"id": "365",
+&"next_id": "366",
+&"type": ""
+},
+"366": {
+&"id": "366",
+&"next_id": "367",
+&"type": "cue"
+},
+"367": {
+&"character": "Léa",
+&"id": "367",
+&"next_id": "368",
+&"static_id": "",
+&"text": "Allez, avoue, toi, je suis sûre que tu ne fais même pas le tri. Tu as une tête à rouler en SUV !",
+&"type": "dialogue"
+},
+"368": {
+&"id": "368",
+&"is_snippet": false,
+&"next_id": "371",
+&"next_id_after": "",
+&"type": "goto"
+},
+"369": {
+&"id": "369",
+&"next_id": "370",
+&"type": ""
+},
+"37": {
+&"id": "37",
+&"next_id": "38",
+&"type": ""
+},
+"370": {
+&"id": "370",
+&"next_id": "371",
+&"type": "cue"
+},
+"371": {
+&"character": "Joueur",
+&"id": "371",
+&"next_id": "372",
+&"static_id": "",
+&"text": "Elle me cherche, là...",
+&"type": "dialogue"
+},
+"372": {
+&"character": "Joueur",
+&"id": "372",
+&"next_id": "374",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"373": {
+&"id": "373",
+&"next_id": "374",
+&"type": ""
+},
+"374": {
+&"id": "374",
+&"next_id": "375",
+&"responses": PackedStringArray("374", "380", "385", "390"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Je fais le tri, moi !",
+&"type": "response"
+},
+"375": {
+&"character": "Joueur",
+&"id": "375",
+&"next_id": "376",
+&"static_id": "",
+&"text": "Hé, je fais le tri ! Et je n'ai même pas de voiture !",
+&"type": "dialogue"
+},
+"376": {
+&"character": "Léa",
+&"id": "376",
+&"next_id": "377",
+&"static_id": "",
+&"text": "Ohlala, je rigolais ! Tu es susceptible, toi.",
+&"type": "dialogue"
+},
+"377": {
+&"character": "Léa",
+&"id": "377",
+&"next_id": "378",
+&"static_id": "",
+&"text": "Bon, sérieusement : il faut que tout le monde s'y mette.",
+&"type": "dialogue"
+},
+"378": {
+&"id": "378",
+&"is_snippet": false,
+&"next_id": "371",
+&"next_id_after": "",
+&"type": "goto"
+},
+"379": {
+&"id": "379",
+&"next_id": "380",
+&"type": ""
+},
+"38": {
+&"id": "38",
+&"next_id": "39",
+&"type": "cue"
+},
+"380": {
+&"id": "380",
+&"next_id": "381",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Et toi, l'avion ?",
+&"type": "response"
+},
+"381": {
+&"character": "Joueur",
+&"id": "381",
+&"next_id": "382",
+&"static_id": "",
+&"text": "Et toi, tu n'as jamais pris l'avion peut-être ?",
+&"type": "dialogue"
+},
+"382": {
+&"character": "Léa",
+&"id": "382",
+&"next_id": "383",
+&"static_id": "",
+&"text": "Si, une fois, pour aller voir ma grand-mère... Mais on s'en fiche, de moi !",
+&"type": "dialogue"
+},
+"383": {
+&"id": "383",
+&"is_snippet": false,
+&"next_id": "371",
+&"next_id_after": "",
+&"type": "goto"
+},
+"384": {
+&"id": "384",
+&"next_id": "385",
+&"type": ""
+},
+"385": {
+&"id": "385",
+&"next_id": "386",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"386": {
+&"character": "Joueur",
+&"id": "386",
+&"next_id": "387",
+&"static_id": "",
+&"text": "Selon l'étude de Carbone 4...",
+&"type": "dialogue"
+},
+"387": {
+&"character": "Léa",
+&"id": "387",
+&"next_id": "388",
+&"static_id": "",
+&"text": "Elle dit si tu fais le tri, l'étude ? Non ? Alors je ne vois pas le rapport !",
+&"type": "dialogue"
+},
+"388": {
+&"id": "388",
+&"is_snippet": false,
+&"next_id": "371",
+&"next_id_after": "",
+&"type": "goto"
+},
+"389": {
+&"id": "389",
+&"next_id": "390",
+&"type": ""
+},
+"39": {
+&"character": "Léa",
+&"id": "39",
+&"next_id": "40",
+&"static_id": "",
+&"text": "La rénovation thermique des logements, ça va créer des centaines de milliers d'emplois.",
+&"type": "dialogue"
+},
+"390": {
+&"id": "390",
+&"next_id": "391",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"391": {
+&"character": "Joueur",
+&"id": "391",
+&"next_id": "392",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"392": {
+&"character": "Joueur",
+&"id": "392",
+&"next_id": "393",
+&"static_id": "",
+&"text": "(C'est une blague. Pas la peine de répondre.)",
+&"type": "dialogue"
+},
+"393": {
+&"character": "Léa",
+&"id": "393",
+&"next_id": "394",
+&"static_id": "",
+&"text": "Bon, ok, tu ne mords pas. Bien joué !",
+&"type": "dialogue"
+},
+"394": {
+&"id": "394",
+&"is_snippet": false,
+&"next_id": "398",
+&"next_id_after": "",
+&"type": "goto"
+},
+"396": {
+&"id": "396",
+&"next_id": "397",
+&"type": ""
+},
+"397": {
+&"id": "397",
+&"next_id": "398",
+&"type": "cue"
+},
+"398": {
+&"character": "Léa",
+&"id": "398",
+&"next_id": "399",
+&"static_id": "",
+&"text": "Ce que je veux dire, c'est que si chacun fait ses petits gestes, on règle 80 % du problème !",
+&"type": "dialogue"
+},
+"399": {
+&"id": "399",
+&"is_snippet": false,
+&"next_id": "402",
+&"next_id_after": "",
+&"type": "goto"
+},
+"40": {
+&"character": "Léa",
+&"id": "40",
+&"next_id": "41",
+&"static_id": "",
+&"text": "C'est prouvé, tout le monde le sait !",
+&"type": "dialogue"
+},
+"400": {
+&"id": "400",
+&"next_id": "401",
+&"type": ""
+},
+"401": {
+&"id": "401",
+&"next_id": "402",
+&"type": "cue"
+},
+"402": {
+&"character": "Joueur",
+&"id": "402",
+&"next_id": "403",
+&"static_id": "",
+&"text": "80 %... D'où vient ce chiffre ?",
+&"type": "dialogue"
+},
+"403": {
+&"character": "Joueur",
+&"id": "403",
+&"next_id": "405",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"404": {
+&"id": "404",
+&"next_id": "405",
+&"type": ""
+},
+"405": {
+&"id": "405",
+&"next_id": "406",
+&"responses": PackedStringArray("405", "411", "416", "421"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Les petits gestes, ça sert à rien",
+&"type": "response"
+},
+"406": {
+&"character": "Joueur",
+&"id": "406",
+&"next_id": "407",
+&"static_id": "",
+&"text": "Les petits gestes, ça ne sert à rien face aux grandes entreprises.",
+&"type": "dialogue"
+},
+"407": {
+&"character": "Léa",
+&"id": "407",
+&"next_id": "408",
+&"static_id": "",
+&"text": "C'est faux, ça sert ! Et c'est démoralisant de dire ça aux gens.",
+&"type": "dialogue"
+},
+"408": {
+&"character": "Léa",
+&"id": "408",
+&"next_id": "409",
+&"static_id": "",
+&"text": "Je maintiens : 80 % avec les gestes de chacun.",
+&"type": "dialogue"
+},
+"409": {
+&"id": "409",
+&"is_snippet": false,
+&"next_id": "402",
+&"next_id_after": "",
+&"type": "goto"
+},
+"41": {
+&"id": "41",
+&"is_snippet": false,
+&"next_id": "44",
+&"next_id_after": "",
+&"type": "goto"
+},
+"410": {
+&"id": "410",
+&"next_id": "411",
+&"type": ""
+},
+"411": {
+&"id": "411",
+&"next_id": "412",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "80 %, selon qui ?",
+&"type": "response"
+},
+"412": {
+&"character": "Joueur",
+&"id": "412",
+&"next_id": "413",
+&"static_id": "",
+&"text": "80 %, c'est énorme. Ça vient d'où ?",
+&"type": "dialogue"
+},
+"413": {
+&"character": "Léa",
+&"id": "413",
+&"next_id": "414",
+&"static_id": "",
+&"text": "D'une étude... de Carbone 4, il me semble ! Un cabinet sur le climat.",
+&"type": "dialogue"
+},
+"414": {
+&"id": "414",
+&"is_snippet": false,
+&"next_id": "429",
+&"next_id_after": "",
+&"type": "goto"
+},
+"415": {
+&"id": "415",
+&"next_id": "416",
+&"type": ""
+},
+"416": {
+&"id": "416",
+&"next_id": "417",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"417": {
+&"character": "Joueur",
+&"id": "417",
+&"next_id": "418",
+&"static_id": "",
+&"text": "L'empreinte carbone moyenne d'un Français, c'est...",
+&"type": "dialogue"
+},
+"418": {
+&"character": "Léa",
+&"id": "418",
+&"next_id": "419",
+&"static_id": "",
+&"text": "Et ? Ça ne dit pas quelle part on peut réduire avec ses gestes, ça.",
+&"type": "dialogue"
+},
+"419": {
+&"id": "419",
+&"is_snippet": false,
+&"next_id": "402",
+&"next_id_after": "",
+&"type": "goto"
+},
+"42": {
+&"id": "42",
+&"next_id": "43",
+&"type": ""
+},
+"420": {
+&"id": "420",
+&"next_id": "421",
+&"type": ""
+},
+"421": {
+&"id": "421",
+&"next_id": "422",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"422": {
+&"character": "Joueur",
+&"id": "422",
+&"next_id": "423",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"423": {
+&"character": "Léa",
+&"id": "423",
+&"next_id": "424",
+&"static_id": "",
+&"text": "Vous voyez, 80 % ! Donc éteignez vos lumières, ça suffit presque.",
+&"type": "dialogue"
+},
+"424": {
+&"character": "Joueur",
+&"id": "424",
+&"next_id": "425",
+&"static_id": "",
+&"text": "(Ce chiffre sort de nulle part. Je dois lui demander d'où il vient.)",
+&"type": "dialogue"
+},
+"425": {
+&"id": "425",
+&"is_snippet": false,
+&"next_id": "402",
+&"next_id_after": "",
+&"type": "goto"
+},
+"427": {
+&"id": "427",
+&"next_id": "428",
+&"type": ""
+},
+"428": {
+&"id": "428",
+&"next_id": "429",
+&"type": "cue"
+},
+"429": {
+&"character": "Léa",
+&"id": "429",
+&"next_id": "430",
+&"static_id": "",
+&"text": "Oui, Carbone 4. Ils disent que les gestes individuels, c'est l'essentiel de l'effort. 80 %, voilà.",
+&"type": "dialogue"
+},
+"43": {
+&"id": "43",
+&"next_id": "44",
+&"type": "cue"
+},
+"430": {
+&"id": "430",
+&"is_snippet": false,
+&"next_id": "433",
+&"next_id_after": "",
+&"type": "goto"
+},
+"431": {
+&"id": "431",
+&"next_id": "432",
+&"type": ""
+},
+"432": {
+&"id": "432",
+&"next_id": "433",
+&"type": "cue"
+},
+"433": {
+&"character": "Joueur",
+&"id": "433",
+&"next_id": "434",
+&"static_id": "",
+&"text": "Carbone 4 dit vraiment ça ?",
+&"type": "dialogue"
+},
+"434": {
+&"character": "Joueur",
+&"id": "434",
+&"next_id": "436",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"435": {
+&"id": "435",
+&"next_id": "436",
+&"type": ""
+},
+"436": {
+&"id": "436",
+&"next_id": "437",
+&"responses": PackedStringArray("436", "441", "447", "455"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Carbone 4, c'est sérieux ?",
+&"type": "response"
+},
+"437": {
+&"character": "Joueur",
+&"id": "437",
+&"next_id": "438",
+&"static_id": "",
+&"text": "Carbone 4, c'est même pas sérieux comme source.",
+&"type": "dialogue"
+},
+"438": {
+&"character": "Léa",
+&"id": "438",
+&"next_id": "439",
+&"static_id": "",
+&"text": "Si, c'est un cabinet reconnu ! Tu dis ça parce que ça t'arrange.",
+&"type": "dialogue"
+},
+"439": {
+&"id": "439",
+&"is_snippet": false,
+&"next_id": "433",
+&"next_id_after": "",
+&"type": "goto"
+},
+"44": {
+&"character": "Joueur",
+&"id": "44",
+&"next_id": "45",
+&"static_id": "",
+&"text": "Prouvé... vraiment ?",
+&"type": "dialogue"
+},
+"440": {
+&"id": "440",
+&"next_id": "441",
+&"type": ""
+},
+"441": {
+&"id": "441",
+&"next_id": "442",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Tu l'as lue, l'étude ?",
+&"type": "response"
+},
+"442": {
+&"character": "Joueur",
+&"id": "442",
+&"next_id": "443",
+&"static_id": "",
+&"text": "Tu l'as lue en entier, cette étude ?",
+&"type": "dialogue"
+},
+"443": {
+&"character": "Léa",
+&"id": "443",
+&"next_id": "444",
+&"static_id": "",
+&"text": "Euh... J'ai lu un article dessus. C'est pareil, non ?",
+&"type": "dialogue"
+},
+"444": {
+&"character": "Joueur",
+&"id": "444",
+&"next_id": "445",
+&"static_id": "",
+&"text": "(Pas vraiment. Mais moi, j'ai l'étude dans mon dossier.)",
+&"type": "dialogue"
+},
+"445": {
+&"id": "445",
+&"is_snippet": false,
+&"next_id": "433",
+&"next_id_after": "",
+&"type": "goto"
+},
+"446": {
+&"id": "446",
+&"next_id": "447",
+&"type": ""
+},
+"447": {
+&"id": "447",
+&"next_id": "448",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"448": {
+&"character": "Joueur",
+&"id": "448",
+&"next_id": "449",
+&"static_id": "",
+&"text": "L'étude s'appelle « Faire sa part ? », elle date de 2019.",
+&"type": "dialogue"
+},
+"449": {
+&"character": "Joueur",
+&"id": "449",
+&"next_id": "450",
+&"static_id": "",
+&"text": "Elle dit que les gestes individuels réalistes font baisser notre empreinte d'environ 25 %. Et jusqu'à 45 % avec un effort vraiment héroïque.",
+&"type": "dialogue"
+},
+"45": {
+&"character": "Joueur",
+&"id": "45",
+&"next_id": "47",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"450": {
+&"character": "Joueur",
+&"id": "450",
+&"next_id": "451",
+&"static_id": "",
+&"text": "Le reste dépend de l'État et des entreprises : les transports, l'énergie, l'industrie.",
+&"type": "dialogue"
+},
+"451": {
+&"character": "Léa",
+&"id": "451",
+&"next_id": "452",
+&"static_id": "",
+&"text": "Oh... Donc c'est l'inverse de ce que je disais. Les gestes, c'est un quart, pas 80 %.",
+&"type": "dialogue"
+},
+"452": {
+&"character": "Léa",
+&"id": "452",
+&"next_id": "453",
+&"static_id": "",
+&"text": "Mais un quart, c'est déjà énorme ! Faut quand même les faire, hein. Bon, je me suis plantée, désolée.",
+&"type": "dialogue"
+},
+"453": {
+&"id": "453",
+&"is_snippet": false,
+&"next_id": "463",
+&"next_id_after": "",
+&"type": "goto"
+},
+"454": {
+&"id": "454",
+&"next_id": "455",
+&"type": ""
+},
+"455": {
+&"id": "455",
+&"next_id": "456",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"456": {
+&"character": "Joueur",
+&"id": "456",
+&"next_id": "457",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"457": {
+&"character": "Léa",
+&"id": "457",
+&"next_id": "458",
+&"static_id": "",
+&"text": "Carbone 4 l'a dit, donc c'est validé !",
+&"type": "dialogue"
+},
+"458": {
+&"character": "Joueur",
+&"id": "458",
+&"next_id": "459",
+&"static_id": "",
+&"text": "(J'ai cette étude. Elle ne dit pas ça.)",
+&"type": "dialogue"
+},
+"459": {
+&"id": "459",
+&"is_snippet": false,
+&"next_id": "433",
+&"next_id_after": "",
+&"type": "goto"
+},
+"46": {
+&"id": "46",
+&"next_id": "47",
+&"type": ""
+},
+"461": {
+&"id": "461",
+&"next_id": "462",
+&"type": ""
+},
+"462": {
+&"id": "462",
+&"next_id": "463",
+&"type": "cue"
+},
+"463": {
+&"character": "Léa",
+&"id": "463",
+&"next_id": "464",
+&"static_id": "",
+&"text": "En tout cas, un Français émet en moyenne autour de 9 tonnes de CO2 par an. Et pour tenir les objectifs climat, il faudrait descendre vers 2 tonnes.",
+&"type": "dialogue"
+},
+"464": {
+&"id": "464",
+&"is_snippet": false,
+&"next_id": "467",
+&"next_id_after": "",
+&"type": "goto"
+},
+"465": {
+&"id": "465",
+&"next_id": "466",
+&"type": ""
+},
+"466": {
+&"id": "466",
+&"next_id": "467",
+&"type": "cue"
+},
+"467": {
+&"character": "Joueur",
+&"id": "467",
+&"next_id": "468",
+&"static_id": "",
+&"text": "9 tonnes aujourd'hui, 2 tonnes à viser...",
+&"type": "dialogue"
+},
+"468": {
+&"character": "Joueur",
+&"id": "468",
+&"next_id": "470",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"469": {
+&"id": "469",
+&"next_id": "470",
+&"type": ""
+},
+"47": {
+&"id": "47",
+&"next_id": "48",
+&"responses": PackedStringArray("47", "52", "58", "64"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Prouvé par qui ?",
+&"type": "response"
+},
+"470": {
+&"id": "470",
+&"next_id": "471",
+&"responses": PackedStringArray("470", "475", "480", "485"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "2 tonnes, c'est impossible",
+&"type": "response"
+},
+"471": {
+&"character": "Joueur",
+&"id": "471",
+&"next_id": "472",
+&"static_id": "",
+&"text": "2 tonnes ? C'est impossible, autant abandonner tout de suite.",
+&"type": "dialogue"
+},
+"472": {
+&"character": "Léa",
+&"id": "472",
+&"next_id": "473",
+&"static_id": "",
+&"text": "Bah non ! C'est difficile, mais c'est l'objectif officiel. Abandonner, c'est pas une option.",
+&"type": "dialogue"
+},
+"473": {
+&"id": "473",
+&"is_snippet": false,
+&"next_id": "467",
+&"next_id_after": "",
+&"type": "goto"
+},
+"474": {
+&"id": "474",
+&"next_id": "475",
+&"type": ""
+},
+"475": {
+&"id": "475",
+&"next_id": "476",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "C'est en quelle année ?",
+&"type": "response"
+},
+"476": {
+&"character": "Joueur",
+&"id": "476",
+&"next_id": "477",
+&"static_id": "",
+&"text": "Ces 9 tonnes, c'est quelle année, quelle méthode, quel organisme ?",
+&"type": "dialogue"
+},
+"477": {
+&"character": "Léa",
+&"id": "477",
+&"next_id": "478",
+&"static_id": "",
+&"text": "C'est le chiffre officiel du ministère ! Tu vas pas chipoter sur une demi-tonne ?",
+&"type": "dialogue"
+},
+"478": {
+&"id": "478",
+&"is_snippet": false,
+&"next_id": "467",
+&"next_id_after": "",
+&"type": "goto"
+},
+"479": {
+&"id": "479",
+&"next_id": "480",
+&"type": ""
+},
+"48": {
+&"character": "Joueur",
+&"id": "48",
+&"next_id": "49",
+&"static_id": "",
+&"text": "« Prouvé », d'accord. Mais par qui ? Tu as une source ?",
+&"type": "dialogue"
+},
+"480": {
+&"id": "480",
+&"next_id": "481",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"481": {
+&"character": "Joueur",
+&"id": "481",
+&"next_id": "482",
+&"static_id": "",
+&"text": "Ma fiche sur l'empreinte carbone dit...",
+&"type": "dialogue"
+},
+"482": {
+&"character": "Léa",
+&"id": "482",
+&"next_id": "483",
+&"static_id": "",
+&"text": "...à peu près 9 tonnes ? Bah c'est ce que je viens de dire !",
+&"type": "dialogue"
+},
+"483": {
+&"id": "483",
+&"is_snippet": false,
+&"next_id": "467",
+&"next_id_after": "",
+&"type": "goto"
+},
+"484": {
+&"id": "484",
+&"next_id": "485",
+&"type": ""
+},
+"485": {
+&"id": "485",
+&"next_id": "486",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"486": {
+&"character": "Joueur",
+&"id": "486",
+&"next_id": "487",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"487": {
+&"character": "Joueur",
+&"id": "487",
+&"next_id": "488",
+&"static_id": "",
+&"text": "(C'est exact. Elle a même la bonne source.)",
+&"type": "dialogue"
+},
+"488": {
+&"character": "Léa",
+&"id": "488",
+&"next_id": "489",
+&"static_id": "",
+&"text": "Voilà, on est d'accord ! Ça fait du bien.",
+&"type": "dialogue"
+},
+"489": {
+&"id": "489",
+&"is_snippet": false,
+&"next_id": "492",
+&"next_id_after": "",
+&"type": "goto"
+},
+"49": {
+&"character": "Léa",
+&"id": "49",
+&"next_id": "50",
+&"static_id": "",
+&"text": "Euh... oui ! C'est l'ADEME. Ils parlent de... 200 000 emplois sur dix ans, je crois.",
+&"type": "dialogue"
+},
+"490": {
+&"id": "490",
+&"next_id": "491",
+&"type": ""
+},
+"491": {
+&"id": "491",
+&"next_id": "492",
+&"type": "cue"
+},
+"492": {
+&"character": "Joueur",
+&"id": "492",
+&"next_id": "493",
+&"static_id": "",
+&"text": "Donc : les gestes de chacun comptent, autour d'un quart de l'effort. Le reste, c'est collectif.",
+&"type": "dialogue"
+},
+"493": {
+&"character": "Léa",
+&"id": "493",
+&"next_id": "494",
+&"static_id": "",
+&"text": "Tout le monde doit s'y mettre, mais pas que les citoyens. Ok, je valide !",
+&"type": "dialogue"
+},
+"494": {
+&"id": "494",
+&"is_snippet": false,
+&"next_id": "501",
+&"next_id_after": "",
+&"type": "goto"
+},
+"499": {
+&"id": "499",
+&"next_id": "500",
+&"type": ""
+},
+"50": {
+&"id": "50",
+&"is_snippet": false,
+&"next_id": "72",
+&"next_id_after": "",
+&"type": "goto"
+},
+"500": {
+&"id": "500",
+&"next_id": "501",
+&"type": "cue"
+},
+"501": {
+&"character": "Joueur",
+&"id": "501",
+&"next_id": "502",
+&"static_id": "",
+&"text": "Dernière partie : les transports. Comment on se déplace demain ?",
+&"type": "dialogue"
+},
+"502": {
+&"character": "Léa",
+&"id": "502",
+&"next_id": "503",
+&"static_id": "",
+&"text": "En train ! Et à vélo ! J'ai plein d'idées là-dessus.",
+&"type": "dialogue"
+},
+"503": {
+&"id": "503",
+&"is_snippet": false,
+&"next_id": "507",
+&"next_id_after": "",
+&"type": "goto"
+},
+"505": {
+&"id": "505",
+&"next_id": "506",
+&"type": ""
+},
+"506": {
+&"id": "506",
+&"next_id": "507",
+&"type": "cue"
+},
+"507": {
+&"character": "Léa",
+&"id": "507",
+&"next_id": "508",
+&"static_id": "",
+&"text": "Déjà, il faut savoir que les transports, c'est le premier secteur émetteur de gaz à effet de serre en France.",
+&"type": "dialogue"
+},
+"508": {
+&"id": "508",
+&"is_snippet": false,
+&"next_id": "511",
+&"next_id_after": "",
+&"type": "goto"
+},
+"509": {
+&"id": "509",
+&"next_id": "510",
+&"type": ""
+},
+"51": {
+&"id": "51",
+&"next_id": "52",
+&"type": ""
+},
+"510": {
+&"id": "510",
+&"next_id": "511",
+&"type": "cue"
+},
+"511": {
+&"character": "Joueur",
+&"id": "511",
+&"next_id": "512",
+&"static_id": "",
+&"text": "Le premier secteur émetteur...",
+&"type": "dialogue"
+},
+"512": {
+&"character": "Joueur",
+&"id": "512",
+&"next_id": "514",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"513": {
+&"id": "513",
+&"next_id": "514",
+&"type": ""
+},
+"514": {
+&"id": "514",
+&"next_id": "515",
+&"responses": PackedStringArray("514", "519", "524", "529"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "C'est l'industrie !",
+&"type": "response"
+},
+"515": {
+&"character": "Joueur",
+&"id": "515",
+&"next_id": "516",
+&"static_id": "",
+&"text": "Non, c'est l'industrie qui pollue le plus !",
+&"type": "dialogue"
+},
+"516": {
+&"character": "Léa",
+&"id": "516",
+&"next_id": "517",
+&"static_id": "",
+&"text": "Euh, non, je suis sûre de moi sur ce coup-là. Les transports, c'est environ un tiers des émissions.",
+&"type": "dialogue"
+},
+"517": {
+&"id": "517",
+&"is_snippet": false,
+&"next_id": "511",
+&"next_id_after": "",
+&"type": "goto"
+},
+"518": {
+&"id": "518",
+&"next_id": "519",
+&"type": ""
+},
+"519": {
+&"id": "519",
+&"next_id": "520",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Et les avions des riches ?",
+&"type": "response"
+},
+"52": {
+&"id": "52",
+&"next_id": "53",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Tu inventes !",
+&"type": "response"
+},
+"520": {
+&"character": "Joueur",
+&"id": "520",
+&"next_id": "521",
+&"static_id": "",
+&"text": "Et les jets privés des milliardaires, on en parle ?",
+&"type": "dialogue"
+},
+"521": {
+&"character": "Léa",
+&"id": "521",
+&"next_id": "522",
+&"static_id": "",
+&"text": "Si tu veux, mais ça ne change pas ce que je viens de dire !",
+&"type": "dialogue"
+},
+"522": {
+&"id": "522",
+&"is_snippet": false,
+&"next_id": "511",
+&"next_id_after": "",
+&"type": "goto"
+},
+"523": {
+&"id": "523",
+&"next_id": "524",
+&"type": ""
+},
+"524": {
+&"id": "524",
+&"next_id": "525",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"525": {
+&"character": "Joueur",
+&"id": "525",
+&"next_id": "526",
+&"static_id": "",
+&"text": "D'après le bilan RTE...",
+&"type": "dialogue"
+},
+"526": {
+&"character": "Léa",
+&"id": "526",
+&"next_id": "527",
+&"static_id": "",
+&"text": "C'est sur l'électricité, ça. Pas sur les transports !",
+&"type": "dialogue"
+},
+"527": {
+&"id": "527",
+&"is_snippet": false,
+&"next_id": "511",
+&"next_id_after": "",
+&"type": "goto"
+},
+"528": {
+&"id": "528",
+&"next_id": "529",
+&"type": ""
+},
+"529": {
+&"id": "529",
+&"next_id": "530",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"53": {
+&"character": "Joueur",
+&"id": "53",
+&"next_id": "54",
+&"static_id": "",
+&"text": "Arrête, tu sors ce chiffre de nulle part pour faire joli !",
+&"type": "dialogue"
+},
+"530": {
+&"character": "Joueur",
+&"id": "530",
+&"next_id": "531",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"531": {
+&"character": "Joueur",
+&"id": "531",
+&"next_id": "532",
+&"static_id": "",
+&"text": "(C'est vrai. Rien à contester.)",
+&"type": "dialogue"
+},
+"532": {
+&"character": "Léa",
+&"id": "532",
+&"next_id": "533",
+&"static_id": "",
+&"text": "Donc c'est là qu'il faut agir en priorité !",
+&"type": "dialogue"
+},
+"533": {
+&"id": "533",
+&"is_snippet": false,
+&"next_id": "537",
+&"next_id_after": "",
+&"type": "goto"
+},
+"535": {
+&"id": "535",
+&"next_id": "536",
+&"type": ""
+},
+"536": {
+&"id": "536",
+&"next_id": "537",
+&"type": "cue"
+},
+"537": {
+&"character": "Léa",
+&"id": "537",
+&"next_id": "538",
+&"static_id": "",
+&"text": "Et la solution, c'est le train. Parce que le train, ça ne pollue pas. Zéro. Nada !",
+&"type": "dialogue"
+},
+"538": {
+&"id": "538",
+&"is_snippet": false,
+&"next_id": "541",
+&"next_id_after": "",
+&"type": "goto"
+},
+"539": {
+&"id": "539",
+&"next_id": "540",
+&"type": ""
+},
+"54": {
+&"character": "Léa",
+&"id": "54",
+&"next_id": "55",
+&"static_id": "",
+&"text": "Hé ! Je n'invente rien, moi... C'est juste que je n'ai pas le chiffre exact sous la main.",
+&"type": "dialogue"
+},
+"540": {
+&"id": "540",
+&"next_id": "541",
+&"type": "cue"
+},
+"541": {
+&"character": "Joueur",
+&"id": "541",
+&"next_id": "542",
+&"static_id": "",
+&"text": "Zéro pollution... Vraiment ?",
+&"type": "dialogue"
+},
+"542": {
+&"character": "Joueur",
+&"id": "542",
+&"next_id": "544",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"543": {
+&"id": "543",
+&"next_id": "544",
+&"type": ""
+},
+"544": {
+&"id": "544",
+&"next_id": "545",
+&"responses": PackedStringArray("544", "550", "556", "561"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Zéro, tous les trains ?",
+&"type": "response"
+},
+"545": {
+&"character": "Joueur",
+&"id": "545",
+&"next_id": "546",
+&"static_id": "",
+&"text": "Zéro ? Même les TER au diesel ? Et la construction des voies ?",
+&"type": "dialogue"
+},
+"546": {
+&"character": "Léa",
+&"id": "546",
+&"next_id": "547",
+&"static_id": "",
+&"text": "Ah... Bon, oui, les trains diesel, ça pollue. Et construire des voies aussi.",
+&"type": "dialogue"
+},
+"547": {
+&"character": "Léa",
+&"id": "547",
+&"next_id": "548",
+&"static_id": "",
+&"text": "Disons que le train électrique pollue beaucoup, beaucoup moins que la voiture. Mais pas zéro. Pardon !",
+&"type": "dialogue"
+},
+"548": {
+&"id": "548",
+&"is_snippet": false,
+&"next_id": "569",
+&"next_id_after": "",
+&"type": "goto"
+},
+"549": {
+&"id": "549",
+&"next_id": "550",
+&"type": ""
+},
+"55": {
+&"character": "Léa",
+&"id": "55",
+&"next_id": "56",
+&"static_id": "",
+&"text": "Bref, la rénovation, ça crée énormément d'emplois, c'est sûr.",
+&"type": "dialogue"
+},
+"550": {
+&"id": "550",
+&"next_id": "551",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Le train, c'est trop cher !",
+&"type": "response"
+},
+"551": {
+&"character": "Joueur",
+&"id": "551",
+&"next_id": "552",
+&"static_id": "",
+&"text": "Ouais, mais le train, c'est hors de prix !",
+&"type": "dialogue"
+},
+"552": {
+&"character": "Léa",
+&"id": "552",
+&"next_id": "553",
+&"static_id": "",
+&"text": "Ça, c'est vrai que c'est cher... Mais on parlait de pollution, là.",
+&"type": "dialogue"
+},
+"553": {
+&"character": "Léa",
+&"id": "553",
+&"next_id": "554",
+&"static_id": "",
+&"text": "Donc je disais : le train, zéro pollution.",
+&"type": "dialogue"
+},
+"554": {
+&"id": "554",
+&"is_snippet": false,
+&"next_id": "541",
+&"next_id_after": "",
+&"type": "goto"
+},
+"555": {
+&"id": "555",
+&"next_id": "556",
+&"type": ""
+},
+"556": {
+&"id": "556",
+&"next_id": "557",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"557": {
+&"character": "Joueur",
+&"id": "557",
+&"next_id": "558",
+&"static_id": "",
+&"text": "Ton programme dit...",
+&"type": "dialogue"
+},
+"558": {
+&"character": "Léa",
+&"id": "558",
+&"next_id": "559",
+&"static_id": "",
+&"text": "Mon programme ne parle pas de la pollution des trains. Tu cherches quoi ?",
+&"type": "dialogue"
+},
+"559": {
+&"id": "559",
+&"is_snippet": false,
+&"next_id": "541",
+&"next_id_after": "",
+&"type": "goto"
+},
+"56": {
+&"id": "56",
+&"is_snippet": false,
+&"next_id": "44",
+&"next_id_after": "",
+&"type": "goto"
+},
+"560": {
+&"id": "560",
+&"next_id": "561",
+&"type": ""
+},
+"561": {
+&"id": "561",
+&"next_id": "562",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"562": {
+&"character": "Joueur",
+&"id": "562",
+&"next_id": "563",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"563": {
+&"character": "Léa",
+&"id": "563",
+&"next_id": "564",
+&"static_id": "",
+&"text": "Le train, c'est 100 % propre ! Prenez tous le train !",
+&"type": "dialogue"
+},
+"564": {
+&"character": "Joueur",
+&"id": "564",
+&"next_id": "565",
+&"static_id": "",
+&"text": "(« Zéro », c'est exagéré. Je devrais la faire nuancer.)",
+&"type": "dialogue"
+},
+"565": {
+&"id": "565",
+&"is_snippet": false,
+&"next_id": "541",
+&"next_id_after": "",
+&"type": "goto"
+},
+"567": {
+&"id": "567",
+&"next_id": "568",
+&"type": ""
+},
+"568": {
+&"id": "568",
+&"next_id": "569",
+&"type": "cue"
+},
+"569": {
+&"character": "Léa",
+&"id": "569",
+&"next_id": "570",
+&"static_id": "",
+&"text": "Et avec mon programme, on ouvre 50 nouvelles lignes de train de nuit d'ici 2027 !",
+&"type": "dialogue"
+},
+"57": {
+&"id": "57",
+&"next_id": "58",
+&"type": ""
+},
+"570": {
+&"id": "570",
+&"is_snippet": false,
+&"next_id": "573",
+&"next_id_after": "",
+&"type": "goto"
+},
+"571": {
+&"id": "571",
+&"next_id": "572",
+&"type": ""
+},
+"572": {
+&"id": "572",
+&"next_id": "573",
+&"type": "cue"
+},
+"573": {
+&"character": "Joueur",
+&"id": "573",
+&"next_id": "574",
+&"static_id": "",
+&"text": "50 lignes d'ici 2027... C'est ce qui est écrit ?",
+&"type": "dialogue"
+},
+"574": {
+&"character": "Joueur",
+&"id": "574",
+&"next_id": "576",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"575": {
+&"id": "575",
+&"next_id": "576",
+&"type": ""
+},
+"576": {
+&"id": "576",
+&"next_id": "577",
+&"responses": PackedStringArray("576", "581", "586", "592"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "2027, c'est demain !",
+&"type": "response"
+},
+"577": {
+&"character": "Joueur",
+&"id": "577",
+&"next_id": "578",
+&"static_id": "",
+&"text": "2027, c'est dans pas longtemps, tu ne pourras jamais !",
+&"type": "dialogue"
+},
+"578": {
+&"character": "Léa",
+&"id": "578",
+&"next_id": "579",
+&"static_id": "",
+&"text": "Si on s'y met tout de suite, pourquoi pas ? Faut être optimiste !",
+&"type": "dialogue"
+},
+"579": {
+&"id": "579",
+&"is_snippet": false,
+&"next_id": "573",
+&"next_id_after": "",
+&"type": "goto"
+},
+"58": {
+&"id": "58",
+&"next_id": "59",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"580": {
+&"id": "580",
+&"next_id": "581",
+&"type": ""
+},
+"581": {
+&"id": "581",
+&"next_id": "582",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Personne prend le train de nuit",
+&"type": "response"
+},
+"582": {
+&"character": "Joueur",
+&"id": "582",
+&"next_id": "583",
+&"static_id": "",
+&"text": "De toute façon, personne ne prend le train de nuit.",
+&"type": "dialogue"
+},
+"583": {
+&"character": "Léa",
+&"id": "583",
+&"next_id": "584",
+&"static_id": "",
+&"text": "Bah si ! Il y a plein de gens qui adorent ça. Tu as des chiffres ?",
+&"type": "dialogue"
+},
+"584": {
+&"id": "584",
+&"is_snippet": false,
+&"next_id": "573",
+&"next_id_after": "",
+&"type": "goto"
+},
+"585": {
+&"id": "585",
+&"next_id": "586",
+&"type": ""
+},
+"586": {
+&"id": "586",
+&"next_id": "587",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"587": {
+&"character": "Joueur",
+&"id": "587",
+&"next_id": "588",
+&"static_id": "",
+&"text": "Je reprends ton programme, page transports. C'est écrit 10 lignes de nuit, et d'ici 2030. Pas 50 en 2027.",
+&"type": "dialogue"
+},
+"588": {
+&"character": "Léa",
+&"id": "588",
+&"next_id": "589",
+&"static_id": "",
+&"text": "Oh là là... Oui. 10 lignes, 2030. J'ai encore mélangé, c'est la soirée des chiffres, là !",
+&"type": "dialogue"
+},
+"589": {
+&"character": "Léa",
+&"id": "589",
+&"next_id": "590",
+&"static_id": "",
+&"text": "Merci. Faut vraiment que je relise mon programme avant les lives, moi.",
+&"type": "dialogue"
+},
+"59": {
+&"character": "Joueur",
+&"id": "59",
+&"next_id": "60",
+&"static_id": "",
+&"text": "Regarde ce rapport de l'ADEME !",
+&"type": "dialogue"
+},
+"590": {
+&"id": "590",
+&"is_snippet": false,
+&"next_id": "600",
+&"next_id_after": "",
+&"type": "goto"
+},
+"591": {
+&"id": "591",
+&"next_id": "592",
+&"type": ""
+},
+"592": {
+&"id": "592",
+&"next_id": "593",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"593": {
+&"character": "Joueur",
+&"id": "593",
+&"next_id": "594",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"594": {
+&"character": "Léa",
+&"id": "594",
+&"next_id": "595",
+&"static_id": "",
+&"text": "50 lignes ! C'est ça, mon ambition !",
+&"type": "dialogue"
+},
+"595": {
+&"character": "Joueur",
+&"id": "595",
+&"next_id": "596",
+&"static_id": "",
+&"text": "(Son programme est dans mon dossier. Je devrais le ressortir.)",
+&"type": "dialogue"
+},
+"596": {
+&"id": "596",
+&"is_snippet": false,
+&"next_id": "573",
+&"next_id_after": "",
+&"type": "goto"
+},
+"598": {
+&"id": "598",
+&"next_id": "599",
+&"type": ""
+},
+"599": {
+&"id": "599",
+&"next_id": "600",
+&"type": "cue"
+},
+"60": {
+&"character": "Léa",
+&"id": "60",
+&"next_id": "61",
+&"static_id": "",
+&"text": "Attends... je n'ai même pas encore donné de chiffre. Tu réponds à quoi, là ?",
+&"type": "dialogue"
+},
+"600": {
+&"character": "Léa",
+&"id": "600",
+&"next_id": "601",
+&"static_id": "",
+&"text": "Bref, avec l'écologie, tout le monde sera gagnant. Personne ne perdra rien !",
+&"type": "dialogue"
+},
+"601": {
+&"id": "601",
+&"is_snippet": false,
+&"next_id": "604",
+&"next_id_after": "",
+&"type": "goto"
+},
+"602": {
+&"id": "602",
+&"next_id": "603",
+&"type": ""
+},
+"603": {
+&"id": "603",
+&"next_id": "604",
+&"type": "cue"
+},
+"604": {
+&"character": "Joueur",
+&"id": "604",
+&"next_id": "605",
+&"static_id": "",
+&"text": "Personne ne perdra rien...",
+&"type": "dialogue"
+},
+"605": {
+&"character": "Joueur",
+&"id": "605",
+&"next_id": "607",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"606": {
+&"id": "606",
+&"next_id": "607",
+&"type": ""
+},
+"607": {
+&"id": "607",
+&"next_id": "608",
+&"responses": PackedStringArray("607", "613", "619", "624"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "L'écologie, c'est punitif !",
+&"type": "response"
+},
+"608": {
+&"character": "Joueur",
+&"id": "608",
+&"next_id": "609",
+&"static_id": "",
+&"text": "Mais non, l'écologie, c'est que des interdictions et des taxes !",
+&"type": "dialogue"
+},
+"609": {
+&"character": "Léa",
+&"id": "609",
+&"next_id": "610",
+&"static_id": "",
+&"text": "Hé, c'est aussi caricatural que ce que je viens de dire, ça !",
+&"type": "dialogue"
+},
+"61": {
+&"character": "Léa",
+&"id": "61",
+&"next_id": "62",
+&"static_id": "",
+&"text": "Donc je disais : des centaines de milliers d'emplois avec la rénovation !",
+&"type": "dialogue"
+},
+"610": {
+&"character": "Léa",
+&"id": "610",
+&"next_id": "611",
+&"static_id": "",
+&"text": "Je disais : tout le monde sera gagnant.",
+&"type": "dialogue"
+},
+"611": {
+&"id": "611",
+&"is_snippet": false,
+&"next_id": "604",
+&"next_id_after": "",
+&"type": "goto"
+},
+"612": {
+&"id": "612",
+&"next_id": "613",
+&"type": ""
+},
+"613": {
+&"id": "613",
+&"next_id": "614",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "Et ceux sans train ?",
+&"type": "response"
+},
+"614": {
+&"character": "Joueur",
+&"id": "614",
+&"next_id": "615",
+&"static_id": "",
+&"text": "Personne ? Et ceux qui vivent loin d'une gare, qui n'ont pas d'autre choix que la voiture ?",
+&"type": "dialogue"
+},
+"615": {
+&"character": "Léa",
+&"id": "615",
+&"next_id": "616",
+&"static_id": "",
+&"text": "...Ah. Oui. Les gens à la campagne, à 40 km du premier train...",
+&"type": "dialogue"
+},
+"616": {
+&"character": "Léa",
+&"id": "616",
+&"next_id": "617",
+&"static_id": "",
+&"text": "Ok. Pour eux, il faut des solutions avant de leur demander quoi que ce soit. Sinon, ils perdent, c'est vrai.",
+&"type": "dialogue"
+},
+"617": {
+&"id": "617",
+&"is_snippet": false,
+&"next_id": "635",
+&"next_id_after": "",
+&"type": "goto"
+},
+"618": {
+&"id": "618",
+&"next_id": "619",
+&"type": ""
+},
+"619": {
+&"id": "619",
+&"next_id": "620",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"62": {
+&"id": "62",
+&"is_snippet": false,
+&"next_id": "44",
+&"next_id_after": "",
+&"type": "goto"
+},
+"620": {
+&"character": "Joueur",
+&"id": "620",
+&"next_id": "621",
+&"static_id": "",
+&"text": "L'étude de Carbone 4 dit...",
+&"type": "dialogue"
+},
+"621": {
+&"character": "Léa",
+&"id": "621",
+&"next_id": "622",
+&"static_id": "",
+&"text": "Qu'il y a des perdants ? Je ne crois pas qu'elle parle de ça.",
+&"type": "dialogue"
+},
+"622": {
+&"id": "622",
+&"is_snippet": false,
+&"next_id": "604",
+&"next_id_after": "",
+&"type": "goto"
+},
+"623": {
+&"id": "623",
+&"next_id": "624",
+&"type": ""
+},
+"624": {
+&"id": "624",
+&"next_id": "625",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"625": {
+&"character": "Joueur",
+&"id": "625",
+&"next_id": "626",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"626": {
+&"character": "Léa",
+&"id": "626",
+&"next_id": "627",
+&"static_id": "",
+&"text": "Voilà ! Que du positif !",
+&"type": "dialogue"
+},
+"627": {
+&"character": "Joueur",
+&"id": "627",
+&"next_id": "628",
+&"static_id": "",
+&"text": "(« Personne », c'est trop général. Il faut penser à ceux qui n'ont pas le choix.)",
+&"type": "dialogue"
+},
+"628": {
+&"id": "628",
+&"is_snippet": false,
+&"next_id": "604",
+&"next_id_after": "",
+&"type": "goto"
+},
+"63": {
+&"id": "63",
+&"next_id": "64",
+&"type": ""
+},
+"633": {
+&"id": "633",
+&"next_id": "634",
+&"type": ""
+},
+"634": {
+&"id": "634",
+&"next_id": "635",
+&"type": "cue"
+},
+"635": {
+&"character": "Joueur",
+&"id": "635",
+&"next_id": "636",
+&"static_id": "",
+&"text": "On arrive à la fin. Léa, un dernier mot ?",
+&"type": "dialogue"
+},
+"636": {
+&"character": "Léa",
+&"id": "636",
+&"next_id": "637",
+&"static_id": "",
+&"text": "Merci pour ce débat ! J'ai fait des erreurs, mais j'ai appris plein de trucs.",
+&"type": "dialogue"
+},
+"637": {
+&"character": "Léa",
+&"id": "637",
+&"next_id": "638",
+&"static_id": "",
+&"text": "Et je reste convaincue : l'écologie, c'est l'avenir. Juste... avec les bons chiffres !",
+&"type": "dialogue"
+},
+"638": {
+&"character": "Joueur",
+&"id": "638",
+&"next_id": "639",
+&"static_id": "",
+&"text": "Merci Léa. Ce soir, on a débattu avec des faits, et c'était ça le but.",
+&"type": "dialogue"
+},
+"639": {
+&"character": "Joueur",
+&"id": "639",
+&"next_id": "640",
+&"static_id": "",
+&"text": "À bientôt pour un nouveau débat !",
+&"type": "dialogue"
+},
+"64": {
+&"id": "64",
+&"next_id": "65",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"640": {
+&"id": "640",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"641": {
+&"id": "641",
+&"next_id": "642",
+&"type": ""
+},
+"642": {
+&"id": "642",
+&"is_snippet": false,
+&"next_id": "end",
+&"next_id_after": "",
+&"type": "goto"
+},
+"65": {
+&"character": "Joueur",
+&"id": "65",
+&"next_id": "66",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+},
+"66": {
+&"character": "Léa",
+&"id": "66",
+&"next_id": "67",
+&"static_id": "",
+&"text": "Tu vois, même lui est d'accord ! Des centaines de milliers d'emplois !",
+&"type": "dialogue"
+},
+"67": {
+&"character": "Joueur",
+&"id": "67",
+&"next_id": "68",
+&"static_id": "",
+&"text": "(Je ne peux pas laisser passer un chiffre sans source...)",
+&"type": "dialogue"
+},
+"68": {
+&"id": "68",
+&"is_snippet": false,
+&"next_id": "44",
+&"next_id_after": "",
+&"type": "goto"
+},
+"70": {
+&"id": "70",
+&"next_id": "71",
+&"type": ""
+},
+"71": {
+&"id": "71",
+&"next_id": "72",
+&"type": "cue"
+},
+"72": {
+&"character": "Léa",
+&"id": "72",
+&"next_id": "73",
+&"static_id": "",
+&"text": "Donc voilà : 200 000 emplois, l'ADEME l'a dit. C'est acquis !",
+&"type": "dialogue"
+},
+"73": {
+&"id": "73",
+&"is_snippet": false,
+&"next_id": "76",
+&"next_id_after": "",
+&"type": "goto"
+},
+"74": {
+&"id": "74",
+&"next_id": "75",
+&"type": ""
+},
+"75": {
+&"id": "75",
+&"next_id": "76",
+&"type": "cue"
+},
+"76": {
+&"character": "Joueur",
+&"id": "76",
+&"next_id": "77",
+&"static_id": "",
+&"text": "Acquis... Qu'est-ce que dit vraiment ce rapport ?",
+&"type": "dialogue"
+},
+"77": {
+&"character": "Joueur",
+&"id": "77",
+&"next_id": "79",
+&"static_id": "",
+&"text": "Il me reste peu de temps pour réagir !",
+&"type": "dialogue"
+},
+"78": {
+&"id": "78",
+&"next_id": "79",
+&"type": ""
+},
+"79": {
+&"id": "79",
+&"next_id": "80",
+&"responses": PackedStringArray("79", "85", "91", "98"),
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "L'ADEME, c'est des militants",
+&"type": "response"
+},
+"80": {
+&"character": "Joueur",
+&"id": "80",
+&"next_id": "81",
+&"static_id": "",
+&"text": "L'ADEME ? C'est pas un peu des militants, ces gens-là ?",
+&"type": "dialogue"
+},
+"81": {
+&"character": "Léa",
+&"id": "81",
+&"next_id": "82",
+&"static_id": "",
+&"text": "Mais non ! C'est une agence publique, ça n'a rien à voir.",
+&"type": "dialogue"
+},
+"82": {
+&"character": "Léa",
+&"id": "82",
+&"next_id": "83",
+&"static_id": "",
+&"text": "L'ADEME parle de 200 000 emplois, point.",
+&"type": "dialogue"
+},
+"83": {
+&"id": "83",
+&"is_snippet": false,
+&"next_id": "76",
+&"next_id_after": "",
+&"type": "goto"
+},
+"84": {
+&"id": "84",
+&"next_id": "85",
+&"type": ""
+},
+"85": {
+&"id": "85",
+&"next_id": "86",
+&"static_id": "",
+&"tags": PackedStringArray("color=contre_attaque"),
+&"text": "200 000 par an ?",
+&"type": "response"
+},
+"86": {
+&"character": "Joueur",
+&"id": "86",
+&"next_id": "87",
+&"static_id": "",
+&"text": "200 000 emplois... par an ?",
+&"type": "dialogue"
+},
+"87": {
+&"character": "Léa",
+&"id": "87",
+&"next_id": "88",
+&"static_id": "",
+&"text": "Bah non, sur dix ans, je viens de le dire ! Tu m'écoutes ?",
+&"type": "dialogue"
+},
+"88": {
+&"character": "Léa",
+&"id": "88",
+&"next_id": "89",
+&"static_id": "",
+&"text": "Bon. 200 000 emplois sur dix ans, c'est acquis.",
+&"type": "dialogue"
+},
+"89": {
+&"id": "89",
+&"is_snippet": false,
+&"next_id": "76",
+&"next_id_after": "",
+&"type": "goto"
+},
+"90": {
+&"id": "90",
+&"next_id": "91",
+&"type": ""
+},
+"91": {
+&"id": "91",
+&"next_id": "92",
+&"static_id": "",
+&"tags": PackedStringArray("color=montrer_preuve"),
+&"text": "Présenter une preuve",
+&"type": "response"
+},
+"92": {
+&"character": "Joueur",
+&"id": "92",
+&"next_id": "93",
+&"static_id": "",
+&"text": "J'ai le rapport sous les yeux. Le chiffre existe, oui.",
+&"type": "dialogue"
+},
+"93": {
+&"character": "Joueur",
+&"id": "93",
+&"next_id": "94",
+&"static_id": "",
+&"text": "Mais il dépend d'un scénario avec un budget public massif pour la rénovation. Et ce budget n'a jamais été voté.",
+&"type": "dialogue"
+},
+"94": {
+&"character": "Léa",
+&"id": "94",
+&"next_id": "95",
+&"static_id": "",
+&"text": "Oh... Attends, je relis. Ah oui. « Sous réserve d'un investissement de »... Ah mince.",
+&"type": "dialogue"
+},
+"95": {
+&"character": "Léa",
+&"id": "95",
+&"next_id": "96",
+&"static_id": "",
+&"text": "Ok, tu as raison. J'ai dit « acquis » mais c'est un « si ». Je me suis emballée, pardon !",
+&"type": "dialogue"
+},
+"96": {
+&"id": "96",
+&"is_snippet": false,
+&"next_id": "106",
+&"next_id_after": "",
+&"type": "goto"
+},
+"97": {
+&"id": "97",
+&"next_id": "98",
+&"type": ""
+},
+"98": {
+&"id": "98",
+&"next_id": "99",
+&"static_id": "",
+&"tags": PackedStringArray("color=rien_faire"),
+&"text": "Ne rien faire...",
+&"type": "response"
+},
+"99": {
+&"character": "Joueur",
+&"id": "99",
+&"next_id": "100",
+&"static_id": "",
+&"text": "...",
+&"type": "dialogue"
+}
+}
+metadata/dialogue_manager_version = "4.1.0"
