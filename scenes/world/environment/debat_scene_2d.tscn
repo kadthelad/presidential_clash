@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://75npw6wev3n2"]
+
+[ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="1_67ws2"]
+[ext_resource type="Script" uid="uid://bvqn8bgdtbfh7" path="res://scenes/world/environment/debat_scene_2d.gd" id="1_es6yg"]
+[ext_resource type="PackedScene" uid="uid://b05wsuskxiwqi" path="res://scenes/ui/screens/dialog_ui.tscn" id="2_psnxp"]
+[ext_resource type="PackedScene" uid="uid://ce73a5xksh0p6" path="res://scenes/ui/screens/live_indicator.tscn" id="2_velsq"]
+[ext_resource type="PackedScene" uid="uid://k1kyfktqj5pe" path="res://scenes/world/entities/debat_character.tscn" id="3_char"]
+[ext_resource type="PackedScene" uid="uid://cnnccx42gehs" path="res://scenes/ui/screens/twitch_chat_ui.tscn" id="4_chat"]
+
+[node name="DebatScene2D" type="Node2D" unique_id=1513089126]
+script = ExtResource("1_es6yg")
+
+[node name="BGSprite2D" type="Sprite2D" parent="." unique_id=1539575142]
+scale = Vector2(23.4375, 6.421875)
+texture = ExtResource("1_67ws2")
+
+[node name="PlayerCharacter" parent="." unique_id=1204120001 instance=ExtResource("3_char")]
+unique_name_in_owner = true
+position = Vector2(-360, -20)
+character_name = "Joueur"
+sprite_tint = Color(0.45, 0.65, 1, 1)
+
+[node name="OpponentCharacter" parent="." unique_id=1204120002 instance=ExtResource("3_char")]
+unique_name_in_owner = true
+position = Vector2(360, -20)
+character_name = "Léa"
+sprite_tint = Color(0.5, 0.9, 0.5, 1)
+flip_sprite = true
+
+[node name="DialogUI" parent="." unique_id=1508286384 instance=ExtResource("2_psnxp")]
+unique_name_in_owner = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=46604853]
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1648812363]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -76.0
+offset_bottom = 40.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+
+[node name="LiveIndicator" parent="CanvasLayer/MarginContainer" unique_id=1382007138 instance=ExtResource("2_velsq")]
+layout_mode = 2
+
+[node name="TwitchChatUI" parent="CanvasLayer" unique_id=1204120003 instance=ExtResource("4_chat")]
+unique_name_in_owner = true
+
+[node name="PopupControl" type="Control" parent="CanvasLayer" unique_id=184874986]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1699914031]
+unique_name_in_owner = true
+limit_left = -1500
+limit_top = -411
+limit_right = 1500
+limit_bottom = 411
