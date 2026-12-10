@@ -355,6 +355,7 @@ layout_mode = 2
 text = "SETTINGS_RESET"
 
 [node name="BackButton" type="Button" parent="TextureRect" unique_id=1516668333]
+visible = false
 layout_mode = 1
 offset_right = 77.0
 offset_bottom = 30.0

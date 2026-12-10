@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dj5sw4mp40pav"]
+
+[ext_resource type="Script" uid="uid://bpai52xg508gj" path="res://scenes/ui/screens/history_dialog_line_ui.gd" id="1_vg1vi"]
+[ext_resource type="FontFile" uid="uid://c5cdd58pc110d" path="res://assets/fonts/dialog_font/DoppioOne-Regular.ttf" id="2_vg1vi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dkj3l"]
+bg_color = Color(0.021434633, 0.021434639, 0.021434614, 0.37254903)
+border_width_bottom = 7
+border_color = Color(0.721739, 0.625357, 0.43814233, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_5grok"]
+font_size = 19
+font_color = Color(0.9965305, 0.7801184, 0.18246636, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_d2ixq"]
+font = ExtResource("2_vg1vi")
+
+[node name="HistoryDialogLineUi" type="Panel" unique_id=1178058588]
+custom_minimum_size = Vector2(0, 120)
+custom_maximum_size = Vector2(-1, 120)
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_dkj3l")
+script = ExtResource("1_vg1vi")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1012831411]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1194993832]
+layout_mode = 2
+
+[node name="CharacterLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=323795438]
+unique_name_in_owner = true
+layout_mode = 2
+text = "CHARACTER_NAME"
+label_settings = SubResource("LabelSettings_5grok")
+
+[node name="DialogLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=544366131]
+unique_name_in_owner = true
+layout_mode = 2
+text = ":3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 :3 "
+label_settings = SubResource("LabelSettings_d2ixq")
+vertical_alignment = 1
+autowrap_mode = 1

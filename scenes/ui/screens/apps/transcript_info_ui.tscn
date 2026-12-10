@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://cb3u75lcoo713"]
+
+[ext_resource type="FontFile" uid="uid://nxju5bgyj31o" path="res://assets/fonts/transcripts/JetBrainsMono-Italic-VariableFont_wght.ttf" id="1_8ybnf"]
+[ext_resource type="Script" uid="uid://bionw05oe2y2q" path="res://scenes/ui/screens/apps/transcript_info_ui.gd" id="2_dk4mh"]
+
+[sub_resource type="Theme" id="Theme_m8dyk"]
+default_font = ExtResource("1_8ybnf")
+Label/colors/font_color = Color(0, 0, 0, 1)
+Label/colors/font_outline_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
+bg_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_m8dyk"]
+font_size = 36
+font_color = Color(0, 0, 0, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sdpoi"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_sdpoi"]
+font_size = 26
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dk4mh"]
+font_size = 36
+font_color = Color(0, 0, 0, 1)
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="TranscriptInfo" type="Control" unique_id=487089518]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 3
+theme = SubResource("Theme_m8dyk")
+script = ExtResource("2_dk4mh")
+
+[node name="BGPanel" type="Panel" parent="." unique_id=984206316]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_m8dyk")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1648597080]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="InfoContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1982491563]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MediaTitleLabel" type="Label" parent="MarginContainer/InfoContainer" unique_id=74788800]
+layout_mode = 2
+text = "MEDIA"
+label_settings = SubResource("LabelSettings_m8dyk")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/InfoContainer" unique_id=62296212]
+layout_mode = 2
+
+[node name="MediaIconTextureRect" type="TextureRect" parent="MarginContainer/InfoContainer/HBoxContainer" unique_id=1270839348]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(250, 60)
+custom_maximum_size = Vector2(250, 60)
+layout_mode = 2
+texture = SubResource("PlaceholderTexture2D_sdpoi")
+
+[node name="MediaNameLabel" type="Label" parent="MarginContainer/InfoContainer/HBoxContainer" unique_id=561942877]
+unique_name_in_owner = true
+layout_mode = 2
+text = "MEDIA_NAME"
+label_settings = SubResource("LabelSettings_sdpoi")
+
+[node name="MediaColorBarColorRect" type="ColorRect" parent="MarginContainer/InfoContainer" unique_id=310035263]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 16)
+custom_maximum_size = Vector2(-1, 16)
+layout_mode = 2
+color = Color(1, 0, 0, 1)
+
+[node name="SourcesTitleLabel" type="Label" parent="MarginContainer/InfoContainer" unique_id=103006300]
+layout_mode = 2
+text = "SOURCES"
+label_settings = SubResource("LabelSettings_dk4mh")

@@ -2,12 +2,23 @@ class_name DialogUI
 extends CanvasLayer
 
 const FLECHE := "⪢"
+## Nombre maximum de lignes parcourues pour suivre le corps d'une réponse.
+const MAX_RESPONSE_LINES := 30
+
+## Émis quand une nouvelle ligne de dialogue commence à s'afficher.
+signal dialogue_line_started(line: DialogueLine)
+## Émis quand les boutons de choix apparaissent (une fois la ligne entièrement affichée).
+signal responses_shown(responses: Array)
+## Émis quand le joueur a choisi une réponse.
+signal response_chosen(response: DialogueResponse)
 
 @export var dialogue_resource: DialogueResource
 @export var start_from_cue: String = ""
 @export var auto_start: bool = false
 @export var next_action: StringName = &"game_pass_text"
 @export var skip_action: StringName = &"game_skip_text"
+@onready var dialog_history_panel: Panel = %DialogHistoryPanel
+@onready var v_box_history_container: VBoxContainer = %VBoxHistoryContainer
 
 ## Maps a response's "color" tag (ex. [#color=attack]) to the color its button gets.
 @export var response_colors: Dictionary[String, Color] = {
@@ -29,6 +40,11 @@ var dialogue_line: DialogueLine:
 	set(value):
 		if value:
 			dialogue_line = value
+			
+			var line: HistoryDialogLineUI = preload("uid://dj5sw4mp40pav").instantiate()
+			line.setup(dialogue_line.character, dialogue_line.text)
+			v_box_history_container.add_child(line)
+			
 			apply_dialogue_line()
 		else: # Dialog fini
 			hide()
@@ -84,6 +100,7 @@ func apply_dialogue_line() -> void:
 	pass_text_label.text = "   "
 	responses_menu.hide()
 	show()
+	dialogue_line_started.emit(dialogue_line)
 	
 	speaker_name_label.visible = not dialogue_line.character.is_empty()
 	speaker_name_label.text = tr(dialogue_line.character, "dialogue")
@@ -97,6 +114,7 @@ func apply_dialogue_line() -> void:
 		responses_menu.responses = dialogue_line.responses
 		_style_responses()
 		responses_menu.show()
+		responses_shown.emit(dialogue_line.responses)
 	else:
 		is_waiting_for_input = true
 		pass_text_label.text = FLECHE
@@ -118,5 +136,51 @@ func _style_responses() -> void:
 func next(next_id: String) -> void:
 	dialogue_line = await dialogue_resource.get_next_dialogue_line(next_id, temporary_game_states)
 
+## Renvoie le nom du titre (ex. "p1_e2_choix") du fichier .dialogue qui contient la ligne
+## [param line_id]. Renvoie une chaîne vide si la ligne n'appartient à aucun titre.
+func get_cue_of_id(line_id: String) -> String:
+	line_id = _get_local_id(line_id)
+	if !line_id.is_valid_int():
+		return ""
+	
+	var target := line_id.to_int()
+	var found_cue := ""
+	var found_id := -1
+	for cue: String in dialogue_resource.cues:
+		var cue_id: String = dialogue_resource.cues[cue]
+		if !cue_id.is_valid_int():
+			continue
+		# Le titre qui contient la ligne est le plus proche avant elle
+		if cue_id.to_int() <= target and cue_id.to_int() > found_id:
+			found_cue = cue
+			found_id = cue_id.to_int()
+	return found_cue
+
+## Indique si choisir [param response] ramène au même choix, c'est-à-dire si c'est une mauvaise
+## réponse (convention des fichiers .dialogue : « l'adversaire reprend son idée et on revient
+## au choix »). Suit les lignes de la réponse jusqu'au saut ( => ) qui la termine.
+func does_response_loop_back(response: DialogueResponse) -> bool:
+	var choice_cue := get_cue_of_id(response.next_id)
+	if choice_cue.is_empty():
+		return false
+	
+	var line_id := _get_local_id(response.next_id)
+	for i: int in MAX_RESPONSE_LINES:
+		var line_data: Dictionary = dialogue_resource.lines.get(line_id, {})
+		var next_id: String = line_data.get("next_id", "")
+		if line_data.is_empty() or get_cue_of_id(next_id) != choice_cue:
+			return false
+		if next_id == dialogue_resource.cues[choice_cue]:
+			return true
+		line_id = next_id
+	return false
+
+## Les ids des lignes renvoyées par Dialogue Manager sont préfixés par l'identifiant du fichier
+## (ex. "pvppr4u8aohn@45"), alors que les ids de [member DialogueResource.lines] et
+## [member DialogueResource.cues] ne sont que le numéro de ligne (ex. "45").
+func _get_local_id(line_id: String) -> String:
+	return line_id.get_slice("@", 1) if line_id.contains("@") else line_id
+
 func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
+	response_chosen.emit(response)
 	next(response.next_id)

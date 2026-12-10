@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ctb2qsh27c0ho" path="res://assets/icons/Loupe.png" id="4_rkeoo"]
 [ext_resource type="Script" uid="uid://mjbooyfv7044" path="res://scenes/ui/screens/rotating_item.gd" id="5_sldc3"]
 [ext_resource type="Texture2D" uid="uid://dkliipjfospux" path="res://assets/textures/ui/skibidiloading.png" id="6_s818o"]
+[ext_resource type="Texture2D" uid="uid://dcuvqhtltqhc7" path="res://assets/icons/VerifyArticle.png" id="8_rkeoo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
 bg_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
@@ -37,10 +38,10 @@ corner_radius_bottom_left = 124
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_42qvo"]
 content_margin_left = 13.0
 bg_color = Color(0.2665752, 0.26657522, 0.26657507, 1)
-corner_radius_top_left = 124
-corner_radius_top_right = 124
-corner_radius_bottom_right = 124
-corner_radius_bottom_left = 124
+corner_radius_top_left = 64
+corner_radius_top_right = 64
+corner_radius_bottom_right = 64
+corner_radius_bottom_left = 64
 
 [sub_resource type="LabelSettings" id="LabelSettings_sdpoi"]
 font = ExtResource("2_x0ar0")
@@ -137,9 +138,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_constants/separation = 0
 
 [node name="TopBarPanel" type="Panel" parent="BGPanel/TopSearchBar" unique_id=859124515]
-custom_minimum_size = Vector2(0, 64)
+custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_duko6")
 
@@ -160,7 +162,7 @@ layout_mode = 2
 
 [node name="UndoButton" type="Button" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer" unique_id=693483879]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(54, 0)
+custom_minimum_size = Vector2(40, 0)
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_oturi")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_t7725")
@@ -176,13 +178,18 @@ theme_override_styles/read_only = SubResource("StyleBoxFlat_42qvo")
 placeholder_text = "INVESTIGATION_SEARCH"
 editable = false
 
-[node name="ReasearchContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar" unique_id=1273899096]
+[node name="ReasearchContainer" type="ScrollContainer" parent="BGPanel/TopSearchBar" unique_id=1681618548]
 unique_name_in_owner = true
 visible = false
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="GoogoleContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer" unique_id=1478661428]
+[node name="VBoxContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer" unique_id=1273899096]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="GoogoleContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer" unique_id=1478661428]
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
@@ -190,17 +197,17 @@ theme_override_constants/margin_left = 22
 theme_override_constants/margin_top = 24
 metadata/_edit_use_anchors_ = true
 
-[node name="MainContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/GoogoleContainer" unique_id=682238282]
+[node name="MainContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer" unique_id=682238282]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="TitleLabel" type="Label" parent="BGPanel/TopSearchBar/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=507257559]
+[node name="TitleLabel" type="Label" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer/MainContainer" unique_id=507257559]
 layout_mode = 2
 text = "GOOGOLE"
 label_settings = SubResource("LabelSettings_sdpoi")
 
-[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/TopSearchBar/ReasearchContainer/GoogoleContainer/MainContainer" unique_id=1738597991]
+[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer/MainContainer" unique_id=1738597991]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_qylas")
@@ -213,18 +220,14 @@ right_icon = ExtResource("4_rkeoo")
 icon_expand_mode = 2
 right_icon_scale = 0.65
 
-[node name="MarginContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer" unique_id=1224382496]
+[node name="ArticlesContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer" unique_id=1224382496]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/margin_left = 28
 theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 28
 
-[node name="SearchScrollContainer" type="ScrollContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/MarginContainer" unique_id=1681618548]
-layout_mode = 2
-size_flags_vertical = 3
-
-[node name="ArticlesVBoxContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/MarginContainer/SearchScrollContainer" unique_id=1856352303]
+[node name="ArticlesVBoxContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/ArticlesContainer" unique_id=1856352303]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -294,7 +297,7 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 64.0
+offset_top = 52.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
@@ -360,9 +363,42 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_g07ip")
 theme_override_styles/hover = SubResource("StyleBoxFlat_v5gdv")
 text = "INVESTIGATION_IGNORE"
 
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1420258412]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 61
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1548016797]
+custom_minimum_size = Vector2(24, 0)
+custom_maximum_size = Vector2(24, -1)
+layout_mode = 2
+size_flags_horizontal = 0
+alignment = 1
+
+[node name="VerifyButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=793681634]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 3
+offset_transform_rotation = 1.5707964
+theme_override_constants/line_spacing = -5
+theme_override_font_sizes/font_size = 18
+icon = ExtResource("8_rkeoo")
+icon_alignment = 1
+expand_icon = true
+
 [connection signal="pressed" from="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/UndoButton" to="." method="_on_undo_button_pressed"]
 [connection signal="visibility_changed" from="BGPanel/LoadingPanel" to="BGPanel/LoadingPanel" method="_on_visibility_changed"]
 [connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel" method="_on_loading_timer_timeout"]
 [connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel/LoadingCircleTextureRect" method="_on_loading_timer_timeout"]
 [connection signal="pressed" from="ArticleButtons/ValidateButton" to="." method="_on_validate_button_pressed"]
 [connection signal="pressed" from="ArticleButtons/IgnoreButton" to="." method="_on_ignore_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VerifyButton" to="." method="_on_verify_button_pressed"]

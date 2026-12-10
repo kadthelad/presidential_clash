@@ -1,8 +1,23 @@
 [gd_scene format=3 uid="uid://cuq010m7scrv0"]
 
 [ext_resource type="Script" uid="uid://gx7bkdrs0cjq" path="res://scenes/ui/screens/computer_screen.gd" id="1_knk0i"]
-[ext_resource type="Texture2D" uid="uid://c62pvcbd7hlip" path="res://assets/textures/ui/Z_fire_but.png" id="2_knk0i"]
-[ext_resource type="PackedScene" uid="uid://c7usn03h1y5vg" path="res://scenes/shared/application_icon.tscn" id="3_18uyr"]
+[ext_resource type="Texture2D" uid="uid://csbsx7q30vhra" path="res://assets/textures/ui/BG1.png" id="2_18uyr"]
+[ext_resource type="Script" uid="uid://ckl5aijjh2y2q" path="res://scenes/shared/application_icon.gd" id="3_32o4l"]
+[ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="4_ygpis"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xb88e"]
+font_size = 14
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xb88e"]
+bg_color = Color(0.34117648, 0.6509804, 0.77254903, 0.41568628)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
 
 [node name="ComputerScreen" type="CanvasLayer" unique_id=790516493]
 script = ExtResource("1_knk0i")
@@ -26,10 +41,11 @@ grow_vertical = 2
 theme_override_constants/separation = 0
 
 [node name="WallpaperTextureRect" type="TextureRect" parent="MainControl/VBoxContainer" unique_id=657207800]
-self_modulate = Color(0.47007585, 0.47007585, 0.47007585, 1)
+z_index = -10
+texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
-texture = ExtResource("2_knk0i")
+texture = ExtResource("2_18uyr")
 expand_mode = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="MainControl/VBoxContainer/WallpaperTextureRect" unique_id=936469777]
@@ -51,18 +67,76 @@ layout_mode = 2
 theme_override_constants/h_separation = 25
 columns = 8
 
-[node name="OBSApplicationIcon" parent="MainControl/VBoxContainer/WallpaperTextureRect" unique_id=1628700130 instance=ExtResource("3_18uyr")]
+[node name="OBSApplicationIcon" type="Control" parent="MainControl/VBoxContainer/WallpaperTextureRect" unique_id=1628700130]
 unique_name_in_owner = true
-layout_mode = 0
+z_index = 1
+custom_minimum_size = Vector2(130, 150)
+custom_maximum_size = Vector2(130, 150)
+anchors_preset = 0
 offset_left = 1211.0
-offset_top = 533.0
+offset_top = 518.0
 offset_right = 1341.0
-offset_bottom = 683.0
-grow_horizontal = 0
+offset_bottom = 668.0
+mouse_filter = 2
+script = ExtResource("3_32o4l")
+
+[node name="TextureButton" type="TextureButton" parent="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" unique_id=175674986]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 128)
+custom_maximum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("4_ygpis")
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" unique_id=654005192]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 50)
+custom_maximum_size = Vector2(130, 50)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -62.0
+offset_top = -10.0
+offset_right = 68.0
+offset_bottom = 40.0
+grow_horizontal = 2
 grow_vertical = 0
+text = "PLACEHOLDER"
+label_settings = SubResource("LabelSettings_xb88e")
+horizontal_alignment = 1
+autowrap_mode = 1
+
+[node name="OnHoverPanel" type="Panel" parent="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" unique_id=1613792581]
+unique_name_in_owner = true
+visible = false
+z_index = -1
+custom_minimum_size = Vector2(128, 128)
+custom_maximum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xb88e")
 
 [node name="BarColorRect" type="ColorRect" parent="MainControl/VBoxContainer" unique_id=224445324]
 custom_minimum_size = Vector2(0, 50)
 custom_maximum_size = Vector2(-1, 100)
 layout_mode = 2
 color = Color(0.13682577, 0.13682574, 0.13682571, 1)
+
+[connection signal="button_down" from="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon/TextureButton" to="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" method="_on_texture_button_button_down"]
+[connection signal="button_up" from="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon/TextureButton" to="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" method="_on_texture_button_button_up"]
+[connection signal="mouse_entered" from="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon/TextureButton" to="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" method="_on_texture_button_mouse_entered"]
+[connection signal="mouse_exited" from="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon/TextureButton" to="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" method="_on_texture_button_mouse_exited"]
+[connection signal="pressed" from="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon/TextureButton" to="MainControl/VBoxContainer/WallpaperTextureRect/OBSApplicationIcon" method="_on_texture_button_pressed"]

@@ -5,7 +5,7 @@ var article_container_ui_scene := preload("uid://dcfc3xa8cwbil")
 var article_content_container_ui_scene := preload("uid://dt6cnth0hibtc")
 
 @onready var googole_container: MarginContainer = %GoogoleContainer
-@onready var reasearch_container: VBoxContainer = %ReasearchContainer
+@onready var reasearch_container: ScrollContainer = %ReasearchContainer
 @onready var article_container: MarginContainer = %ArticleContainer
 @onready var recommendations_v_box_container: VBoxContainer = %RecommendationsVBoxContainer
 @onready var articles_v_box_container: VBoxContainer = %ArticlesVBoxContainer
@@ -14,6 +14,7 @@ var article_content_container_ui_scene := preload("uid://dt6cnth0hibtc")
 @onready var undo_button: Button = %UndoButton
 @onready var loading_panel: RotatingItem = %LoadingPanel
 @onready var article_buttons: HBoxContainer = %ArticleButtons
+@onready var verify_button: Button = %VerifyButton
 
 enum WINDOW_TYPE {
 	DEFAULT,
@@ -34,20 +35,21 @@ var current_window_type: WINDOW_TYPE:
 				googole_container.show()
 				reasearch_container.hide()
 				article_container.hide()
-				article_buttons.hide()
 			WINDOW_TYPE.SEARCH:
 				reasearch_container.show()
 				googole_container.hide()
 				article_container.hide()
-				article_buttons.hide()
 			WINDOW_TYPE.IN_ARTICLE:
 				article_container.show()
-				article_buttons.show()
 				googole_container.hide()
 				reasearch_container.hide()
+				verify_button.show()
 			_: # Default
 				current_window_type = WINDOW_TYPE.DEFAULT
 		loading_panel.show()
+		article_buttons.hide()
+		if current_window_type != WINDOW_TYPE.IN_ARTICLE:
+			verify_button.hide()
 
 var current_investigation: Investigation
 var current_recommendation: Recommendation
@@ -62,7 +64,7 @@ func load_main_window(push_history: bool = true) -> void:
 		return
 	# Setup window
 	current_window_type = WINDOW_TYPE.DEFAULT
-
+	
 	current_investigation = GameGlobal.current_investigation
 	current_recommendation = null
 	current_article = null
@@ -135,7 +137,9 @@ func _on_undo_button_pressed() -> void:
 
 func _on_validate_button_pressed() -> void:
 	if current_article.is_good_article:
-		print("good boy")
+		if (!Debat.bullet_hints.has(current_article)):
+			Debat.bullet_hints.append(current_article)
+		_on_undo_button_pressed()
 	else:
 		print("bad boy")
 
@@ -144,3 +148,7 @@ func _on_ignore_button_pressed() -> void:
 		print("good boy")
 	else:
 		print("bad boy")
+
+
+func _on_verify_button_pressed() -> void:
+	article_buttons.visible = !article_buttons.visible

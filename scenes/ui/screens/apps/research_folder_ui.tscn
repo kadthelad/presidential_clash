@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dhe31v5enkmqr"]
+
+[ext_resource type="Script" uid="uid://bksu1l08e2lom" path="res://scenes/ui/screens/apps/research_folder_ui.gd" id="1_ikqhc"]
+[ext_resource type="PackedScene" uid="uid://c4rwyqea1yj4g" path="res://scenes/ui/screens/apps/animated_folder.tscn" id="2_qu7xc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
+bg_color = Color(0.6734528, 0.599329, 0.5294344, 1)
+
+[node name="ResearchFolderUI" type="Control" unique_id=1362418188]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ikqhc")
+
+[node name="BGPanel" type="Panel" parent="." unique_id=834736018]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sdpoi")
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="BGPanel" unique_id=1893046127]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 1.8021108
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="BGPanel/AspectRatioContainer" unique_id=1419282748]
+layout_mode = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="BGPanel/AspectRatioContainer/SubViewportContainer" unique_id=415613606]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1366, 758)
+size_2d_override = Vector2i(1366, 758)
+size_2d_override_stretch = true
+render_target_update_mode = 4
+
+[node name="AnimatedFolder" parent="BGPanel/AspectRatioContainer/SubViewportContainer/SubViewport" unique_id=1121651208 instance=ExtResource("2_qu7xc")]
