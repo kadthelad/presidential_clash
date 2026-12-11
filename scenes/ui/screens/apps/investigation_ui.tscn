@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ctb2qsh27c0ho" path="res://assets/icons/Loupe.png" id="4_rkeoo"]
 [ext_resource type="Script" uid="uid://mjbooyfv7044" path="res://scenes/ui/screens/rotating_item.gd" id="5_sldc3"]
 [ext_resource type="Texture2D" uid="uid://dkliipjfospux" path="res://assets/textures/ui/skibidiloading.png" id="6_s818o"]
+[ext_resource type="Texture2D" uid="uid://f00s8tqr0pj1" path="res://assets/icons/ResearchFolder.png" id="7_qylas"]
 [ext_resource type="Texture2D" uid="uid://dcuvqhtltqhc7" path="res://assets/icons/VerifyArticle.png" id="8_rkeoo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
@@ -382,6 +383,18 @@ layout_mode = 2
 size_flags_horizontal = 0
 alignment = 1
 
+[node name="FolderButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=51666686]
+custom_minimum_size = Vector2(32, 32)
+custom_maximum_size = Vector2(32, 32)
+layout_mode = 2
+size_flags_vertical = 3
+offset_transform_rotation = 1.5707964
+theme_override_constants/line_spacing = -5
+theme_override_font_sizes/font_size = 18
+icon = ExtResource("7_qylas")
+icon_alignment = 1
+expand_icon = true
+
 [node name="VerifyButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=793681634]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(32, 32)
@@ -401,4 +414,5 @@ expand_icon = true
 [connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel/LoadingCircleTextureRect" method="_on_loading_timer_timeout"]
 [connection signal="pressed" from="ArticleButtons/ValidateButton" to="." method="_on_validate_button_pressed"]
 [connection signal="pressed" from="ArticleButtons/IgnoreButton" to="." method="_on_ignore_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/FolderButton" to="." method="_on_folder_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/VerifyButton" to="." method="_on_verify_button_pressed"]

@@ -5,7 +5,7 @@ const APPLICATION_ICON_SCREEN := preload("res://scenes/shared/application_icon.t
 const APP_WINDOW := preload("res://scenes/ui/screens/app_window.tscn")
 const DEFAULT_APPS: Dictionary[String, Array] = { ## app_name : [app_icon, app_scene]
 	"APP_INTERNET" : [preload("res://assets/icons/Apps/internet_icon.png"), preload("res://scenes/ui/screens/apps/investigation_ui.tscn")],
-	"APP_FILES" : [preload("res://assets/icons/Apps/dossiers_icon.png"), preload("uid://dhe31v5enkmqr")],
+	"APP_FILES" : [preload("res://assets/icons/Apps/dossiers_icon.png"), preload("res://scenes/ui/screens/apps/settings.tscn")],
 	"APP_MAILS" : [preload("res://assets/icons/Apps/mails_icon.png"), preload("res://scenes/ui/screens/apps/settings.tscn")],
 	"APP_NOTES" : [preload("res://assets/icons/Apps/notes_icon.png"), preload("res://scenes/ui/screens/apps/settings.tscn")],
 	"APP_WALLPAPERS" : [preload("res://assets/icons/Apps/wallpapers_icon.png"), preload("res://scenes/ui/screens/apps/settings.tscn")],
