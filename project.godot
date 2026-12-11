@@ -27,6 +27,7 @@ Debat="*uid://bhxmijhrhysg2"
 window/size/viewport_width=1366
 window/size/viewport_height=758
 window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
 
 [editor_plugins]
 
@@ -69,7 +70,7 @@ game_settings={
 [internationalization]
 
 locale/translations=PackedStringArray("res://localization/translations.fr.translation", "res://localization/translations.en.translation")
-locale/translations_pot_files=PackedStringArray("res://dialogues/example.dialogue", "res://dialogues/debat_lea_fontaine.dialogue")
+locale/translations_pot_files=PackedStringArray("res://dialogues/example.dialogue", "res://dialogues/debat_lea_fontaine.dialogue", "res://dialogue/example.dialogue")
 
 [physics]
 
