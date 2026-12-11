@@ -15,6 +15,4 @@ var article: Article:
 				logo_texture_rect.texture = article.media.icon
 				media_name_label.text = article.media.media_name
 			title_link_button.text = article.title
-			if (Debat.bullet_hints.has(article)):
-				title_link_button.text += " [VALIDÉ]"
 			subtitle_label.text = article.subtitle

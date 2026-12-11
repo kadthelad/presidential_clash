@@ -2,6 +2,7 @@ class_name AppWindow
 extends PanelContainer
 
 @onready var title_label: Label = %TitleLabel
+@onready var reduce_button: Button = %ReduceButton
 @onready var close_button: Button = %CloseButton
 @onready var content: Control = %Content
 @onready var title_bar: HBoxContainer = %TitleBar

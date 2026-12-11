@@ -1,9 +1,8 @@
 [gd_scene format=3 uid="uid://c4rwyqea1yj4g"]
 
-[ext_resource type="Script" uid="uid://608ianbspkhw" path="res://scenes/ui/screens/apps/animated_folder.gd" id="1_q3n18"]
 [ext_resource type="Texture2D" uid="uid://bov7k5skwdprj" path="res://assets/textures/ui/folder_project-Sheet.png" id="1_s53yu"]
-[ext_resource type="PackedScene" uid="uid://cb3u75lcoo713" path="res://scenes/ui/screens/apps/transcript_info_ui.tscn" id="4_q3n18"]
-[ext_resource type="Texture2D" uid="uid://27ovgh3ximi8" path="res://assets/textures/ui/pagemarker.png" id="5_b415e"]
+[ext_resource type="FontFile" uid="uid://nxju5bgyj31o" path="res://assets/fonts/transcripts/JetBrainsMono-Italic-VariableFont_wght.ttf" id="2_mqogy"]
+[ext_resource type="Script" uid="uid://c02d8lbe02tw6" path="res://scenes/ui/screens/apps/paper_ui.gd" id="3_8d81k"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ikqhc"]
 atlas = ExtResource("1_s53yu")
@@ -131,7 +130,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"CLOSE",
-"speed": 30.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -169,7 +168,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"OPEN",
-"speed": 30.0
+"speed": 20.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -180,18 +179,32 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mqogy"]
-bg_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
+bg_color = Color(0.8992584, 0.8992584, 0.8992584, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8d81k"]
+bg_color = Color(0.7162962, 0.71629626, 0.7162961, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q3n18"]
+bg_color = Color(0.8992584, 0.8992584, 0.8992584, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b415e"]
+bg_color = Color(0.8992584, 0.8992584, 0.8992584, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jqnf7"]
+bg_color = Color(0.8992584, 0.8992584, 0.8992584, 1)
 
 [node name="AnimatedFolder" type="Node2D" unique_id=1199990417]
-script = ExtResource("1_q3n18")
 
-[node name="FolderAnimatedSprite" type="AnimatedSprite2D" parent="." unique_id=1121651208]
-unique_name_in_owner = true
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1121651208]
 position = Vector2(678.9999, 381.99994)
 scale = Vector2(2.0914288, 2.0914285)
 sprite_frames = SubResource("SpriteFrames_sdpoi")
-animation = &"OPEN"
+animation = &"CLOSE"
+frame = 10
+frame_progress = 1.0
+
+[node name="Camera2D" type="Camera2D" parent="AnimatedSprite2D" unique_id=1808262724]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=754035084]
 
@@ -203,124 +216,32 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="PaperVBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=2026988001]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.1193265
-anchor_top = 0.039577838
-anchor_right = 0.17789166
-anchor_bottom = 0.4861504
-offset_transform_enabled = true
-offset_transform_visual_only = false
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=2026988001]
+layout_mode = 0
+anchor_left = 0.12371889
+anchor_top = 0.022427442
+anchor_right = 0.18228404
+anchor_bottom = 0.5
 alignment = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="ShowKeybindLabel" type="Label" parent="CanvasLayer/Control" unique_id=107313345]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -40.0
-offset_top = -22.0
-grow_horizontal = 0
-grow_vertical = 0
-text = "RESEARCH_FOLDER_SHOW_KEYBIND"
-
-[node name="AspectRatioContainer" type="AspectRatioContainer" parent="CanvasLayer" unique_id=620649558]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-ratio = 1.3093
-stretch_mode = 1
-
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/AspectRatioContainer" unique_id=259097210]
+[node name="Paper" type="Button" parent="CanvasLayer/Control/VBoxContainer" unique_id=1826995561]
+custom_minimum_size = Vector2(48, 48)
 layout_mode = 2
-mouse_filter = 2
-theme_override_constants/margin_top = 35
-theme_override_constants/margin_bottom = 35
-metadata/_edit_use_anchors_ = true
-
-[node name="TranscriptContainer" type="HBoxContainer" parent="CanvasLayer/AspectRatioContainer/MarginContainer" unique_id=507832950]
-unique_name_in_owner = true
-visible = false
-layout_mode = 2
-mouse_filter = 2
-theme_override_constants/separation = 24
-
-[node name="Transcript" type="Control" parent="CanvasLayer/AspectRatioContainer/MarginContainer/TranscriptContainer" unique_id=288616066]
-unique_name_in_owner = true
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="BGPanel" type="Panel" parent="CanvasLayer/AspectRatioContainer/MarginContainer/TranscriptContainer/Transcript" unique_id=1081288774]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_mqogy")
-
-[node name="ArticleContainer" type="MarginContainer" parent="CanvasLayer/AspectRatioContainer/MarginContainer/TranscriptContainer/Transcript" unique_id=2068476556]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -235.5
-offset_top = -333.99997
-offset_right = 257.5
-offset_bottom = 370.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.95, 0.95)
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="TranscriptInfo" parent="CanvasLayer/AspectRatioContainer/MarginContainer/TranscriptContainer" unique_id=487089518 instance=ExtResource("4_q3n18")]
-unique_name_in_owner = true
-layout_mode = 2
-
-[node name="BackButton" type="TextureButton" parent="CanvasLayer/AspectRatioContainer/MarginContainer" unique_id=956646178]
-unique_name_in_owner = true
-visible = false
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(-20, -6)
-offset_transform_rotation = 1.5707964
-offset_transform_visual_only = false
-texture_normal = ExtResource("5_b415e")
-texture_pressed = ExtResource("5_b415e")
-texture_hover = ExtResource("5_b415e")
-texture_disabled = ExtResource("5_b415e")
-texture_focused = ExtResource("5_b415e")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mqogy")
+theme_override_styles/normal = SubResource("StyleBoxFlat_m8dyk")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_8d81k")
+theme_override_styles/hover = SubResource("StyleBoxFlat_q3n18")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_b415e")
+theme_override_styles/focus = SubResource("StyleBoxFlat_jqnf7")
+text = "AA - 00"
+script = ExtResource("3_8d81k")
 
-[node name="Label" type="Label" parent="CanvasLayer/AspectRatioContainer/MarginContainer/BackButton" unique_id=1426098712]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -23.0
-offset_top = -11.0
-offset_right = 23.0
-offset_bottom = 11.0
-grow_horizontal = 2
-grow_vertical = 2
-text = "BACK"
-
-[connection signal="pressed" from="CanvasLayer/AspectRatioContainer/MarginContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="mouse_entered" from="CanvasLayer/Control/VBoxContainer/Paper" to="CanvasLayer/Control/VBoxContainer/Paper" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="CanvasLayer/Control/VBoxContainer/Paper" to="CanvasLayer/Control/VBoxContainer/Paper" method="_on_mouse_exited"]
