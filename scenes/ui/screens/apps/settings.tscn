@@ -222,7 +222,7 @@ expand_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
-text = "SETTINGS_SOUND_EFFECTS"
+text = "SETTINGS_SOUND_VOICE"
 horizontal_alignment = 1
 
 [node name="VoixHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VoixHBoxContainer" unique_id=1296182648]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/courrier_national.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"rte_droite"
+title = "RTE : le nucléaire domine encore, l'éolien plafonne autour de 10 %"
+subtitle = "Le gestionnaire du réseau publie ses chiffres de production."
+content = "Dans son bilan de [hl]2023[/hl], RTE indique que l'éolien représente [hl]environ 10 %[/hl] de la production d'électricité du pays. Le [hl]nucléaire[/hl] en assure l'essentiel.\n\nL'ensemble des énergies renouvelables, hydraulique et solaire compris, reste [hl]un peu en dessous du tiers[/hl] de la production."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Bilan électrique 2023 de RTE", "Ministère de la Transition énergétique"])
+is_good_article = true
+evidence_id = &"bilan_rte"
+verdict = "Article fiable : mêmes chiffres officiels que le bilan de RTE."

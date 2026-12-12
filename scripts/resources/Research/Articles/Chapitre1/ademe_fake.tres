@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/info_verite_24.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"ademe_fake"
+title = "SCOOP : l'écologie va créer 2 MILLIONS d'emplois dès l'an prochain !"
+subtitle = "Un rapport secret que les médias traditionnels vous cachent."
+content = "Selon un [hl]rapport secret[/hl] que « les autorités ne veulent pas vous montrer », la transition écologique créerait [hl]2 millions d'emplois[/hl] [hl]dès l'an prochain[/hl] !\n\nUn « expert qui préfère rester anonyme » affirme que « tout le monde le sait déjà ». Partagez avant que cet article soit censuré !"
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["« Un expert qui préfère rester anonyme »"])
+is_good_article = false
+evidence_id = &"rapport_ademe"
+verdict = "Fake news : un « rapport secret » introuvable, un chiffre démesuré et aucune source vérifiable."

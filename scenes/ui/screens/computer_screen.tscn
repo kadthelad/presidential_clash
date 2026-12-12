@@ -48,12 +48,14 @@ theme_override_constants/margin_bottom = 25
 
 [node name="ComputerGridContainer" type="GridContainer" parent="MainControl/VBoxContainer/WallpaperTextureRect/MarginContainer" unique_id=1935557434]
 unique_name_in_owner = true
+texture_filter = 2
 layout_mode = 2
 theme_override_constants/h_separation = 25
 columns = 8
 
 [node name="OBSApplicationIcon" parent="MainControl/VBoxContainer/WallpaperTextureRect" unique_id=1628700130 instance=ExtResource("3_18uyr")]
 unique_name_in_owner = true
+texture_filter = 2
 layout_mode = 0
 offset_left = 1211.0
 offset_top = 518.0

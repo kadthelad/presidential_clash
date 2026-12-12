@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_fil_solidaire.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"arrete_gauche"
+title = "Éoliennes en fin de vie : une loi stricte, mais les pales posent problème"
+subtitle = "L'arrêté de 2020 impose de recycler la quasi-totalité des machines."
+content = "Un [hl]arrêté de juin 2020[/hl] oblige les exploitants à recycler ou réutiliser au moins [hl]90 %[/hl] de la masse d'une éolienne démantelée.\n\nMais les [hl]pales[/hl], en matériaux composites très difficiles à recycler, bénéficient d'objectifs bien plus bas : [hl]35 %[/hl] de leur masse, puis [hl]45 %[/hl] à partir de 2025. Les associations demandent de nouvelles filières."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Arrêté du 22 juin 2020 (Journal officiel)", "Fédération des associations de protection de l'environnement"])
+is_good_article = true
+evidence_id = &"arrete_2020"
+verdict = "Article fiable : il cite le texte de loi, avec ses limites pour les pales."

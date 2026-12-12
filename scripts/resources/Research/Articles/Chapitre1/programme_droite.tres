@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/economiste_libre.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"programme_droite"
+title = "Programme de Léa Fontaine : les chiffres derrière les promesses"
+subtitle = "2 milliards pour la reconversion, 10 lignes de nuit : qui paiera ?"
+content = "Le programme de Léa Fontaine prévoit [hl]2 milliards d'euros[/hl] pour la [hl]reconversion[/hl] des salariés de l'industrie fossile et [hl]10 lignes de train de nuit[/hl] [hl]d'ici 2030[/hl].\n\nDes montants qui, selon notre analyse, demanderaient de nouveaux prélèvements ou une dette supplémentaire. Le texte reste vague sur le financement."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Programme officiel de Léa Fontaine", "Analyse de la rédaction de L'Économiste Libre"])
+is_good_article = true
+evidence_id = &"programme_lea"
+verdict = "Article fiable : les chiffres du programme sont exacts, seul le commentaire est orienté."

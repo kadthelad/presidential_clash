@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_fil_solidaire.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"programme_gauche"
+title = "Léa Fontaine dévoile son programme écologique"
+subtitle = "Reconversion des travailleurs, trains de nuit : les mesures détaillées."
+content = "La streameuse Léa Fontaine a publié son programme. Pour accompagner les salariés des énergies fossiles, elle prévoit [hl]2 milliards d'euros[/hl] consacrés à la [hl]reconversion[/hl] des travailleurs.\n\nCôté transports, le texte annonce [hl]10 lignes de train de nuit[/hl] à ouvrir [hl]d'ici 2030[/hl]. Pour la rédaction, « ces mesures vont dans le bon sens, même si leur financement reste à préciser »."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Programme officiel de Léa Fontaine (pages reconversion et transports)"])
+is_good_article = true
+evidence_id = &"programme_lea"
+verdict = "Article fiable : il reprend les chiffres exacts du programme de Léa."

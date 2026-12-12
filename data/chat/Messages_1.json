@@ -1,6 +1,6 @@
 {
  "debat": "lea_fontaine",
- "total": 774,
+ "total": 810,
  "info": "Messages du faux chat Twitch pour le débat 1. Chaque catégorie est une liste de textes. 'phases' suit les titres du fichier debat_lea_fontaine.dialogue (phase1..phase4, puis pX_eY pour chaque énigme, 'debut' et 'fin'). Tirer au hasard dans la catégorie qui correspond à l'événement du jeu, et piocher un pseudo dans Pseudos.json.",
  "messages": {
   "intro": [
@@ -878,6 +878,48 @@
    "bon, on oublie ce live",
    "GG quand même pour l'effort",
    "la prochaine sera la bonne 💪"
+  ],
+  "choix_popularite": [
+   "ahah il joue avec le chat 😂",
+   "le chat est chaud ce soir !!",
+   "il sait faire le show",
+   "ça chauffe dans le chat 🔥",
+   "il lance le spam, j'adore",
+   "OMG OMG OMG",
+   "voilà un streamer qui nous aime",
+   "ambiance de folie ce soir",
+   "il fait le show, respect",
+   "ça fait plaisir d'être interrogé 😎",
+   "il sait chauffer la salle",
+   "+1 pour le sondage !!"
+  ],
+  "choix_credibilite": [
+   "question de pro",
+   "il garde la tête froide",
+   "rigoureux, j'aime",
+   "on vérifie avant de s'emballer, respect",
+   "enfin quelqu'un qui demande les sources",
+   "ça c'est du journalisme",
+   "calme et précis",
+   "bonne remarque, il ne se laisse pas avoir",
+   "il reste sérieux, c'est bien",
+   "ça change des débats où tout le monde crie",
+   "il pose les bonnes questions",
+   "méthodique 👌"
+  ],
+  "choix_erreur": [
+   "mais qu'est-ce qu'il fait ??",
+   "c'est quoi cette réponse 💀",
+   "hors sujet total",
+   "il a craqué ou quoi",
+   "non mais là c'est n'importe quoi",
+   "il est sérieux là ??",
+   "hein ??",
+   "retour au sujet s'il te plaît 😭",
+   "j'ai mal pour lui",
+   "il a buggé",
+   "c'est une blague ?",
+   "sérieusement ?? 😂"
   ]
  }
 }

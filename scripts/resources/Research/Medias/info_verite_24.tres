@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Media" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Media.gd" id="1_media"]
+[ext_resource type="Texture2D" path="res://assets/icons/medias/info_verite_24.png" id="2_icon"]
+[ext_resource type="FontFile" path="res://assets/fonts/articles_7/GravitasOne-Regular.ttf" id="3_font"]
+
+[resource]
+script = ExtResource("1_media")
+media_name = "InfoVérité24"
+icon = ExtResource("2_icon")
+color = Color(0.8500, 0.1200, 0.3500, 1)
+specific_font = ExtResource("3_font")
+political_side = 1

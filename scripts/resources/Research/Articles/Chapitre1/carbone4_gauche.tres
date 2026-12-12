@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/aube_citoyenne.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"carbone4_gauche"
+title = "Climat : les petits gestes ne suffiront pas, selon Carbone 4"
+subtitle = "L'étude « Faire sa part ? » relativise le poids des comportements individuels."
+content = "Dans l'étude [hl]« Faire sa part ? »[/hl] publiée en [hl]2019[/hl], le cabinet Carbone 4 estime que les gestes individuels réalistes ne réduisent l'empreinte carbone que d'[hl]environ 25 %[/hl].\n\nMême avec un comportement « héroïque », on atteint [hl]45 %[/hl] au mieux. Le reste dépend de [hl]l'État et des entreprises[/hl] : transports, énergie, industrie."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Étude « Faire sa part ? » (Carbone 4, 2019)"])
+is_good_article = true
+evidence_id = &"etude_carbone4"
+verdict = "Article fiable : il cite l'étude de Carbone 4 et ses chiffres exacts."

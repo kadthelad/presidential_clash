@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/aube_citoyenne.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"rte_gauche"
+title = "Électricité : l'éolien progresse, mais ne pèse encore que 10 %"
+subtitle = "Le dernier bilan de RTE fait le point sur le mix électrique français."
+content = "Selon le bilan électrique de RTE, le gestionnaire du réseau, l'éolien a produit [hl]environ 10 %[/hl] de l'électricité française en [hl]2023[/hl], en hausse constante.\n\nLe [hl]nucléaire[/hl] reste la première source, loin devant. En ajoutant l'hydraulique et le solaire, [hl]l'ensemble des renouvelables[/hl] approche le tiers de la production, sans l'atteindre."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Bilan électrique 2023 de RTE"])
+is_good_article = true
+evidence_id = &"bilan_rte"
+verdict = "Article fiable : il s'appuie sur le bilan officiel du gestionnaire du réseau électrique."

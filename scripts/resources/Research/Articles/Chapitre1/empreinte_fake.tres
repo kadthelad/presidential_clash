@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/info_verite_24.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"empreinte_fake"
+title = "Un Français émet 25 TONNES de CO2 par an, révèle un militant"
+subtitle = "Un chiffre que personne n'ose dire."
+content = "C'est [hl]un militant[/hl] qui l'a dit sur les réseaux : un Français émettrait [hl]25 tonnes[/hl] de CO2 par an. Aucun calcul ni document n'accompagne l'annonce.\n\nPlus c'est gros, plus [hl]ça marque les esprits[/hl] : partagez pour que tout le monde sache !"
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["« Un militant, sur les réseaux sociaux »"])
+is_good_article = false
+evidence_id = &"empreinte_carbone"
+verdict = "Fake news : un chiffre sans calcul ni source, qui contredit les statistiques officielles."

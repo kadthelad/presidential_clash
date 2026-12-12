@@ -21,4 +21,5 @@ func _on_loading_dots_timer_timeout() -> void:
 
 
 func _on_loading_timer_timeout() -> void:
-	UiAnimationHandler.animate_from_center_to_left(main_panel)
+	await UiAnimationHandler.animate_from_center_to_left(main_panel)
+	queue_free()

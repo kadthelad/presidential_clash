@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/screens/popup_dialog_ui.gd" id="1_popup"]
+
+[node name="PopupDialogUI" type="CanvasLayer"]
+layer = 100
+script = ExtResource("1_popup")

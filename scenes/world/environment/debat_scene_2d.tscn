@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://75npw6wev3n2"]
 
 [ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="1_67ws2"]
-[ext_resource type="Script" uid="uid://bvqn8bgdtbfh7" path="res://scenes/world/environment/debat_scene_2d.gd" id="1_es6yg"]
+[ext_resource type="Script" uid="uid://bekel4n2op8xr" path="res://scenes/world/environment/debat_scene_2d.gd" id="1_es6yg"]
 [ext_resource type="PackedScene" uid="uid://b05wsuskxiwqi" path="res://scenes/ui/screens/dialog_ui.tscn" id="2_psnxp"]
 [ext_resource type="PackedScene" uid="uid://ce73a5xksh0p6" path="res://scenes/ui/screens/live_indicator.tscn" id="2_velsq"]
 [ext_resource type="PackedScene" uid="uid://k1kyfktqj5pe" path="res://scenes/world/entities/debat_character.tscn" id="3_char"]

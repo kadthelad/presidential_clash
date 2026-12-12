@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/aube_citoyenne.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"ademe_gauche"
+title = "Rénovation des logements : jusqu'à 200 000 emplois en dix ans"
+subtitle = "L'agence de la transition écologique chiffre le potentiel du secteur du bâtiment."
+content = "Dans un rapport publié cette année, l'ADEME estime que la rénovation thermique des logements pourrait créer [hl]200 000 emplois[/hl] en [hl]dix ans[/hl], notamment dans le bâtiment et l'artisanat.\n\nL'agence précise toutefois que ce scénario n'est possible que [hl]sous réserve d'un investissement public massif[/hl], qui n'a pas encore été voté par le Parlement.\n\nPour les syndicats du secteur, c'est « une occasion historique de relocaliser des métiers »."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Rapport de l'ADEME sur la rénovation énergétique", "Syndicat national du bâtiment (communiqué)"])
+is_good_article = true
+evidence_id = &"rapport_ademe"
+verdict = "Article fiable : il cite le rapport de l'ADEME et rappelle que le chiffre dépend d'un budget qui n'a pas été voté."

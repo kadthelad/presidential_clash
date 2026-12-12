@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/info_verite_24.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"arrete_fake"
+title = "SCANDALE : les éoliennes finissent TOUTES enterrées en secret !"
+subtitle = "Le gouvernement vous mentirait sur le recyclage."
+content = "[hl]100 % des éoliennes[/hl] seraient enterrées dans des champs [hl]en pleine nuit[/hl], d'après [hl]une vidéo virale[/hl] dont nous ne connaissons pas l'auteur.\n\nPas de loi, pas de contrôle : « tout est caché ». Le gouvernement n'a pas répondu à nos questions (que nous n'avons pas posées)."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["« Une vidéo virale »"])
+is_good_article = false
+evidence_id = &"arrete_2020"
+verdict = "Fake news : une vidéo anonyme comme seule source, et une loi qui existe bel et bien est ignorée."

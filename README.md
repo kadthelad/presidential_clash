@@ -23,6 +23,7 @@
 11. [Livrables scolaires](#11-livrables-scolaires)
 12. [Fichiers du projet](#12-fichiers-du-projet)
 13. [Questions ouvertes](#13-questions-ouvertes)
+14. [Fonctionnement du jeu (technique)](#14-fonctionnement-du-jeu-technique)
 
 ---
 
@@ -80,17 +81,21 @@ Le joueur affronte un adversaire **en stream (format duplex)**. Il doit démenti
 
 ## 4. Mécanique de débat
 
-**[Décidé]** Inspirée du **« mind chess »** d'*Ace Attorney Investigations 2: Prosecutor's Gambit*.
+**[Décidé, version du 12/12/2026]** Pendant le débat, après chaque prise de parole de l'adversaire, le joueur a **4 réponses : trois bonnes et une mauvaise** (évidente, le jeu n'est pas fait pour être difficile). Deux jauges suivent la partie : la **crédibilité** (barre de 0 à 100) et la **popularité** (le nombre de viewers).
 
-Après chaque prise de parole de l'adversaire, le joueur choisit une action. **À chaque tour, une seule action est la bonne.** Une mauvaise action coûte des viewers et de la crédibilité, y compris parler quand il fallait se taire.
+| Couleur | Type de choix (`[#color=...]`) | Effet |
+|---|---|---|
+| Orange | `popularite` | **+ viewers, - crédibilité** |
+| Bleu | `credibilite` | **+ crédibilité, - viewers** |
+| Vert | `preuve` | Le joueur choisit un article de son dossier. **Bon article : + crédibilité ET + viewers** (le plus gros gain). **Mauvais article : grosse perte des deux** (plus forte que la mauvaise réponse) |
+| Gris | `erreur` | La mauvaise réponse : petite perte des deux |
 
-| Action | Quand c'est la bonne |
-|---|---|
-| **Poser une question** (contre-attaque) | L'affirmation est vague ou sans source : on pousse l'adversaire à préciser avant de le contredire. |
-| **Présenter une preuve** | L'affirmation est précise, fausse et vérifiable, et le joueur a la bonne preuve. |
-| **Ne rien faire** (silence) | L'affirmation est vraie, ou c'est une pique sans contenu factuel. Intervenir serait de la mauvaise foi ou détournerait du sujet. |
+- Une **mauvaise réponse** (gris) ou une **mauvaise preuve** ramène au **même choix**, jusqu'à ce que le joueur trouve une bonne réponse.
+- Il n'y a **pas de vrai game over** : si la crédibilité ou les viewers tombent à 0, une fenêtre propose d'en regagner un peu (+15) pour continuer.
+- Les chiffres exacts sont dans `scripts/globals/Debat.gd` (`CHOICE_EFFECTS`). C'est le seul endroit à modifier pour équilibrer le jeu.
+- À la fin, un **écran de score** affiche la crédibilité, les viewers et le **bord politique** du joueur (voir section 14).
 
-**Dans l'implémentation (Godot)**, chaque tour propose **4 boutons** : deux contre-attaques (deux questions différentes, une seule est la bonne quand la réponse attendue est « Question »), « Présenter une preuve » et « Ne rien faire ». Voir [section 9](#9-technique--godot-et-dialogue-manager).
+*(L'ancienne mécanique « mind chess » à une seule bonne réponse, question / preuve / silence, a été remplacée par celle-ci.)*
 
 ---
 
@@ -114,29 +119,20 @@ Après chaque prise de parole de l'adversaire, le joueur choisit une action. **�
 
 **Léa Fontaine** est une streameuse politique récemment lancée, très attachée à l'écologie. **Elle ne ment pas** : elle ignore certaines choses, essaie de ne pas paraître ignorante, mais reste sincère et se corrige quand on lui montre une preuve. Elle sert de contraste avec les futurs adversaires, plus cyniques ou de mauvaise foi.
 
-**Script :** [`dialogues/debat_lea_fontaine.dialogue`](dialogues/debat_lea_fontaine.dialogue) (641 lignes).
-Sujet : « La transition écologique, promesses tenables ? ». Introduction, 4 phases, 17 énigmes, conclusion.
+**Script :** [`dialogues/debat_lea_fontaine.dialogue`](dialogues/debat_lea_fontaine.dialogue), réécrit pour la mécanique de la section 4.
+Sujet : « La transition écologique, promesses tenables ? ». Introduction, 4 phases, **7 arguments**, conclusion.
 
-| Phase | Thème | Énigmes | Bonnes réponses |
+| Phase | Thème | Argument de Léa | Preuve attendue (`evidence_id`) |
 |---|---|---|---|
-| 1 | Les emplois verts | 5 | Question, Preuve, Silence, Question, Preuve |
-| 2 | Les éoliennes | 4 | Preuve, Silence, Question, Preuve |
-| 3 | La participation de tous | 4 | Silence, Question, Preuve, Silence |
-| 4 | Les transports | 4 | Silence, Question, Preuve, Question |
+| 1 | Les emplois verts | « 200 000 emplois, c'est acquis ! » | `rapport_ademe` (dépend d'un budget jamais voté) |
+| 1 | Les emplois verts | « 5 milliards pour la reconversion » | `programme_lea` (2 milliards) |
+| 2 | Les éoliennes | « L'éolien, un tiers de l'électricité » | `bilan_rte` (environ 10 %) |
+| 2 | Les éoliennes | « 100 % d'une éolienne est recyclé » | `arrete_2020` (90 %, moins pour les pales) |
+| 3 | La participation de tous | « 80 % du problème réglé par les petits gestes » | `etude_carbone4` (environ 25 %) |
+| 3 | La participation de tous | « 20 tonnes de CO2 par Français » | `empreinte_carbone` (environ 9 tonnes) |
+| 4 | Les transports | « 50 lignes de train de nuit d'ici 2027 » | `programme_lea` (10 lignes, 2030) |
 
-Au total : 6 questions, 6 preuves, 5 silences.
-
-**Preuves utilisées dans le script :** Rapport ADEME, Programme de Léa, Bilan électrique RTE, Arrêté de juin 2020, Étude Carbone 4, Empreinte carbone moyenne. Elles doivent pouvoir être trouvées pendant la phase d'enquête.
-
-**Phase 1 détaillée (exemple d'origine du dossier de cadrage) :**
-
-| Tour | Ce que dit Léa | Bonne action | Pourquoi |
-|---|---|---|---|
-| 1 | La rénovation thermique va créer « des centaines de milliers d'emplois, c'est prouvé » | Question | Vague, sans source. Elle cite alors l'ADEME (200 000 emplois sur 10 ans) |
-| 2 | Le chiffre est acquis | Preuve | Le chiffre de l'ADEME dépend d'un budget massif jamais voté |
-| 3 | Les renouvelables recrutent déjà | Silence | C'est vrai, contester serait de la mauvaise foi |
-| 4 | « Aucun argument valable » contre une transition rapide, seulement des lobbys | Question | Généralisation abusive, la question sur les reconversions la fait se corriger |
-| 5 | 5 milliards pour la reconversion | Preuve | Son programme dit 2 milliards, erreur sincère |
+Chaque preuve existe sous la forme de **3 articles** dans `scripts/resources/Research/Articles/Chapitre1/` : un article fiable d'un média de **gauche**, un article fiable d'un média de **droite** (mêmes faits, ton différent) et une **fake news**.
 
 ---
 
@@ -204,34 +200,24 @@ Au total : 6 questions, 6 preuves, 5 silences.
 
 ### Conventions des fichiers `.dialogue`
 
-- Un titre `~ pX_eY` pour la réplique de l'adversaire, puis un titre `~ pX_eY_choix` pour les 4 choix.
-- Bonne réponse : on passe à l'énigme suivante. Mauvaise réponse : l'adversaire reprend son idée et on revient au choix.
-- Chaque choix porte une étiquette de type :
-  - `[#color=contre_attaque]` pour les deux contre-attaques ;
-  - `[#color=montrer_preuve]` pour la preuve ;
-  - `[#color=rien_faire]` pour le silence.
-- Un bouton de contre-attaque affiche **seulement la réplique du joueur**. Le libellé « Contre-attaque » et la mention « BONNE RÉPONSE » sont dans un **commentaire** au-dessus du choix.
-- Le bouton de preuve affiche seulement **« Présenter une preuve »**, sans le nom de la preuve. Le nom de la preuve attendue est dans le commentaire.
-- **Pas de lignes `Chat:`** (chat Twitch) et **pas de `set Debat.credibilite` / `set Debat.viewers`** dans les fichiers de dialogue : le chat et les jauges sont gérés ailleurs.
+- Un titre `~ pX_eY` pour la réplique de l'adversaire, puis un titre `~ pX_eY_choix` pour les 4 choix. Les titres `start`, `phaseX`, `fin_phaseX` et `conclusion` servent à la structure (et au contexte du chat Twitch).
+- Chaque choix porte une étiquette de type : `[#color=popularite]`, `[#color=credibilite]`, `[#color=preuve, evidence=xxx]` ou `[#color=erreur]` (voir section 4). Les gains et les pertes **ne sont pas** dans le fichier : le jeu les applique (`debat_scene_2d.gd`).
+- Les trois bonnes réponses continuent vers la suite (`=> pX_eY+1`). La mauvaise réponse finit par `=> pX_eY_choix` pour revenir au choix.
+- Le choix **preuve** : `xxx` est l'`evidence_id` que l'article doit avoir. Le jeu ouvre le dossier, le joueur choisit un article, puis le fichier choisit la branche avec la variable `Debat.last_evidence_correct` :
+
+```
+- Présenter une preuve [#color=preuve, evidence=rapport_ademe]
+    if Debat.last_evidence_correct
+        Joueur: (réplique quand la preuve est bonne)
+        => p1_e2
+    else
+        Joueur: (réplique quand la preuve est mauvaise)
+        => p1_e1_choix
+```
+
+- Le libellé d'un bouton doit rester court (environ 30 caractères maximum).
+- Pas de lignes `Chat:` et pas de `set Debat.credibility` / `set Debat.viewers` : le chat et les jauges sont gérés ailleurs.
 - `Joueur` est un nom provisoire pour le personnage principal.
-
-Exemple tiré du script de Léa :
-
-```
-~ p1_e1_choix
-Joueur: Prouvé... vraiment ?
-# Contre-attaque (BONNE RÉPONSE)
-- Prouvé par qui ? [#color=contre_attaque]
-    Joueur: « Prouvé », d'accord. Mais par qui ? Tu as une source ?
-    Léa: Euh... oui ! C'est l'ADEME. Ils parlent de... 200 000 emplois sur dix ans, je crois.
-    => p1_e2
-# Présenter une preuve : Rapport ADEME
-- Présenter une preuve [#color=montrer_preuve]
-    ...
-    => p1_e1_choix
-```
-
-**[À confirmer]** Comment le jeu sait quelle preuve est la bonne, et où sont gérés les jauges et le chat Twitch : ce n'est pas décrit dans les sources du projet.
 
 ---
 
@@ -328,11 +314,53 @@ Seules **B** (25 jours de marge) et **C** (6 jours) ont de la marge. Les trois b
 - [ ] **Nom du personnage principal** (« Joueur » pour l'instant).
 - [ ] Détail de la phase 2 (débat) et de l'**animation des sprites**.
 - [ ] **Formes finales** du plateau de débat (piste de la section 7 à valider).
-- [ ] Gestion des **jauges** et du **chat Twitch** dans Godot (hors des fichiers de dialogue).
-- [ ] Articles et fake news de la phase d'enquête pour le débat de Léa (liés aux 6 preuves du script).
+- [x] Gestion des **jauges** et du **chat Twitch** dans Godot (hors des fichiers de dialogue) : fait, voir section 14.
+- [x] Articles et fake news de la phase d'enquête pour le débat de Léa : fait (18 articles, voir section 6).
 - [ ] Scénarios et énigmes des **débats 2 à 5** (optionnels).
 - [ ] **Temps passé par membre** : tableau à remplir pour le dossier G31.
 - [ ] Retour réflexif sur les deux séances de TP G31.
 - [ ] Date exacte de la dernière séance de TP G31 (date de l'oral et de remise du dossier papier).
 - [ ] Hypothèses du PERT : départ de G le 12/10, lien B → J.
 - [ ] Mettre à jour l'import Beesbusy pour qu'il corresponde au PERT du 09/10.
+
+---
+
+## 14. Fonctionnement du jeu (technique)
+
+### Déroulement
+
+`Menu` → **Nouvelle partie** → `ComputerScreen` (phase 1, l'enquête) → icône **Lancer le live** → `DebatScene2D` (phase 2, le débat) → `ScoreScreenUI` → chapitre suivant (ou menu).
+
+| Fichier | Rôle |
+|---|---|
+| `scripts/globals/GameGlobal.gd` | Enchaîne les écrans, liste des chapitres, sauvegarde automatique de l'enquête |
+| `scripts/globals/Debat.gd` | **État de la partie** (crédibilité, viewers, dossier d'enquête, preuves utilisées) et **toutes les règles chiffrées** |
+| `scripts/classes/Chapter.gd` | Un chapitre = sujet + enquête (articles) + dialogue du débat |
+| `scripts/classes/Research/` | `Media` (nom, logo, couleur, police, **bord politique**), `Article`, `Recommendation`, `Investigation` |
+| `scenes/ui/screens/computer_screen.*` | Le bureau : icônes des apps, barre du bas (sujet, dossier, crédibilité), tutoriel, bouton « Lancer le live » |
+| `scenes/ui/screens/apps/` | Les applications : Internet, Dossiers (dossier d'enquête), Mails (tutoriel), Notes, Fonds d'écran, Paramètres |
+| `scenes/world/environment/debat_scene_2d.gd` | Le débat : applique les effets des choix, ouvre le dossier pour les preuves, jauges, chat, fin |
+| `scenes/ui/screens/dialog_ui.gd` | La boîte de dialogue (Dialogue Manager) : choix colorés, historique `[R]`, lecture auto `[O]` |
+| `scenes/ui/screens/score_screen_ui.gd` | L'écran de score de fin de débat |
+| `scripts/utils/GameSettings.gd`, `SaveData.gd` | Paramètres (`user://settings.cfg`) et progression (`user://save.cfg`) |
+
+### Phase 1 : l'enquête
+
+- Le joueur lit des articles dans l'app **Internet**. Pour chacun, il **valide** ou **ignore** :
+  - ignorer une fake news : **+5 crédibilité** ; valider une fake news ou ignorer un vrai article : **-8** ;
+  - seuls les **vrais articles validés** entrent dans le dossier. Un article ne se juge qu'une fois.
+- Un article s'écrit avec `[hl]mot[/hl]` pour surligner les mots importants. Il a un média (qui a ses propres sources), des `sources`, un `evidence_id` et un `verdict` (explication affichée après la décision).
+
+### Phase 2 : le bord politique
+
+Chaque `Media` est de **gauche** ou de **droite**. Le bord du joueur est celui des médias dont il a **présenté des articles comme bonnes preuves** : plus de gauche que de droite → gauche, l'inverse → droite, **égalité (ou aucune preuve) → « flou »** (il n'y a pas de centre).
+
+### Ajouter un chapitre
+
+1. Créer les `Media` et les `Article` (`.tres`), puis une `Investigation` qui les range dans des `Recommendation` (les « recherches » de la page d'accueil d'Internet).
+2. Écrire le fichier `.dialogue` du débat (conventions de la section 9).
+3. Créer une ressource `Chapter` (`scripts/resources/Chapters/`) et l'ajouter à `GameGlobal.chapters`.
+
+### Les textes
+
+Les textes de l'interface sont des clés de traduction dans `localization/translations.csv` (colonnes `fr` et `en`). Les articles, les dialogues et les mails du tutoriel sont en français.

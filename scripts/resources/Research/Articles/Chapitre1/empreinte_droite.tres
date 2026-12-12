@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/economiste_libre.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"empreinte_droite"
+title = "Empreinte carbone : environ 9 tonnes par Français, loin de l'objectif"
+subtitle = "Les ménages devraient diviser leur empreinte par quatre ou cinq."
+content = "Un Français émet [hl]environ 9 tonnes[/hl] de CO2 par an, imports compris, d'après les statistiques officielles. L'objectif climat est de [hl]2 tonnes[/hl] par personne à terme.\n\nUne baisse aussi forte ne se fera pas sans [hl]innovation et investissements[/hl], estime notre rédaction, plutôt que par de simples interdictions."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Chiffres clés du climat (ministère de la Transition écologique)"])
+is_good_article = true
+evidence_id = &"empreinte_carbone"
+verdict = "Article fiable : mêmes statistiques officielles, avec un avis de la rédaction clairement séparé."

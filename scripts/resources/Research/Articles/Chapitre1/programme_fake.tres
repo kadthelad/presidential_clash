@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/actu_choc.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"programme_fake"
+title = "CHOC : Léa Fontaine veut dépenser 50 milliards et 100 trains de nuit !"
+subtitle = "Son programme « secret » révélé."
+content = "On a lu son programme et c'est ÉNORME : [hl]50 milliards d'euros[/hl] pour la reconversion et [hl]100 lignes de train de nuit[/hl] [hl]demain matin[/hl] !\n\nLa streameuse « veut ruiner la France » selon [hl]des internautes bien informés[/hl]. Notre rédaction n'a pas pu consulter le texte, mais « tout le monde en parle »."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["« Des internautes bien informés »"])
+is_good_article = false
+evidence_id = &"programme_lea"
+verdict = "Fake news : les chiffres sont gonflés et la rédaction avoue elle-même ne pas avoir lu le programme."

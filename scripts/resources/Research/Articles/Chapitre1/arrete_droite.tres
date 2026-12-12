@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/economiste_libre.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"arrete_droite"
+title = "Démantèlement des éoliennes : le « 100 % recyclable » est un mythe"
+subtitle = "La réglementation fixe un objectif de 90 %, et beaucoup moins pour les pales."
+content = "Contrairement à une idée reçue, la loi n'impose pas de tout recycler. L'[hl]arrêté de 2020[/hl] fixe un objectif de [hl]90 %[/hl] de la masse totale.\n\nPour les [hl]pales[/hl], l'obligation tombe à [hl]35 %[/hl] puis [hl]45 %[/hl] de leur masse. Le reste est enfoui ou valorisé comme combustible, rappellent des industriels du secteur."
+good_clues = Array[String]([])
+media = ExtResource("2_media")
+sources = Array[String](["Arrêté du 22 juin 2020 (Journal officiel)", "Syndicat des industriels du démantèlement"])
+is_good_article = true
+evidence_id = &"arrete_2020"
+verdict = "Article fiable : mêmes chiffres que l'arrêté, avec un titre un peu provocateur."
