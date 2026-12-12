@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://cnnccx42gehs"]
+
+[ext_resource type="Script" uid="uid://l2aoih60vplw" path="res://scenes/ui/screens/twitch_chat_ui.gd" id="1_chat"]
+[ext_resource type="FontFile" uid="uid://c5cdd58pc110d" path="res://assets/fonts/dialog_font/DoppioOne-Regular.ttf" id="2_font"]
+[ext_resource type="Script" uid="uid://sx7enni0yxjk" path="res://scripts/classes/Chat/ChatSimulator.gd" id="3_sim"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.09411765, 0.09411765, 0.105882354, 0.88)
+border_width_left = 3
+border_color = Color(0.5686275, 0.27450982, 1, 1)
+corner_radius_top_left = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="LabelSettings" id="LabelSettings_title"]
+font_size = 14
+
+[sub_resource type="LabelSettings" id="LabelSettings_viewers"]
+font_size = 14
+font_color = Color(0.6784314, 0.6784314, 0.72156864, 1)
+
+[sub_resource type="FontVariation" id="FontVariation_bold"]
+base_font = ExtResource("2_font")
+variation_embolden = 0.6
+
+[node name="TwitchChatUI" type="PanelContainer" unique_id=1204118301]
+custom_minimum_size = Vector2(320, 330)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -335.0
+offset_top = 55.0
+offset_right = -15.0
+offset_bottom = 385.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+script = ExtResource("1_chat")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1204118302]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1204118303]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HeaderHBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1204118304]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/HeaderHBoxContainer" unique_id=1204118305]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "CHAT_TITLE"
+label_settings = SubResource("LabelSettings_title")
+
+[node name="ViewersLabel" type="Label" parent="MarginContainer/VBoxContainer/HeaderHBoxContainer" unique_id=1204118306]
+unique_name_in_owner = true
+layout_mode = 2
+text = "0 viewers"
+label_settings = SubResource("LabelSettings_viewers")
+horizontal_alignment = 2
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1204118307]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MessagesLabel" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1204118308]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.9372549, 0.9372549, 0.94509804, 1)
+theme_override_fonts/normal_font = ExtResource("2_font")
+theme_override_fonts/bold_font = SubResource("FontVariation_bold")
+theme_override_font_sizes/normal_font_size = 15
+theme_override_font_sizes/bold_font_size = 15
+bbcode_enabled = true
+scroll_following = true
+selection_enabled = false
+
+[node name="ChatSimulator" type="Node" parent="." unique_id=1204118309]
+unique_name_in_owner = true
+script = ExtResource("3_sim")
+
+[node name="AmbientTimer" type="Timer" parent="ChatSimulator" unique_id=1204118310]
+unique_name_in_owner = true
+one_shot = true
+
+[node name="BurstTimer" type="Timer" parent="ChatSimulator" unique_id=1204118311]
+unique_name_in_owner = true
+one_shot = true

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ce73a5xksh0p6"]
+
+[ext_resource type="Script" uid="uid://bmjjt5dp8mwvk" path="res://scenes/ui/screens/red_circle.gd" id="1_y06h4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dkj3l"]
+bg_color = Color(1, 0, 0, 1)
+corner_radius_top_left = 100
+corner_radius_top_right = 100
+corner_radius_bottom_right = 100
+corner_radius_bottom_left = 100
+
+[node name="LiveIndicator" type="HBoxContainer" unique_id=1382007138]
+custom_minimum_size = Vector2(76, 25)
+custom_maximum_size = Vector2(76, 25)
+offset_right = 76.0
+offset_bottom = 25.0
+
+[node name="RedCircle" type="Panel" parent="." unique_id=14662570]
+custom_minimum_size = Vector2(25, 25)
+custom_maximum_size = Vector2(25, 25)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_dkj3l")
+script = ExtResource("1_y06h4")
+
+[node name="Timer" type="Timer" parent="RedCircle" unique_id=1538461992]
+wait_time = 0.75
+autostart = true
+
+[node name="Label" type="Label" parent="." unique_id=1792683093]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Live"
+
+[connection signal="timeout" from="RedCircle/Timer" to="RedCircle" method="_on_timer_timeout"]

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://k1kyfktqj5pe"]
+
+[ext_resource type="Script" uid="uid://rxeddqn41kwv" path="res://scenes/world/entities/debat_character.gd" id="1_char"]
+[ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="2_icon"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_char"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_icon")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="DebatCharacter" type="Node2D" unique_id=1204119301]
+script = ExtResource("1_char")
+sprite_frames = SubResource("SpriteFrames_char")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1204119302]
+unique_name_in_owner = true
+scale = Vector2(3.2, 3.2)
+sprite_frames = SubResource("SpriteFrames_char")
