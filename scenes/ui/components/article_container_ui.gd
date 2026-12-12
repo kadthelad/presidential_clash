@@ -1,5 +1,5 @@
 class_name ArticleContainerUI
-extends Panel
+extends VBoxContainer
 
 @onready var logo_texture_rect: TextureRect = %LogoTextureRect
 @onready var media_name_label: Label = %MediaNameLabel
@@ -15,6 +15,4 @@ var article: Article:
 				logo_texture_rect.texture = article.media.icon
 				media_name_label.text = article.media.media_name
 			title_link_button.text = article.title
-			if (Debat.bullet_hints.has(article)):
-				title_link_button.text += " [VALIDÉ]"
 			subtitle_label.text = article.subtitle
