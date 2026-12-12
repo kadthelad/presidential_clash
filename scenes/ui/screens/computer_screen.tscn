@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cuq010m7scrv0"]
 
 [ext_resource type="Script" uid="uid://gx7bkdrs0cjq" path="res://scenes/ui/screens/computer_screen.gd" id="1_knk0i"]
-[ext_resource type="Texture2D" uid="uid://c62pvcbd7hlip" path="res://assets/textures/ui/Z_fire_but.png" id="2_knk0i"]
+[ext_resource type="Texture2D" uid="uid://csbsx7q30vhra" path="res://assets/textures/ui/BG1.png" id="2_18uyr"]
 [ext_resource type="PackedScene" uid="uid://c7usn03h1y5vg" path="res://scenes/shared/application_icon.tscn" id="3_18uyr"]
 
 [node name="ComputerScreen" type="CanvasLayer" unique_id=790516493]
@@ -26,10 +26,11 @@ grow_vertical = 2
 theme_override_constants/separation = 0
 
 [node name="WallpaperTextureRect" type="TextureRect" parent="MainControl/VBoxContainer" unique_id=657207800]
-self_modulate = Color(0.47007585, 0.47007585, 0.47007585, 1)
+z_index = -10
+texture_filter = 3
 layout_mode = 2
 size_flags_vertical = 3
-texture = ExtResource("2_knk0i")
+texture = ExtResource("2_18uyr")
 expand_mode = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="MainControl/VBoxContainer/WallpaperTextureRect" unique_id=936469777]
@@ -55,11 +56,9 @@ columns = 8
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 1211.0
-offset_top = 533.0
+offset_top = 518.0
 offset_right = 1341.0
-offset_bottom = 683.0
-grow_horizontal = 0
-grow_vertical = 0
+offset_bottom = 668.0
 
 [node name="BarColorRect" type="ColorRect" parent="MainControl/VBoxContainer" unique_id=224445324]
 custom_minimum_size = Vector2(0, 50)
