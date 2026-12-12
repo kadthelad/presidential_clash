@@ -1,0 +1,102 @@
+ assets/fonts/transcripts/JetBrainsMono-Italic-VariableFont_wght.ttf        |  Bin [31m193160[m -> [32m0[m bytes
+ assets/fonts/transcripts/JetBrainsMono-Italic-VariableFont_wght.ttf.import |   36 [31m--[m
+ assets/fonts/transcripts/JetBrainsMono-VariableFont_wght.ttf               |  Bin [31m189028[m -> [32m0[m bytes
+ assets/fonts/transcripts/JetBrainsMono-VariableFont_wght.ttf.import        |   36 [31m--[m
+ assets/fonts/transcripts/OFL.txt                                           |   93 [31m------[m
+ assets/fonts/transcripts/README.txt                                        |   79 [31m-----[m
+ assets/fonts/transcripts/static/JetBrainsMono-Bold.ttf                     |  Bin [31m114828[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Bold.ttf.import              |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-BoldItalic.ttf               |  Bin [31m117920[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-BoldItalic.ttf.import        |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraBold.ttf                |  Bin [31m114800[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraBold.ttf.import         |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraBoldItalic.ttf          |  Bin [31m117952[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraBoldItalic.ttf.import   |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraLight.ttf               |  Bin [31m115072[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraLight.ttf.import        |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraLightItalic.ttf         |  Bin [31m118228[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-ExtraLightItalic.ttf.import  |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-Italic.ttf                   |  Bin [31m117940[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Italic.ttf.import            |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-Light.ttf                    |  Bin [31m115020[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Light.ttf.import             |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-LightItalic.ttf              |  Bin [31m118124[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-LightItalic.ttf.import       |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-Medium.ttf                   |  Bin [31m114920[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Medium.ttf.import            |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-MediumItalic.ttf             |  Bin [31m118044[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-MediumItalic.ttf.import      |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-Regular.ttf                  |  Bin [31m114904[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Regular.ttf.import           |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-SemiBold.ttf                 |  Bin [31m114900[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-SemiBold.ttf.import          |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-SemiBoldItalic.ttf           |  Bin [31m118032[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-SemiBoldItalic.ttf.import    |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-Thin.ttf                     |  Bin [31m114996[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-Thin.ttf.import              |   36 [31m--[m
+ assets/fonts/transcripts/static/JetBrainsMono-ThinItalic.ttf               |  Bin [31m118156[m -> [32m0[m bytes
+ assets/fonts/transcripts/static/JetBrainsMono-ThinItalic.ttf.import        |   36 [31m--[m
+ assets/icons/ResearchFolder.png                                            |  Bin [31m2834[m -> [32m0[m bytes
+ assets/icons/ResearchFolder.png.import                                     |   40 [31m---[m
+ assets/icons/VerifyArticle.png                                             |  Bin [31m10711[m -> [32m0[m bytes
+ assets/icons/VerifyArticle.png.import                                      |   40 [31m---[m
+ assets/textures/ui/BG1.png                                                 |  Bin [31m25934[m -> [32m0[m bytes
+ assets/textures/ui/BG1.png.import                                          |   40 [31m---[m
+ assets/textures/ui/folder_project-Sheet.png                                |  Bin [31m8622[m -> [32m0[m bytes
+ assets/textures/ui/folder_project-Sheet.png.import                         |   40 [31m---[m
+ assets/textures/ui/pagemarker.png                                          |  Bin [31m266[m -> [32m0[m bytes
+ assets/textures/ui/pagemarker.png.ase                                      |  Bin [31m520[m -> [32m0[m bytes
+ assets/textures/ui/pagemarker.png.import                                   |   40 [31m---[m
+ chat-sprites-debat.zip                                                     |  Bin [31m0[m -> [32m38688[m bytes
+ data/chat/Messages_1.json                                                  |  883 [32m+++++++++++++++++++++++++++++++++++++++++++++++++[m
+ data/chat/Pseudos.json                                                     | 1504 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ localization/translations.csv                                              |    2 [32m+[m
+ localization/translations.en.translation                                   |  Bin [31m907[m -> [32m1660[m bytes
+ localization/translations.fr.translation                                   |  Bin [31m996[m -> [32m1759[m bytes
+ project.godot                                                              |    8 [32m+[m[31m-[m
+ scenes/shared/application_icon.gd                                          |   17 [31m-[m
+ scenes/shared/application_icon.tscn                                        |   40 [32m+[m[31m--[m
+ scenes/ui/components/article_container_ui.gd                               |    4 [32m+[m[31m-[m
+ scenes/ui/components/article_container_ui.tscn                             |   27 [32m+[m[31m-[m
+ scenes/ui/components/article_content_container_ui.tscn                     |    4 [32m+[m[31m-[m
+ scenes/ui/screens/app_window.gd                                            |   26 [32m+[m[31m-[m
+ scenes/ui/screens/app_window.tscn                                          |   38 [32m+[m[31m--[m
+ scenes/ui/screens/apps/animated_folder.gd                                  |   90 [31m-----[m
+ scenes/ui/screens/apps/animated_folder.gd.uid                              |    1 [31m-[m
+ scenes/ui/screens/apps/animated_folder.tscn                                |  326 [31m------------------[m
+ scenes/ui/screens/apps/investigation_ui.gd                                 |   20 [32m+[m[31m-[m
+ scenes/ui/screens/apps/investigation_ui.tscn                               |   72 [32m+[m[31m---[m
+ scenes/ui/screens/apps/paper.tscn                                          |   39 [31m---[m
+ scenes/ui/screens/apps/paper_ui.gd                                         |   21 [31m--[m
+ scenes/ui/screens/apps/paper_ui.gd.uid                                     |    1 [31m-[m
+ scenes/ui/screens/apps/research_folder_ui.gd                               |    1 [31m-[m
+ scenes/ui/screens/apps/research_folder_ui.gd.uid                           |    1 [31m-[m
+ scenes/ui/screens/apps/research_folder_ui.tscn                             |   48 [31m---[m
+ scenes/ui/screens/apps/settings.gd                                         |    3 [32m+[m
+ scenes/ui/screens/apps/settings.tscn                                       |    1 [31m-[m
+ scenes/ui/screens/apps/transcript_info_ui.gd                               |   12 [31m-[m
+ scenes/ui/screens/apps/transcript_info_ui.gd.uid                           |    1 [31m-[m
+ scenes/ui/screens/apps/transcript_info_ui.tscn                             |   96 [31m------[m
+ scenes/ui/screens/computer_screen.gd                                       |   40 [32m+[m[31m--[m
+ scenes/ui/screens/computer_screen.tscn                                     |   92 [32m+[m[31m-----[m
+ scenes/ui/screens/dialog_ui.gd                                             |   57 [32m++++[m
+ scenes/ui/screens/live_indicator.tscn                                      |   35 [32m++[m
+ scenes/ui/screens/red_circle.gd                                            |    5 [32m+[m
+ scenes/ui/screens/red_circle.gd.uid                                        |    1 [32m+[m
+ scenes/ui/screens/resize_panel.gd                                          |   24 [31m--[m
+ scenes/ui/screens/resize_panel.gd.uid                                      |    1 [31m-[m
+ scenes/ui/screens/rotating_item.gd                                         |    2 [32m+[m[31m-[m
+ scenes/ui/screens/twitch_chat_ui.gd                                        |   75 [32m+++++[m
+ scenes/ui/screens/twitch_chat_ui.gd.uid                                    |    1 [32m+[m
+ scenes/ui/screens/twitch_chat_ui.tscn                                      |   96 [32m++++++[m
+ scenes/world/entities/debat_character.gd                                   |   72 [32m++++[m
+ scenes/world/entities/debat_character.gd.uid                               |    1 [32m+[m
+ scenes/world/entities/debat_character.tscn                                 |   24 [32m++[m
+ scenes/world/environment/debat_scene_2d.gd                                 |  198 [32m++++++++++[m[31m-[m
+ scenes/world/environment/debat_scene_2d.gd.uid                             |    1 [31m-[m
+ scenes/world/environment/debat_scene_2d.tscn                               |   64 [32m+++[m[31m-[m
+ scripts/classes/Chat/ChatSimulator.gd                                      |  236 [32m++++++++++++++[m
+ scripts/classes/Chat/ChatSimulator.gd.uid                                  |    1 [32m+[m
+ scripts/globals/Debat.gd                                                   |   17 [32m+[m[31m-[m
+ scripts/resources/Research/Investigations/InvestigationTEST.tres           |   17 [32m+[m[31m-[m
+ 101 files changed, 3334 insertions(+), 2032 deletions(-)

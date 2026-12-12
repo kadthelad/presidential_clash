@@ -6,7 +6,19 @@
 [sub_resource type="LabelSettings" id="LabelSettings_xb88e"]
 font_size = 14
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xb88e"]
+bg_color = Color(0.34117648, 0.6509804, 0.77254903, 0.41568628)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+
 [node name="ApplicationIcon" type="Control" unique_id=1628700130]
+z_index = 1
 custom_minimum_size = Vector2(130, 150)
 custom_maximum_size = Vector2(130, 150)
 layout_mode = 3
@@ -20,9 +32,12 @@ script = ExtResource("1_xb88e")
 unique_name_in_owner = true
 custom_minimum_size = Vector2(128, 128)
 custom_maximum_size = Vector2(128, 128)
-layout_mode = 0
-offset_right = 128.0
-offset_bottom = 128.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("2_6rpo2")
 stretch_mode = 5
 
@@ -47,4 +62,23 @@ label_settings = SubResource("LabelSettings_xb88e")
 horizontal_alignment = 1
 autowrap_mode = 1
 
+[node name="OnHoverPanel" type="Panel" parent="." unique_id=1613792581]
+unique_name_in_owner = true
+visible = false
+z_index = -1
+custom_minimum_size = Vector2(128, 128)
+custom_maximum_size = Vector2(128, 128)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_xb88e")
+
+[connection signal="button_down" from="TextureButton" to="." method="_on_texture_button_button_down"]
+[connection signal="button_up" from="TextureButton" to="." method="_on_texture_button_button_up"]
+[connection signal="mouse_entered" from="TextureButton" to="." method="_on_texture_button_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton" to="." method="_on_texture_button_mouse_exited"]
 [connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]

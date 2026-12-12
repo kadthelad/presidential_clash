@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dhe31v5enkmqr"]
+
+[ext_resource type="Script" uid="uid://bksu1l08e2lom" path="res://scenes/ui/screens/apps/research_folder_ui.gd" id="1_ikqhc"]
+[ext_resource type="PackedScene" uid="uid://c4rwyqea1yj4g" path="res://scenes/ui/screens/apps/animated_folder.tscn" id="2_qu7xc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
+bg_color = Color(0.6734528, 0.599329, 0.5294344, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
+bg_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
+
+[node name="ResearchFolderUI" type="Control" unique_id=1362418188]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ikqhc")
+
+[node name="BGPanel" type="Panel" parent="." unique_id=834736018]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_sdpoi")
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="BGPanel" unique_id=1419282748]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="BGPanel/SubViewportContainer" unique_id=415613606]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1366, 758)
+render_target_update_mode = 4
+
+[node name="AnimatedSprite2D" parent="BGPanel/SubViewportContainer/SubViewport" unique_id=1121651208 instance=ExtResource("2_qu7xc")]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1777982590]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 10
+
+[node name="TranscriptContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1496052350]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Transcript" type="Control" parent="MarginContainer/TranscriptContainer" unique_id=1772040869]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BGPanel" type="Panel" parent="MarginContainer/TranscriptContainer/Transcript" unique_id=1843296937]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_m8dyk")
+
+[node name="ArticleContainer" type="MarginContainer" parent="MarginContainer/TranscriptContainer/Transcript" unique_id=2077313921]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5

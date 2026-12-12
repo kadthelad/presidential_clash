@@ -3,6 +3,10 @@
 [ext_resource type="FontFile" uid="uid://d1au1rdbdrl5o" path="res://assets/fonts/articles_5/CormorantGaramond-VariableFont_wght.ttf" id="1_2crn3"]
 [ext_resource type="Script" uid="uid://el478bu4mp20" path="res://scenes/ui/components/article_container_ui.gd" id="2_0away"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0away"]
+bg_color = Color(0.8406245, 0.826637, 0.8278104, 1)
+expand_margin_left = 8.0
+
 [sub_resource type="Theme" id="Theme_oturi"]
 default_font = ExtResource("1_2crn3")
 Label/fonts/font = ExtResource("1_2crn3")
@@ -14,16 +18,25 @@ size = Vector2(124, 64)
 font_size = 18
 font_color = Color(0.98927706, 0.2570576, 0.9999998, 1)
 
-[node name="ArticleContainerUI" type="VBoxContainer" unique_id=1289461326]
-propagate_maximum_size = false
-theme = SubResource("Theme_oturi")
+[node name="Panel" type="Panel" unique_id=615044139]
+custom_minimum_size = Vector2(296, 192)
+custom_maximum_size = Vector2(-1, 192)
+offset_right = 296.0
+offset_bottom = 192.0
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_0away")
 script = ExtResource("2_0away")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1638361750]
+[node name="ArticleContainerUI" type="VBoxContainer" parent="." unique_id=1289461326]
+propagate_maximum_size = false
+layout_mode = 0
+theme = SubResource("Theme_oturi")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="ArticleContainerUI" unique_id=1638361750]
 layout_mode = 2
 theme_override_constants/separation = 55
 
-[node name="LogoTextureRect" type="TextureRect" parent="HBoxContainer" unique_id=1288242945]
+[node name="LogoTextureRect" type="TextureRect" parent="ArticleContainerUI/HBoxContainer" unique_id=1288242945]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(128, 64)
 custom_maximum_size = Vector2(128, 64)
@@ -31,19 +44,19 @@ layout_mode = 2
 texture = SubResource("PlaceholderTexture2D_i1scn")
 stretch_mode = 5
 
-[node name="MediaNameLabel" type="Label" parent="HBoxContainer" unique_id=386203237]
+[node name="MediaNameLabel" type="Label" parent="ArticleContainerUI/HBoxContainer" unique_id=386203237]
 unique_name_in_owner = true
 layout_mode = 2
 text = "MEDIA_NAME"
 label_settings = SubResource("LabelSettings_2crn3")
 
-[node name="TitleLinkButton" type="LinkButton" parent="." unique_id=743408394]
+[node name="TitleLinkButton" type="LinkButton" parent="ArticleContainerUI" unique_id=743408394]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.11827075, 0.42343658, 0.8681139, 1)
 text = "ARTICLE_TITLE"
 
-[node name="SubtitleLabel" type="RichTextLabel" parent="." unique_id=99451650]
+[node name="SubtitleLabel" type="RichTextLabel" parent="ArticleContainerUI" unique_id=99451650]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(284, 100)
 layout_mode = 2
