@@ -42,7 +42,9 @@ func _on_click_generic(app_name: String, app_icon: ApplicationIconUI) -> void:
 		app_window.position = (get_viewport().get_visible_rect().size - app_window.size) / 2
 		app_icon.application_instance = app_window
 	else:
-		app_icon.application_instance.position = (get_viewport().get_visible_rect().size - app_icon.application_instance.size) / 2
+		var win: AppWindow = app_icon.application_instance
+		win.position = (get_viewport().get_visible_rect().size - win.size) / 2
+		win.bring_to_front()
 
 ## Ouvre (ou ramène au centre) l'application [param app_name] ("APP_INTERNET", "APP_FILES"...).
 func open_app(app_name: String) -> void:
