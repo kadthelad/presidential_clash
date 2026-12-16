@@ -115,8 +115,12 @@ VScrollBar/styles/grabber_highlight = SubResource("SB_grab_hl")
 VScrollBar/styles/grabber_pressed = SubResource("SB_grab_hl")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_awmeu"]
+content_margin_left = 8.0
+content_margin_right = 8.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qipdo"]
+content_margin_left = 8.0
+content_margin_right = 8.0
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_sdpoi"]
 
@@ -309,14 +313,22 @@ theme_override_font_sizes/font_size = 22
 text = "SETTINGS_DISPLAY"
 horizontal_alignment = 1
 
-[node name="FullscreenCheckButton" type="CheckButton" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1252230935]
-unique_name_in_owner = true
+[node name="FullscreenHBox" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="FullscreenLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/FullscreenHBox"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "SETTINGS_DISPLAY_FULLSCREEN"
+
+[node name="FullscreenCheckButton" type="CheckButton" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/FullscreenHBox" unique_id=1252230935]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxEmpty_awmeu")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_qipdo")
-text = "SETTINGS_DISPLAY_FULLSCREEN"
-alignment = 2
 
 [node name="ResolutionHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1417326956]
 layout_mode = 2
