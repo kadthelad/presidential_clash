@@ -44,3 +44,19 @@ func _gui_input(event):
 func _on_close_pressed() -> void:
 	app.on_close()
 	queue_free()
+
+func _input(event: InputEvent) -> void:
+	if not (event is InputEventMouseButton and event.pressed):
+		return
+	if not get_global_rect().has_point(event.global_position):
+		return
+	# Si une fenêtre située au-dessus de moi couvre ce point, c'est elle qui est visée
+	var siblings := get_parent().get_children()
+	for i in range(get_index() + 1, siblings.size()):
+		var other := siblings[i] as AppWindow
+		if other and other.get_global_rect().has_point(event.global_position):
+			return
+	bring_to_front()
+
+func bring_to_front() -> void:
+	get_parent().move_child(self, -1)

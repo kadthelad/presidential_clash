@@ -1,26 +1,26 @@
-[gd_resource type="Resource" script_class="Investigation" format=3]
+[gd_resource type="Resource" script_class="Investigation" format=3 uid="uid://1novpcp2wxdx"]
 
-[ext_resource type="Script" path="res://scripts/classes/Research/Investigation.gd" id="1_inv"]
-[ext_resource type="Script" path="res://scripts/classes/Research/Recommendation.gd" id="2_rec"]
-[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="3_art"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/ademe_gauche.tres" id="a_ademe_gauche"]
+[ext_resource type="Script" uid="uid://wvhfla8tw5iu" path="res://scripts/classes/Research/Investigation.gd" id="1_inv"]
+[ext_resource type="Script" uid="uid://ckbq5gp6vdpgh" path="res://scripts/classes/Research/Recommendation.gd" id="2_rec"]
+[ext_resource type="Script" uid="uid://c1vflregsp4th" path="res://scripts/classes/Research/Article.gd" id="3_art"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/ademe_droite.tres" id="a_ademe_droite"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/ademe_fake.tres" id="a_ademe_fake"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_gauche.tres" id="a_programme_gauche"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_droite.tres" id="a_programme_droite"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_fake.tres" id="a_programme_fake"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_gauche.tres" id="a_rte_gauche"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_droite.tres" id="a_rte_droite"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_fake.tres" id="a_rte_fake"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/arrete_gauche.tres" id="a_arrete_gauche"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/ademe_gauche.tres" id="a_ademe_gauche"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/arrete_droite.tres" id="a_arrete_droite"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/arrete_fake.tres" id="a_arrete_fake"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/carbone4_gauche.tres" id="a_carbone4_gauche"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/arrete_gauche.tres" id="a_arrete_gauche"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/carbone4_droite.tres" id="a_carbone4_droite"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/carbone4_fake.tres" id="a_carbone4_fake"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/empreinte_gauche.tres" id="a_empreinte_gauche"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/carbone4_gauche.tres" id="a_carbone4_gauche"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/empreinte_droite.tres" id="a_empreinte_droite"]
 [ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/empreinte_fake.tres" id="a_empreinte_fake"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/empreinte_gauche.tres" id="a_empreinte_gauche"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_droite.tres" id="a_programme_droite"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_fake.tres" id="a_programme_fake"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/programme_gauche.tres" id="a_programme_gauche"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_droite.tres" id="a_rte_droite"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_fake.tres" id="a_rte_fake"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre1/rte_gauche.tres" id="a_rte_gauche"]
 
 [sub_resource type="Resource" id="Resource_rec0"]
 script = ExtResource("2_rec")
@@ -55,5 +55,7 @@ articles = Array[ExtResource("3_art")]([ExtResource("a_empreinte_gauche"), ExtRe
 [resource]
 script = ExtResource("1_inv")
 title = "La transition écologique : promesses tenables ?"
-description = "Ce soir, tu reçois Léa Fontaine, streameuse écolo, pour un duplex sur la transition écologique. Elle parlera d'emplois verts, d'éoliennes, des efforts de chacun et de transports. Elle est sincère, mais elle se trompe parfois sur les chiffres.\n\nCherche des articles sur ces thèmes dans l'app Internet. Valide les articles fiables, ignore les fake news : les articles validés iront dans ton dossier et te serviront de preuves pendant le live."
+description = "Ce soir, tu reçois Léa Fontaine, streameuse écolo, pour un duplex sur la transition écologique. Elle parlera d'emplois verts, d'éoliennes, des efforts de chacun et de transports. Elle est sincère, mais elle se trompe parfois sur les chiffres.
+
+Cherche des articles sur ces thèmes dans l'app Internet. Valide les articles fiables, ignore les fake news : les articles validés iront dans ton dossier et te serviront de preuves pendant le live."
 recommendations = Array[ExtResource("2_rec")]([SubResource("Resource_rec0"), SubResource("Resource_rec1"), SubResource("Resource_rec2"), SubResource("Resource_rec3"), SubResource("Resource_rec4"), SubResource("Resource_rec5")])

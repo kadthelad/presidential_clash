@@ -17,7 +17,7 @@ extends App
 @onready var resolution_option_button: OptionButton = %ResolutionOptionButton
 @onready var vitesse_dialogues_buttons: HBoxContainer = %VitesseDialoguesButtons
 @onready var langage_buttons: HBoxContainer = %LangageButtons
-@onready var reset_button: Button = $TextureRect/MarginContainer/ScrollContainer/VBoxContainer/ResetButton
+@onready var reset_button: Button = $TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/ResetButton
 @onready var back_button: Button = $TextureRect/BackButton
 
 ## Vrai pendant que les contrôles sont remplis par le code : ça ne doit pas compter comme un changement du joueur.

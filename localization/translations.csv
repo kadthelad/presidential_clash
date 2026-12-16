@@ -1,0 +1,120 @@
+keys,fr,en
+MAIN_MENU_START,Commencer,Start
+MAIN_MENU_SETTINGS,Paramètres,Settings
+MAIN_MENU_CREDITS,Crédits,Credits
+MAIN_MENU_QUIT,Quitter,Quit
+SETTINGS_TITLE,Paramètres,Settings
+SETTINGS_SOUND,Son,Sound
+SETTINGS_SOUND_MASTER,Principal,Master
+SETTINGS_SOUND_MUSIC,Musique,Music
+SETTINGS_SOUND_EFFECTS,Effets,Effects
+SETTINGS_SOUND_VOICE,Voix,Voices
+SETTINGS_DISPLAY,Affichage,Display
+SETTINGS_DISPLAY_FULLSCREEN,Plein écran,Fullscreen
+SETTINGS_DISPLAY_RESOLUTION,Résolution,Resolution
+SETTINGS_GAME,Jeu,Game
+SETTINGS_GAME_DIALOG_SPEED,Vitesse des dialogues,Dialog speed
+SETTINGS_GAME_DIALOG_SPEED_SLOW,Lente,Slow
+SETTINGS_GAME_DIALOG_SPEED_MEDIUM,Moyenne,Medium
+SETTINGS_GAME_DIALOG_SPEED_FAST,Rapide,Fast
+SETTINGS_GAME_LANGUAGE,Langue,Language
+SETTINGS_GAME_LANGUAGE_FRENCH,Français,French
+SETTINGS_GAME_LANGUAGE_ENGLISH,English,English
+SETTINGS_RESET,Paramètres par défaut,Reset settings
+SETTINGS_BACK,Retour,Back
+SETTINGS_SAVE_ERROR,Erreur lors de la sauvegarde des paramètres!,Error while saving the settings!
+DIALOG_HINT_BAR,[G] Options [R] Historique [O] Autoplay [C] Chat,[G] Settings [R] History [O] Autoplay [C] Chat
+LOADING,Chargement,Loading
+INVESTIGATION_SEARCH,Rechercher…,Search…
+INVESTIGATION_RECOMMENDATIONS,Recommandations:,Recommendations:
+INVESTIGATION_VALIDATE,VALIDER L’ARTICLE,VALIDATE ARTICLE
+INVESTIGATION_IGNORE,IGNORER L’ARTICLE,IGNORE ARTICLE
+ARTICLE_VERIFY,VÉRIFIER L’ARTICLE,VERIFY ARTICLE
+ARTICLE_FOLDER,DOSSIER DE RECHERCHE,RESEARCH FOLDER
+CHAT_TITLE,CHAT EN DIRECT,LIVE CHAT
+CHAT_VIEWERS,%d viewers,%d viewers
+DIALOG_HISTORY_TITLE,HISTORIQUE (R pour fermer),HISTORY (R to close)
+DIALOG_AUTOPLAY_ON,LECTURE AUTO,AUTOPLAY
+MAIN_MENU_CONTINUE,Continuer,Continue
+NEW_GAME_CONFIRM_TITLE,Nouvelle partie,New game
+NEW_GAME_CONFIRM_BODY,Commencer une nouvelle partie effacera ta progression. Continuer ?,Starting a new game will erase your progress. Continue?
+NEW_GAME_CONFIRM_YES,Nouvelle partie,New game
+NEW_GAME_CONFIRM_NO,Annuler,Cancel
+CREDITS_TITLE,Crédits,Credits
+CREDITS_BUTTON,Fermer,Close
+SETTINGS_SAVED,Paramètres sauvegardés,Settings saved
+APP_INTERNET,Internet,Internet
+APP_FILES,Dossiers,Files
+APP_MAILS,Mails,Mails
+APP_NOTES,Notes,Notes
+APP_WALLPAPERS,Fonds d'écran,Wallpapers
+APP_SETTINGS,Paramètres,Settings
+START_LIVESTREAM,Lancer le live,Start the live
+COMPUTER_SUBJECT,Sujet : %s,Subject: %s
+COMPUTER_FOLDER_COUNT,Dossier : %d article(s),Folder: %d article(s)
+HUD_CREDIBILITY,Crédibilité : %d,Credibility: %d
+HUD_VIEWERS,Viewers : %d / %d,Viewers: %d / %d
+TUTORIAL_TITLE,Bienvenue !,Welcome!
+TUTORIAL_BUTTON,Compris !,Got it!
+BRIEFING_BUTTON,C'est parti !,Let's go!
+LIVE_CONFIRM_TITLE,Lancer le live ?,Start the live?
+LIVE_CONFIRM_BODY,"Tu as %d article(s) dans ton dossier. Une fois le live lancé, tu ne pourras plus faire de recherches.","You have %d article(s) in your folder. Once the live starts, you can no longer research."
+LIVE_CONFIRM_EMPTY_WARNING,Ton dossier est vide : tu n'auras aucune preuve à présenter !,Your folder is empty: you will have no evidence to present!
+LIVE_CONFIRM_YES,Lancer le live,Start the live
+LIVE_CONFIRM_NO,Pas encore,Not yet
+INVESTIGATION_SUBJECT,Sujet du débat : %s,Debate subject: %s
+ARTICLE_SOURCES,Sources :,Sources:
+REVIEW_VALIDATED_GOOD,Article fiable validé : il est dans ton dossier.,Reliable article validated: it is in your folder.
+REVIEW_IGNORED_FAKE,"Bien vu, c'était une fake news ! +%d de crédibilité.","Well spotted, it was fake news! +%d credibility."
+REVIEW_VALIDATED_FAKE,"Aïe, c'était une fake news ! -%d de crédibilité.","Ouch, that was fake news! -%d credibility."
+REVIEW_IGNORED_GOOD,"Dommage, cet article était fiable ! -%d de crédibilité.","Too bad, that article was reliable! -%d credibility."
+REVIEW_STATUS_VALIDATED,Article validé,Article validated
+REVIEW_STATUS_IGNORED,Article ignoré,Article ignored
+FOLDER_COUNT,%d article(s) validé(s),%d validated article(s)
+FOLDER_EMPTY,Aucun article pour l'instant.,No articles yet.
+FOLDER_EMPTY_SHEET,Ton dossier est vide. Valide des articles fiables dans l'app Internet pour les retrouver ici.,Your folder is empty. Validate reliable articles in the Internet app to find them here.
+FOLDER_HINT,Clique sur un papier pour relire l'article.,Click a paper to read the article again.
+FOLDER_PICK_HINT,"Choisis l'article à présenter comme preuve, puis clique sur « Présenter cet article ».","Pick the article to present as evidence, then click “Present this article”."
+FOLDER_PRESENT,Présenter cet article,Present this article
+FOLDER_CANCEL,Annuler,Cancel
+DEBATE_EVIDENCE_OK,Bonne preuve ! « %s »,Good evidence! “%s”
+DEBATE_EVIDENCE_KO,Mauvaise preuve… « %s »,Wrong evidence… “%s”
+RECOVERY_CREDIBILITY_TITLE,Crédibilité à zéro !,Credibility at zero!
+RECOVERY_CREDIBILITY_BODY,Plus personne ne te fait confiance… Tu présentes des excuses publiques pour reprendre le live : +%d de crédibilité.,Nobody trusts you anymore… You publicly apologise to carry on: +%d credibility.
+RECOVERY_CREDIBILITY_BUTTON,Présenter des excuses,Apologise
+RECOVERY_VIEWERS_TITLE,Plus aucun viewer !,No viewers left!
+RECOVERY_VIEWERS_BODY,Le live est vide… Un autre streamer te fait un raid : +%d viewers.,The live is empty… Another streamer raids you: +%d viewers.
+RECOVERY_VIEWERS_BUTTON,Accueillir le raid,Welcome the raid
+SCORE_TITLE,Fin du live,End of the live
+SCORE_CREDIBILITY,Crédibilité,Credibility
+SCORE_VIEWERS,Viewers,Viewers
+SCORE_PEAK_VIEWERS,Record de viewers,Peak viewers
+SCORE_POLITICAL_SIDE,Bord politique,Political side
+SCORE_EVIDENCE_USED,Preuves présentées,Evidence presented
+SCORE_NO_EVIDENCE,Aucune preuve présentée.,No evidence presented.
+SCORE_CONTINUE,Continuer,Continue
+SCORE_LEAN_COUNTS,"(médias de gauche : %d, médias de droite : %d)","(left-wing media: %d, right-wing media: %d)"
+SCORE_LEAN_EXPLANATION,Ton bord politique dépend des médias dont tu as présenté les articles.,Your political side depends on the media whose articles you presented.
+SCORE_LEAN_UNCLEAR_EXPLANATION,Autant de médias de gauche que de droite : on ne sait pas de quel bord tu es.,As many left-wing as right-wing media: it is unclear which side you are on.
+LEAN_LEFT,Gauche,Left
+LEAN_RIGHT,Droite,Right
+LEAN_UNCLEAR,Flou,Unclear
+MAILS_INBOX,Boîte de réception,Inbox
+MAILS_FROM,De : %s,From: %s
+NOTES_PLACEHOLDER,Écris tes notes ici…,Write your notes here…
+NOTES_SUBJECT,SUJET DU DÉBAT,DEBATE SUBJECT
+NOTES_MINE,MES NOTES,MY NOTES
+WALLPAPERS_TITLE,Choisis ton fond d'écran,Pick your wallpaper
+WALLPAPER_FOREST,Forêt,Forest
+WALLPAPER_NIGHT,Nuit,Night
+WALLPAPER_SUNSET,Coucher de soleil,Sunset
+WALLPAPER_OCEAN,Océan,Ocean
+WALLPAPER_GRAPHITE,Graphite,Graphite
+HUD_VIEWERS_OVERFLOW,Viewers : %d / %d (+%d),Viewers: %d / %d (+%d)
+CHAT_BUTTON,Chat,Chat
+CHAT_BUTTON_UNREAD,Chat (%d),Chat (%d)
+DEBATE_OVERLOAD,"Trop de viewers ! Plus de points au score, mais tes erreurs coûtent plus cher.","Too many viewers! More score points, but your mistakes cost more."
+DEBATE_OVERLOAD_PENALTY,Surcharge ! Pertes x%.1f,Overload! Losses x%.1f
+SCORE_OVERFLOW_NOTE,"Surcharge : %d viewers en trop, comptés x%d dans le score.","Overload: %d extra viewers, counted x%d in the score."
+SCORE_TOTAL,Score,Score
+SCORE_BREAKDOWN,Crédibilité : %d  ·  Viewers : %d  ·  Surcharge : %d,Credibility: %d  ·  Viewers: %d  ·  Overload: %d

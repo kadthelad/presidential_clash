@@ -9,6 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://cx3hnd1l1p31h" path="res://assets/icons/langue.png" id="7_cyhtv"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cyhtv"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
 bg_color = Color(0.10980392, 0.22745098, 0.3764706, 1)
 border_width_left = 2
 border_width_top = 2
@@ -21,6 +25,10 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
 bg_color = Color(0.10980392, 0.22745098, 0.3764706, 1)
 corner_radius_top_left = 8
 corner_radius_top_right = 8
@@ -28,6 +36,10 @@ corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
+content_margin_left = 14.0
+content_margin_top = 6.0
+content_margin_right = 14.0
+content_margin_bottom = 6.0
 bg_color = Color(0.5882353, 0.81960785, 0.8980392, 1)
 border_width_left = 2
 border_width_top = 2
@@ -48,6 +60,7 @@ color = Color(0.09411765, 0.09411765, 0.09411765, 1)
 thickness = 10
 
 [sub_resource type="Theme" id="Theme_sdpoi"]
+Button/font_sizes/font_size = 16
 Button/colors/font_color = Color(1, 1, 1, 1)
 Button/colors/font_disabled_color = Color(0.875, 0.875, 0.875, 0.5)
 Button/colors/font_focus_color = Color(0.95, 0.95, 0.95, 1)
@@ -58,16 +71,56 @@ Button/styles/focus = null
 Button/styles/hover = SubResource("StyleBoxFlat_cyhtv")
 Button/styles/normal = SubResource("StyleBoxFlat_sdpoi")
 Button/styles/pressed = SubResource("StyleBoxFlat_m8dyk")
+CheckButton/font_sizes/font_size = 16
 CheckButton/colors/font_color = Color(0.09411765, 0.09411765, 0.09411765, 1)
 HSlider/icons/grabber = ExtResource("2_sbqmj")
 HSlider/icons/grabber_highlight = ExtResource("2_sbqmj")
 HSlider/styles/grabber_area = SubResource("StyleBoxLine_c5u2p")
 HSlider/styles/slider = SubResource("StyleBoxLine_sbqmj")
+Label/font_sizes/font_size = 16
 Label/colors/font_color = Color(0.09411765, 0.09411765, 0.09411765, 1)
 
+[sub_resource type="StyleBoxFlat" id="SB_track"]
+bg_color = Color(0, 0, 0, 0.15)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 4.0
+content_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="SB_grab"]
+bg_color = Color(0.11, 0.2275, 0.3765, 0.85)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 4.0
+content_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="SB_grab_hl"]
+bg_color = Color(0.5882, 0.8196, 0.898, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 4.0
+content_margin_right = 4.0
+
+[sub_resource type="Theme" id="Theme_scroll"]
+VScrollBar/styles/scroll = SubResource("SB_track")
+VScrollBar/styles/scroll_focus = SubResource("SB_track")
+VScrollBar/styles/grabber = SubResource("SB_grab")
+VScrollBar/styles/grabber_highlight = SubResource("SB_grab_hl")
+VScrollBar/styles/grabber_pressed = SubResource("SB_grab_hl")
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_awmeu"]
+content_margin_left = 8.0
+content_margin_right = 8.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qipdo"]
+content_margin_left = 8.0
+content_margin_right = 8.0
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_sdpoi"]
 
@@ -127,36 +180,48 @@ theme_override_constants/margin_bottom = 28
 
 [node name="ScrollContainer" type="ScrollContainer" parent="TextureRect/MarginContainer" unique_id=1539113126]
 layout_mode = 2
+theme = SubResource("Theme_scroll")
+horizontal_scroll_mode = 0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer" unique_id=1786683471]
-custom_minimum_size = Vector2(0, 440.37)
+[node name="Inner" type="MarginContainer" parent="TextureRect/MarginContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner" unique_id=1786683471]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_constants/separation = 9
+theme_override_constants/separation = 14
 
-[node name="SonLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1182537270]
+[node name="SonLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1182537270]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 22
 text = "SETTINGS_SOUND"
 horizontal_alignment = 1
 
-[node name="PrincipalHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1016841876]
+[node name="PrincipalHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1016841876]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/PrincipalHBoxContainer" unique_id=1326121821]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/PrincipalHBoxContainer" unique_id=1326121821]
 layout_mode = 2
 texture = ExtResource("4_pbh10")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/PrincipalHBoxContainer" unique_id=417179534]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/PrincipalHBoxContainer" unique_id=417179534]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
 text = "SETTINGS_SOUND_MASTER"
 horizontal_alignment = 1
 
-[node name="PrincipalHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/PrincipalHBoxContainer" unique_id=2106158760]
+[node name="PrincipalHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/PrincipalHBoxContainer" unique_id=2106158760]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -164,22 +229,25 @@ value = 50.0
 rounded = true
 scrollable = false
 
-[node name="MusiqueHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1740729770]
+[node name="MusiqueHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1740729770]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/MusiqueHBoxContainer" unique_id=422696810]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/MusiqueHBoxContainer" unique_id=422696810]
 layout_mode = 2
 texture = ExtResource("5_cyhtv")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/MusiqueHBoxContainer" unique_id=195822130]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/MusiqueHBoxContainer" unique_id=195822130]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
 text = "SETTINGS_SOUND_MUSIC"
 horizontal_alignment = 1
 
-[node name="MusiqueHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/MusiqueHBoxContainer" unique_id=899851450]
+[node name="MusiqueHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/MusiqueHBoxContainer" unique_id=899851450]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -187,22 +255,25 @@ value = 50.0
 rounded = true
 scrollable = false
 
-[node name="EffetsHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1519522954]
+[node name="EffetsHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1519522954]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/EffetsHBoxContainer" unique_id=835536311]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/EffetsHBoxContainer" unique_id=835536311]
 layout_mode = 2
 texture = ExtResource("4_pbh10")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/EffetsHBoxContainer" unique_id=1088798177]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/EffetsHBoxContainer" unique_id=1088798177]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
 text = "SETTINGS_SOUND_EFFECTS"
 horizontal_alignment = 1
 
-[node name="EffetsHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/EffetsHBoxContainer" unique_id=64392616]
+[node name="EffetsHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/EffetsHBoxContainer" unique_id=64392616]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -210,22 +281,25 @@ value = 50.0
 rounded = true
 scrollable = false
 
-[node name="VoixHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=777916484]
+[node name="VoixHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=777916484]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VoixHBoxContainer" unique_id=1691137277]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VoixHBoxContainer" unique_id=1691137277]
 layout_mode = 2
 texture = ExtResource("6_og3eu")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VoixHBoxContainer" unique_id=2120013415]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VoixHBoxContainer" unique_id=2120013415]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
 text = "SETTINGS_SOUND_VOICE"
 horizontal_alignment = 1
 
-[node name="VoixHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VoixHBoxContainer" unique_id=1296182648]
+[node name="VoixHSlider" type="HSlider" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VoixHBoxContainer" unique_id=1296182648]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -233,75 +307,89 @@ value = 50.0
 rounded = true
 scrollable = false
 
-[node name="AffichageLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=25288737]
+[node name="AffichageLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=25288737]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 22
 text = "SETTINGS_DISPLAY"
 horizontal_alignment = 1
 
-[node name="FullscreenCheckButton" type="CheckButton" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1252230935]
-unique_name_in_owner = true
+[node name="FullscreenHBox" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_constants/separation = 10
+
+[node name="FullscreenLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/FullscreenHBox"]
+layout_mode = 2
+size_flags_vertical = 4
+text = "SETTINGS_DISPLAY_FULLSCREEN"
+
+[node name="FullscreenCheckButton" type="CheckButton" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/FullscreenHBox" unique_id=1252230935]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
 theme_override_styles/normal = SubResource("StyleBoxEmpty_awmeu")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_qipdo")
-text = "SETTINGS_DISPLAY_FULLSCREEN"
-alignment = 2
 
-[node name="ResolutionHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1417326956]
+[node name="ResolutionHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1417326956]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/ResolutionHBoxContainer" unique_id=695068080]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/ResolutionHBoxContainer" unique_id=695068080]
 layout_mode = 2
 texture = ExtResource("6_og3eu")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/ResolutionHBoxContainer" unique_id=459329712]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/ResolutionHBoxContainer" unique_id=459329712]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.4
 text = "SETTINGS_DISPLAY_RESOLUTION"
 horizontal_alignment = 1
 
-[node name="ResolutionOptionButton" type="OptionButton" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/ResolutionHBoxContainer" unique_id=1794699301]
+[node name="ResolutionOptionButton" type="OptionButton" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/ResolutionHBoxContainer" unique_id=1794699301]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 18
 
-[node name="JeuLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1316909278]
+[node name="JeuLabel" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1316909278]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 22
 text = "SETTINGS_GAME"
 horizontal_alignment = 1
 
-[node name="VitesseDialoguesHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1943434535]
+[node name="VitesseDialoguesHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1943434535]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=645957942]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=645957942]
 layout_mode = 2
 texture = ExtResource("6_og3eu")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=50382955]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=50382955]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "SETTINGS_GAME_DIALOG_SPEED"
 horizontal_alignment = 1
 
-[node name="VitesseDialoguesButtons" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=1276517664]
+[node name="VitesseDialoguesButtons" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer" unique_id=1276517664]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="LenteButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=95176895]
+[node name="LenteButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=95176895]
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
 button_group = SubResource("ButtonGroup_sdpoi")
 text = "SETTINGS_GAME_DIALOG_SPEED_SLOW"
 
-[node name="MoyenneButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=87708966]
+[node name="MoyenneButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=87708966]
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
@@ -309,33 +397,36 @@ button_pressed = true
 button_group = SubResource("ButtonGroup_sdpoi")
 text = "SETTINGS_GAME_DIALOG_SPEED_MEDIUM"
 
-[node name="RapideButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=1359707512]
+[node name="RapideButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/VitesseDialoguesHBoxContainer/VitesseDialoguesButtons" unique_id=1359707512]
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
 button_group = SubResource("ButtonGroup_sdpoi")
 text = "SETTINGS_GAME_DIALOG_SPEED_FAST"
 
-[node name="LangueHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1854387298]
+[node name="LangueHBoxContainer" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1854387298]
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/LangueHBoxContainer" unique_id=464645326]
+[node name="TextureRect" type="TextureRect" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/LangueHBoxContainer" unique_id=464645326]
 layout_mode = 2
 texture = ExtResource("7_cyhtv")
-expand_mode = 2
+custom_minimum_size = Vector2(28, 28)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
 
-[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/LangueHBoxContainer" unique_id=21218749]
+[node name="Label" type="Label" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/LangueHBoxContainer" unique_id=21218749]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "SETTINGS_GAME_LANGUAGE"
 horizontal_alignment = 1
 
-[node name="LangageButtons" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/LangueHBoxContainer" unique_id=264310680]
+[node name="LangageButtons" type="HBoxContainer" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/LangueHBoxContainer" unique_id=264310680]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="fr" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/LangueHBoxContainer/LangageButtons" unique_id=528038487]
+[node name="fr" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/LangueHBoxContainer/LangageButtons" unique_id=528038487]
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
@@ -343,15 +434,17 @@ button_pressed = true
 button_group = SubResource("ButtonGroup_cyhtv")
 text = "SETTINGS_GAME_LANGUAGE_FRENCH"
 
-[node name="en" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer/LangueHBoxContainer/LangageButtons" unique_id=392833781]
+[node name="en" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer/LangueHBoxContainer/LangageButtons" unique_id=392833781]
 layout_mode = 2
 size_flags_horizontal = 3
 toggle_mode = true
 button_group = SubResource("ButtonGroup_cyhtv")
 text = "SETTINGS_GAME_LANGUAGE_ENGLISH"
 
-[node name="ResetButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1076557191]
+[node name="ResetButton" type="Button" parent="TextureRect/MarginContainer/ScrollContainer/Inner/VBoxContainer" unique_id=1076557191]
 layout_mode = 2
+size_flags_horizontal = 4
+custom_minimum_size = Vector2(180, 0)
 text = "SETTINGS_RESET"
 
 [node name="BackButton" type="Button" parent="TextureRect" unique_id=1516668333]
