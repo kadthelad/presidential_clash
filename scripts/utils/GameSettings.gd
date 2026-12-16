@@ -6,6 +6,7 @@ extends RefCounted
 const PATH := "user://settings.cfg"
 
 const RESOLUTIONS: Array[String] = [
+	"2560x1440", "2560x1080", "2048x1152",
 	"1920x1200", "1920x1080",
 	"1600x900", "1536x864", "1440x900",
 	"1366x768", "1366x758", "1280x1024", "1280x720",
