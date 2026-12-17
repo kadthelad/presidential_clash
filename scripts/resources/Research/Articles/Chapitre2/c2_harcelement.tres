@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/nord_ouest.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_harcelement"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"cyber_ados"
+title = "Cyberharcèlement chez les ados, les garçons aussi sont concernés"
+subtitle = "Les réponses varient selon l’âge et le sexe."
+content = "Aux États-Unis en 2022, Pew a interrogé les adolescents sur six formes de cyberharcèlement. Chez les [hl]15–17 ans[/hl], [hl]54 % des filles et 44 % des garçons[/hl] disent avoir déjà subi au moins l’une d’elles.\n\nUne insulte et une rumeur font partie des comportements recensés. Ces réponses indiquent une expérience déclarée au moins une fois. Elles ne donnent pas la fréquence des agressions en France."
+sources = Array[String](["Pew Research Center, enquête américaine sur le cyberharcèlement, 15 décembre 2022", "pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/"])
+verdict = "Fiable. L’enquête documente des victimes dans les deux groupes et un écart de dix points chez les 15–17 ans interrogés."
+title_en = "Teen cyberbullying affects boys too"
+subtitle_en = "The answers vary by age and gender."
+content_en = "In 2022 Pew asked US teenagers about six forms of cyberbullying. Among [hl]15- to 17-year-olds[/hl], [hl]54% of girls and 44% of boys[/hl] said they had ever experienced at least one.\n\nName-calling and false rumours were among the behaviours surveyed. The answers reflect self-reported experiences at some point in life. They tell us little about the frequency of attacks in France."
+sources_en = Array[String](["Pew Research Center, Teens and Cyberbullying 2022, 15 December 2022", "pewresearch.org/internet/2022/12/15/teens-and-cyberbullying-2022/"])
+verdict_en = "Reliable. The survey records victims in both groups and a ten-point gap among the 15- to 17-year-olds surveyed."

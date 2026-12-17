@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmosjlnoo0jia"]
 
 [ext_resource type="Script" uid="uid://cgpubluitta0d" path="res://scenes/ui/screens/main_menu.gd" id="1_38o7l"]
-[ext_resource type="Texture2D" uid="uid://c62pvcbd7hlip" path="res://assets/textures/ui/Z_fire_but.png" id="2_nee2d"]
+[ext_resource type="Texture2D" uid="uid://d8lxy2meinmg" path="res://assets/textures/entities/fond_debat_mousse.png" id="2_taxko"]
 [ext_resource type="Script" uid="uid://ciln2fk5p3h7t" path="res://scenes/shared/hover_button.gd" id="3_j84ir"]
 [ext_resource type="AudioStream" uid="uid://ds5id5lih1t18" path="res://assets/audio/sfx/hover_button.wav" id="4_tc0aq"]
 [ext_resource type="AudioStream" uid="uid://dr1p4pphfugci" path="res://assets/audio/sfx/button_press.wav" id="5_taxko"]
@@ -173,7 +173,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_nee2d")
+texture = ExtResource("2_taxko")
 
 [node name="TITLE" type="Label" parent="." unique_id=867385326]
 anchors_preset = 5
@@ -213,7 +213,6 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
-metadata/_edit_use_anchors_ = true
 
 [node name="ContinueButton" type="Button" parent="VBoxContainer" unique_id=2145166956]
 unique_name_in_owner = true

@@ -1,0 +1,183 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/components/thought_bubble_ui.gd" id="1_thought"]
+[ext_resource type="AudioStream" uid="uid://r1qrtr1pr3r6" path="res://assets/audio/sfx/voice.wav" id="2_voice"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_portrait"]
+bg_color = Color(0.12, 0.15, 0.26, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.45, 0.68, 1, 1)
+corner_radius_top_left = 24
+corner_radius_top_right = 24
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bubble"]
+content_margin_left = 24.0
+content_margin_top = 18.0
+content_margin_right = 24.0
+content_margin_bottom = 12.0
+bg_color = Color(0.07, 0.09, 0.17, 0.95)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.45, 0.68, 1, 1)
+corner_radius_top_left = 22
+corner_radius_top_right = 22
+corner_radius_bottom_right = 22
+corner_radius_bottom_left = 22
+shadow_color = Color(0, 0, 0, 0.35)
+shadow_size = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dot"]
+bg_color = Color(0.07, 0.09, 0.17, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.68, 1, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+
+[node name="ThoughtBubbleUI" type="Control" unique_id=1204120201]
+visible = false
+z_index = 3000
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_thought")
+
+[node name="Corner" type="HBoxContainer" parent="." unique_id=1204120202]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -62.0
+offset_right = 16.0
+offset_bottom = -62.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/separation = 0
+
+[node name="PortraitFrame" type="Panel" parent="Corner" unique_id=1204120203]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(190, 190)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_styles/panel = SubResource("StyleBoxFlat_portrait")
+
+[node name="PortraitTextureRect" type="TextureRect" parent="Corner/PortraitFrame" unique_id=1204120204]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+flip_h = true
+
+[node name="Tail" type="Control" parent="Corner" unique_id=1204120205]
+custom_minimum_size = Vector2(66, 0)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Dot1" type="Panel" parent="Corner/Tail" unique_id=1204120206]
+custom_minimum_size = Vector2(14, 14)
+layout_mode = 0
+offset_left = 4.0
+offset_top = 70.0
+offset_right = 18.0
+offset_bottom = 84.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dot")
+
+[node name="Dot2" type="Panel" parent="Corner/Tail" unique_id=1204120207]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 0
+offset_left = 28.0
+offset_top = 50.0
+offset_right = 50.0
+offset_bottom = 72.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dot")
+
+[node name="BubbleColumn" type="VBoxContainer" parent="Corner" unique_id=1204120208]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+
+[node name="BubblePanel" type="PanelContainer" parent="Corner/BubbleColumn" unique_id=1204120209]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bubble")
+
+[node name="Content" type="VBoxContainer" parent="Corner/BubbleColumn/BubblePanel" unique_id=1204120210]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="ThoughtLabel" type="RichTextLabel" parent="Corner/BubbleColumn/BubblePanel/Content" unique_id=1204120211]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/default_color = Color(0.45, 0.68, 1, 1)
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "(...)"
+fit_content = true
+scroll_active = false
+autowrap_mode = 3
+shortcut_keys_enabled = false
+
+[node name="Footer" type="HBoxContainer" parent="Corner/BubbleColumn/BubblePanel/Content" unique_id=1204120212]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SkipButton" type="Button" parent="Corner/BubbleColumn/BubblePanel/Content/Footer" unique_id=1204120213]
+unique_name_in_owner = true
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(0.68, 0.68, 0.72, 1)
+theme_override_colors/font_hover_color = Color(0.94, 0.94, 0.95, 1)
+theme_override_font_sizes/font_size = 16
+text = "THOUGHT_SKIP"
+flat = true
+
+[node name="Spacer" type="Control" parent="Corner/BubbleColumn/BubblePanel/Content/Footer" unique_id=1204120214]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="PassLabel" type="Label" parent="Corner/BubbleColumn/BubblePanel/Content/Footer" unique_id=1204120215]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.68, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "⪢"
+
+[node name="VoiceSound" type="AudioStreamPlayer" parent="." unique_id=1204120216]
+unique_name_in_owner = true
+stream = ExtResource("2_voice")
+volume_db = -9.0
+max_polyphony = 4
+bus = &"Voice"

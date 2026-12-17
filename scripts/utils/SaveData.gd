@@ -6,6 +6,10 @@ extends RefCounted
 
 const PATH := "user://save.cfg"
 
+const DEFAULT_NAME := "Streamer"
+const MAX_NAME_LENGTH := 20
+static var player_name: String = DEFAULT_NAME
+
 ## Le tutoriel de la première partie a déjà été lu.
 static var tutorial_seen := false
 ## Index du fond d'écran choisi dans l'app Fonds d'écran.
@@ -17,6 +21,11 @@ static var results: Dictionary = {}
 ## Enquête en cours (voir [method capture_investigation]). Vide s'il n'y en a pas.
 static var investigation: Dictionary = {}
 
+static func set_player_name(value: String) -> void:
+	player_name = value.strip_edges().left(MAX_NAME_LENGTH).strip_edges()
+	if player_name.is_empty():
+		player_name = DEFAULT_NAME
+
 static func has_save() -> bool:
 	return FileAccess.file_exists(PATH)
 
@@ -24,6 +33,7 @@ static func load_save() -> void:
 	var config := ConfigFile.new()
 	if config.load(PATH) != OK:
 		return
+	set_player_name(config.get_value("general", "player_name", DEFAULT_NAME))
 	tutorial_seen = config.get_value("general", "tutorial_seen", false)
 	wallpaper_index = config.get_value("general", "wallpaper_index", 0)
 	next_chapter_index = config.get_value("progress", "next_chapter_index", 0)
@@ -32,6 +42,7 @@ static func load_save() -> void:
 
 static func save() -> Error:
 	var config := ConfigFile.new()
+	config.set_value("general", "player_name", player_name)
 	config.set_value("general", "tutorial_seen", tutorial_seen)
 	config.set_value("general", "wallpaper_index", wallpaper_index)
 	config.set_value("progress", "next_chapter_index", next_chapter_index)
@@ -88,6 +99,7 @@ static func complete_chapter(chapter_index: int) -> void:
 		"credibility": Debat.credibility,
 		"viewers": Debat.viewers,
 		"score": Debat.get_score(),
+		"grade": Debat.get_grade(),
 		"lean": int(Debat.get_political_lean()),
 	}
 	next_chapter_index = maxi(next_chapter_index, chapter_index + 1)

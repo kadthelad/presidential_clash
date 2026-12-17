@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/aube_citoyenne.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_marsaillais.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["Étude « Faire sa part ? » (Carbone 4, 2019)"])
 is_good_article = true
 evidence_id = &"etude_carbone4"
 verdict = "Article fiable : il cite l'étude de Carbone 4 et ses chiffres exacts."
+title_en = "Small lifestyle changes won’t be enough, says Carbone 4"
+subtitle_en = "The study “Doing our part?” puts individual action in perspective."
+content_en = "In its [hl]2019[/hl] study [hl]“Doing our part?”[/hl], consultancy Carbone 4 estimates that realistic changes to individual habits cut our carbon footprint by only [hl]about 25%[/hl].\n\nEven “heroic” efforts achieve [hl]45%[/hl] at best. The rest depends on [hl]government and business[/hl] action in transport, energy and industry."
+sources_en = Array[String](["“Doing our part?” study, Carbone 4, 2019"])
+verdict_en = "Reliable. The figures match the Carbone 4 study cited here."

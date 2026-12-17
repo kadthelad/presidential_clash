@@ -32,7 +32,7 @@ func _ready() -> void:
 	var box := UiKit.make_vbox(12)
 	box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	scroll.add_child(box)
-	box.add_child(UiKit.make_label(tr("WALLPAPERS_TITLE"), 22, UiKit.COLOR_ACCENT))
+	box.add_child(UiKit.make_label("WALLPAPERS_TITLE", 22, UiKit.COLOR_ACCENT))
 
 	var grid := GridContainer.new()
 	grid.columns = COLUMNS
@@ -63,7 +63,7 @@ func _ready() -> void:
 		preview.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		card_box.add_child(preview)
 
-		var name_label := UiKit.make_label(tr(_wallpapers[i]["name"]), 15, UiKit.COLOR_TEXT)
+		var name_label := UiKit.make_label(_wallpapers[i]["name"], 15, UiKit.COLOR_TEXT)
 		name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		card_box.add_child(name_label)

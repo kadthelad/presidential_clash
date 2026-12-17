@@ -3,10 +3,13 @@
 class_name SceneUtils
 extends Node
 
-const MAIN_MENU_SCREEN := preload("res://scenes/ui/screens/main_menu.tscn")
+## Les écrans qu'on atteint avec [method GameGlobal.load_scene] ne sont pas préchargés : c'est l'écran de chargement qui
+## les charge, et il lui faut leur chemin.
+const MAIN_MENU_PATH := "res://scenes/ui/screens/main_menu.tscn"
+const COMPUTER_SCREEN_PATH := "res://scenes/ui/screens/computer_screen.tscn"
+
 const SETTINGS_SCREEN := preload("res://scenes/ui/screens/apps/settings.tscn")
 const DIALOG_SCREEN := preload("res://scenes/ui/screens/dialog_ui.tscn")
-const COMPUTER_SCREEN := preload("res://scenes/ui/screens/computer_screen.tscn")
 const LOADING_SCREEN := preload("res://scenes/ui/screens/loading_screen_ui.tscn")
 const POPUP_DIALOG := preload("res://scenes/ui/screens/popup_dialog_ui.tscn")
 
@@ -22,16 +25,40 @@ static func show_popup(host: Node, title: String, body: String, buttons: Array[S
 	host.add_child(popup)
 	return popup
 
-## Il n'y a pas de vrai game over : si la crédibilité ou les viewers tombent à zéro, le joueur
-## regagne un peu de la jauge vide et continue. À attendre (await) après chaque gain / perte.
-static func check_depleted_stats(host: Node) -> void:
+## Il n'y a pas de vrai game over : si la crédibilité ou les viewers tombent à zéro, le joueur choisit entre regagner un
+## peu de la jauge vide et continuer, retourner à l'enquête (phase 1, seulement pendant le débat) ou retourner au menu
+## principal. À attendre (await) après chaque gain / perte.
+## Renvoie false si le joueur quitte l'écran : l'appelant doit alors s'arrêter là.
+static func check_depleted_stats(host: Node) -> bool:
 	if Debat.credibility <= 0:
-		var body := TranslationServer.translate("RECOVERY_CREDIBILITY_BODY") % Debat.RECOVERY_CREDIBILITY
-		var buttons: Array[String] = [TranslationServer.translate("RECOVERY_CREDIBILITY_BUTTON")]
-		await show_popup(host, TranslationServer.translate("RECOVERY_CREDIBILITY_TITLE"), body, buttons).closed
+		if not await _ask_what_to_do(host, "RECOVERY_CREDIBILITY", Debat.RECOVERY_CREDIBILITY):
+			return false
 		Debat.credibility += Debat.RECOVERY_CREDIBILITY
+		Debat.gauge_recovered.emit()
 	if Debat.viewers <= 0:
-		var body := TranslationServer.translate("RECOVERY_VIEWERS_BODY") % Debat.RECOVERY_VIEWERS
-		var buttons: Array[String] = [TranslationServer.translate("RECOVERY_VIEWERS_BUTTON")]
-		await show_popup(host, TranslationServer.translate("RECOVERY_VIEWERS_TITLE"), body, buttons).closed
+		if not await _ask_what_to_do(host, "RECOVERY_VIEWERS", Debat.RECOVERY_VIEWERS):
+			return false
 		Debat.viewers += Debat.RECOVERY_VIEWERS
+		Debat.gauge_recovered.emit()
+	return true
+
+## La fenêtre d'une jauge vide. [param key_prefix] : début des clés de traduction (_TITLE, _BODY, _BUTTON).
+## Renvoie true si le joueur continue ici (le premier bouton), false s'il quitte (l'enquête ou le menu : l'écran change).
+static func _ask_what_to_do(host: Node, key_prefix: String, recovery: int) -> bool:
+	var body := TranslationServer.translate(key_prefix + "_BODY") % recovery
+	var buttons: Array[String] = [TranslationServer.translate(key_prefix + "_BUTTON")]
+	# Pendant l'enquête, on y est déjà
+	var can_go_back_to_investigation: bool = GameGlobal.phase == GameGlobal.Phase.DEBATE
+	if can_go_back_to_investigation:
+		buttons.append(TranslationServer.translate("RECOVERY_INVESTIGATION"))
+	buttons.append(TranslationServer.translate("RECOVERY_MAIN_MENU"))
+
+	var choice: int = await show_popup(host, TranslationServer.translate(key_prefix + "_TITLE"), body, buttons).closed
+	if choice == 0:
+		return true
+	# La scène actuelle est remplacée : on ne l'attend pas
+	if can_go_back_to_investigation and choice == 1:
+		GameGlobal.back_to_investigation()
+	else:
+		GameGlobal.return_to_main_menu()
+	return false

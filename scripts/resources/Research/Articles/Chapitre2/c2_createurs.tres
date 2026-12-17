@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_hero.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_createurs"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"info_createurs"
+title = "Les créateurs d’actualité trouvent leur public"
+subtitle = "Aux États-Unis, les jeunes adultes sont particulièrement nombreux à les suivre pour s’informer."
+content = "En 2024, [hl]37 % des Américains de 18 à 29 ans[/hl] déclaraient s’informer régulièrement auprès d’influenceurs d’actualité sur les réseaux sociaux, selon Pew. Parmi tous les adultes américains, la part atteignait 21 %.\n\nPour un média, cette audience mérite attention. Mais [hl]s’informer régulièrement[/hl] auprès d’un créateur n’indique ni une préférence exclusive ni une confiance supérieure à celle accordée à la presse."
+sources = Array[String](["Pew Research Center, fiche sur les influenceurs d’actualité, tableau par âge, colonne 2024", "pewresearch.org/journalism/fact-sheet/news-influencers-fact-sheet/"])
+verdict = "Fiable. L’article précise le pays et la tranche d’âge. La question porte sur l’usage, sans classer les sources par confiance."
+title_en = "News creators find an audience"
+subtitle_en = "Young adults in the United States are especially likely to get news from them."
+content_en = "In 2024, [hl]37% of Americans aged 18 to 29[/hl] said they regularly got news from social media news influencers, according to Pew. The figure for all US adults was 21%.\n\nThat audience deserves attention. But [hl]getting news regularly[/hl] from a creator says little about exclusive preferences or whether readers trust creators more than the press."
+sources_en = Array[String](["Pew Research Center, News Influencers Fact Sheet, table by age, 2024 column", "pewresearch.org/journalism/fact-sheet/news-influencers-fact-sheet/"])
+verdict_en = "Reliable. The article identifies the country and age group. The question measures use without ranking sources by trust."

@@ -39,9 +39,7 @@ func _ready() -> void:
 	_text_edit.add_theme_font_size_override("font_size", 20)
 	margin.add_child(_text_edit)
 
-	if Debat.notes.is_empty():
-		Debat.notes = _get_default_notes()
-	_text_edit.text = Debat.notes
+	_refresh_notes()
 	_text_edit.text_changed.connect(_on_text_changed)
 
 	_save_timer = Timer.new()
@@ -54,11 +52,32 @@ func on_close() -> void:
 	GameGlobal.save_investigation()
 
 ## Le début du bloc-notes : le sujet du débat et ce qu'il faut chercher.
-func _get_default_notes() -> String:
-	var chapter := GameGlobal.current_chapter
-	if chapter == null:
-		return ""
-	return "%s\n%s\n\n%s\n\n%s\n- " % [tr("NOTES_SUBJECT"), chapter.subject, chapter.briefing, tr("NOTES_MINE")]
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_refresh_notes()
+
+## Ne remplace que le préambule intact, jamais le texte rédigé par le joueur.
+func _refresh_notes() -> void:
+	var chapter: Chapter = GameGlobal.current_chapter
+	var header := _notes_header(chapter, TranslationServer.get_locale().begins_with("en"))
+	if Debat.notes.is_empty():
+		Debat.notes = header + "- "
+	else:
+		var old_header := _notes_header(chapter, not TranslationServer.get_locale().begins_with("en"))
+		if Debat.notes.begins_with(old_header):
+			Debat.notes = header + Debat.notes.trim_prefix(old_header)
+	_text_edit.placeholder_text = tr("NOTES_PLACEHOLDER")
+	_text_edit.text = Debat.notes
+
+func _notes_header(chapter: Chapter, english: bool) -> String:
+	var locale := "en" if english else "fr"
+	var labels: Translation = load("res://localization/translations.%s.translation" % locale)
+	return "%s\n%s\n\n%s\n\n%s\n" % [
+		labels.get_message("NOTES_SUBJECT"),
+		chapter.subject_en if english else chapter.subject,
+		chapter.briefing_en if english else chapter.briefing,
+		labels.get_message("NOTES_MINE"),
+	]
 
 func _on_text_changed() -> void:
 	Debat.notes = _text_edit.text

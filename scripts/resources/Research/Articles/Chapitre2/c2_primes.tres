@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/c_nuls.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_primes"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"revenu_annuel"
+title = "Le bonus oublié qui efface l’écart de salaire"
+subtitle = "Une note de cabinets de paie remet les compteurs à zéro."
+content = "Les statistiques auraient oublié les primes annuelles. En les réintégrant, [hl]le dernier écart disparaît[/hl], affirme un collectif de comptables après examen de 600 bulletins.\n\nLa rédaction a reçu [hl]un tableau sans en-tête[/hl]. Les entreprises, toutes clientes du même cabinet, ont demandé la confidentialité. Le collectif étend son constat à tout le privé."
+sources = Array[String](["Collectif Paie nette, tableau transmis à la rédaction"])
+verdict = "Faux. Aucun calcul consultable ne montre cet oubli. Un seul portefeuille de clients ne représente pas tout le privé."
+title_en = "The missing bonus that wipes out the pay gap"
+subtitle_en = "An internal payroll memo resets the numbers."
+content_en = "Official statistics supposedly left out annual bonuses. Once they are added back, [hl]the entire gap disappears[/hl], an accounting group claims after reviewing 600 payslips.\n\nWe received [hl]a table with no headings[/hl]. The companies, all clients of one firm, requested anonymity. The group extends its findings to the entire private sector."
+sources_en = Array[String](["Net Pay Collective, table sent to our newsroom"])
+verdict_en = "False. No accessible calculation demonstrates the omission. One firm’s clients cannot represent the entire private sector."

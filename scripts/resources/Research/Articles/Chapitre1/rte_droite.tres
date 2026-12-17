@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/courrier_national.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_hero.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["Bilan électrique 2023 de RTE", "Ministère de la Tran
 is_good_article = true
 evidence_id = &"bilan_rte"
 verdict = "Article fiable : mêmes chiffres officiels que le bilan de RTE."
+title_en = "RTE figures show nuclear still leads as wind stalls near 10%"
+subtitle_en = "The grid operator releases its power generation figures."
+content_en = "In its [hl]2023[/hl] review, RTE reports that wind accounts for [hl]about 10%[/hl] of French electricity generation. [hl]Nuclear[/hl] supplies the bulk of it.\n\nAll renewables combined, including hydro and solar, generate [hl]just under a third[/hl] of the total."
+sources_en = Array[String](["RTE electricity review, 2023", "French Ministry for the Energy Transition"])
+verdict_en = "Reliable. These figures match RTE’s official review."

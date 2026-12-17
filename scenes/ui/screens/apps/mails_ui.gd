@@ -2,6 +2,7 @@
 class_name MailsUI
 extends App
 
+var _selected := 0
 var _mails: Array[Dictionary] = []
 var _mail_buttons: Array[Button] = []
 var _from_label: Label
@@ -36,7 +37,7 @@ func _build_ui() -> void:
 	var list_box := UiKit.make_vbox(6)
 	list_box.custom_minimum_size.x = 230
 	columns.add_child(list_box)
-	list_box.add_child(UiKit.make_label(tr("MAILS_INBOX"), 20, Color(0.15, 0.15, 0.2)))
+	list_box.add_child(UiKit.make_label("MAILS_INBOX", 20, Color(0.15, 0.15, 0.2)))
 
 	for i: int in _mails.size():
 		var button := Button.new()
@@ -80,6 +81,7 @@ func _build_ui() -> void:
 	scroll.add_child(_body_box)
 
 func _show_mail(index: int) -> void:
+	_selected = index
 	var mail := _mails[index]
 	_subject_label.text = mail["subject"]
 	_from_label.text = tr("MAILS_FROM") % mail["from"]
@@ -90,3 +92,10 @@ func _show_mail(index: int) -> void:
 
 	for i: int in _mail_buttons.size():
 		_mail_buttons[i].modulate = Color.WHITE if i == index else Color(0.82, 0.82, 0.82)
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_mails = Tutorial.get_mails()
+		for i: int in _mails.size():
+			_mail_buttons[i].text = _mails[i]["subject"]
+		_show_mail(_selected)

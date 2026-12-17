@@ -1,9 +1,7 @@
 ## Phase 2 : le débat en live contre l'adversaire du chapitre.
 ##
-## Le dialogue vient du chapitre en cours ([member Chapter.debate_dialogue]). À chaque choix, le joueur
-## a 4 réponses : trois bonnes (plus de viewers, plus de crédibilité, présenter une preuve) et une
-## mauvaise. Les gains et les pertes sont appliqués ici (voir [constant Debat.CHOICE_EFFECTS]) ;
-## le fichier .dialogue ne fait que raconter ce qui se passe. Une mauvaise réponse ramène au même choix.
+## Le chapitre fournit le personnage, les messages et le dialogue.
+## Le dialogue décide des embranchements, Debat applique les gains et les pertes.
 extends Node2D
 
 ## Crédibilité à partir de laquelle le débat est une victoire / un résultat moyen
@@ -37,7 +35,7 @@ const RESPONSE_CHAT_CATEGORIES: Dictionary[String, String] = {
 ## Position du personnage du joueur par rapport au centre de l'écran quand un choix doit être fait.
 ## Il est poussé vers la droite pour laisser la place aux boutons de choix.
 @export var choice_offset_x := 330.0
-@export var camera_move_duration := 0.45
+@export var camera_move_duration := 0.3
 
 @export_group("Décor")
 ## Ajoute une copie en miroir du fond de chaque côté, et règle les limites de la caméra dessus : la caméra
@@ -53,12 +51,20 @@ const RESPONSE_CHAT_CATEGORIES: Dictionary[String, String] = {
 @onready var player_character: DebatCharacter = %PlayerCharacter
 @onready var opponent_character: DebatCharacter = %OpponentCharacter
 @onready var twitch_chat: TwitchChatUI = %TwitchChatUI
+# Les sons du débat (le volume de chacun se règle sur son nœud)
+@onready var decision_sound: AudioStreamPlayer = %DecisionSound
+@onready var wrong_answer_sound: AudioStreamPlayer = %WrongAnswerSound
+@onready var gauge_recovery_sound: AudioStreamPlayer = %GaugeRecoverySound
+@onready var win_sound: AudioStreamPlayer = %WinSound
 
 ## Personnages du débat, par nom tel qu'il est écrit dans le .dialogue.
 var _characters: Dictionary[String, DebatCharacter] = {}
 ## Choisit les expressions (animations) des personnages : réfléchit, preuve, contré...
 var _expressions: DebatExpressions
 var _camera_tween: Tween
+## Où la caméra va (ou est), et à quel instant (en secondes) elle y arrive : pour savoir combien de temps attendre.
+var _camera_target_x := 0.0
+var _camera_arrival_time := 0.0
 var _has_focused_once := false
 var _current_chat_category := ""
 var _has_reacted_to_opponent := false
@@ -85,6 +91,11 @@ func _ready() -> void:
 	var chapter := GameGlobal.current_chapter
 	if chapter:
 		opponent_character.character_name = chapter.opponent_name
+		opponent_character.sprite_frames = chapter.opponent_sprite_frames
+		opponent_character.flip_sprite = chapter.opponent_flip_sprite
+		opponent_character.animated_sprite.scale *= chapter.opponent_scale
+		dialog_ui.voice_pitches[chapter.opponent_name] = chapter.opponent_voice_pitch
+		twitch_chat.chat_simulator.messages_json = chapter.get_chat_messages()
 		Debat.max_viewers = chapter.max_viewers
 	_characters[player_character.character_name] = player_character
 	_characters[opponent_character.character_name] = opponent_character
@@ -103,6 +114,7 @@ func _ready() -> void:
 	dialog_ui.response_interceptor = _intercept_response
 	Debat.credibility_changed.connect(_on_debat_credibility_changed)
 	Debat.viewers_changed.connect(_on_debat_viewers_changed)
+	Debat.gauge_recovered.connect(gauge_recovery_sound.play)
 	twitch_chat.chat_simulator.message_posted.connect(_on_chat_message_posted)
 	# Le chat est ouvert au départ
 	_set_chat_open(true, false)
@@ -148,24 +160,35 @@ func _intercept_response(response: DialogueResponse) -> bool:
 	var choice_type := response.get_tag_value("color")
 
 	if choice_type == "preuve":
-		var article := await _pick_evidence()
+		# Tag « forced » : c'est le seul choix possible, le joueur DOIT prouver quelque chose
+		var forced := response.get_tag_value("forced") == "true"
+		var article := await _pick_evidence(forced)
 		if article == null:
-			return false
-		_last_response_correct = Debat.present_evidence(article, response.get_tag_value("evidence"))
-		_show_evidence_result(article, _last_response_correct)
+			# Il referme le dossier : on revient aux choix, sauf s'il devait prouver quelque chose. Il n'a alors pas
+			# le bon article (il ne l'a pas trouvé ou pas validé) : une grosse perte, mais le débat continue.
+			if not forced:
+				return false
+			Debat.fail_forced_evidence()
+			_last_response_correct = false
+			_float_text(tr("DEBATE_EVIDENCE_MISSING"), UiKit.COLOR_BAD, Vector2(15, 150), 2.6)
+		else:
+			_last_response_correct = Debat.present_evidence(article, response.get_tag_value("evidence"), forced)
+			_show_evidence_result(article, _last_response_correct)
 	else:
 		Debat.apply_choice_effect(choice_type)
 		_last_response_correct = choice_type != "erreur"
+	# Une décision, ou une mauvaise réponse (une mauvaise preuve, ou pas de preuve du tout quand il en fallait une)
+	(decision_sound if _last_response_correct else wrong_answer_sound).play()
 	_expressions.on_choice_made(choice_type, _last_response_correct)
 	_show_overload_penalty()
 
-	# Une jauge à zéro : le joueur peut en regagner un peu et continuer (pas de vrai game over)
-	await SceneUtils.check_depleted_stats(self)
-	return true
+	# Une jauge à zéro : le joueur peut en regagner un peu et continuer, retourner à l'enquête ou au menu (pas de vrai
+	# game over). S'il quitte, l'écran change : on n'accepte pas le choix, le dialogue s'arrête là.
+	return await SceneUtils.check_depleted_stats(self)
 
 ## Ouvre le dossier d'enquête pour que le joueur choisisse l'article à présenter.
-## Renvoie null s'il referme le dossier sans rien présenter.
-func _pick_evidence() -> Article:
+## Renvoie null s'il referme le dossier sans rien présenter. [param forced] : voir [member ResearchFolderUI.forced].
+func _pick_evidence(forced := false) -> Article:
 	_is_picking_evidence = true
 	_picked_article = null
 
@@ -188,6 +211,7 @@ func _pick_evidence() -> Article:
 
 	var folder: ResearchFolderUI = RESEARCH_FOLDER_SCENE.instantiate()
 	folder.selection_mode = true
+	folder.forced = forced
 	folder.article_chosen.connect(func(article: Article) -> void:
 		_picked_article = article
 		_folder_closed.emit())
@@ -202,7 +226,7 @@ func _pick_evidence() -> Article:
 ## Petit message qui dit au joueur si sa preuve était la bonne.
 func _show_evidence_result(article: Article, correct: bool) -> void:
 	var text := tr("DEBATE_EVIDENCE_OK") if correct else tr("DEBATE_EVIDENCE_KO")
-	_float_text(text % article.title, UiKit.COLOR_GOOD if correct else UiKit.COLOR_BAD, Vector2(15, 150), 2.2)
+	_float_text(text % article.get_title(), UiKit.COLOR_GOOD if correct else UiKit.COLOR_BAD, Vector2(15, 150), 2.2)
 
 ## Quand il y a trop de viewers, une mauvaise décision coûte plus cher : on le dit au joueur.
 func _show_overload_penalty() -> void:
@@ -234,7 +258,7 @@ func _on_response_chosen(response: DialogueResponse) -> void:
 
 	# L'adversaire se corrige quand on a eu raison de le reprendre
 	if choice_type == "preuve" and _last_response_correct and randf() < 0.6:
-		chat.queue_reaction("lea_reconnait_erreur", 1 + randi() % 2)
+		chat.queue_reaction(GameGlobal.current_chapter.opponent_admit_chat_category, 1 + randi() % 2)
 
 func _on_debat_credibility_changed(new_value: int, old_value: int) -> void:
 	_update_credibility_hud(new_value, old_value)
@@ -254,6 +278,7 @@ func _on_dialogue_finished() -> void:
 	var score_screen: ScoreScreenUI = SCORE_SCREEN_SCENE.instantiate()
 	score_screen.continue_requested.connect(GameGlobal.finish_chapter)
 	add_child(score_screen)
+	win_sound.play()
 
 # === Interface : couches, jauges, chat ===
 
@@ -417,8 +442,13 @@ func _focus_on_line(line: DialogueLine) -> void:
 
 	player_character.set_active(speaker == player_character)
 	opponent_character.set_active(speaker == opponent_character)
-	_move_camera_to(_get_camera_x(speaker, is_choice), not _has_focused_once)
+	var camera_delay := _move_camera_to(_get_camera_x(speaker, is_choice), not _has_focused_once)
 	_has_focused_once = true
+
+	# Celui qui parle fait un petit saut à chaque réplique (même s'il parlait déjà), une fois la caméra arrivée jusqu'à lui
+	var talker: DebatCharacter = _characters.get(line.character, null)
+	if talker:
+		talker.hop(camera_delay)
 
 func _get_active_character() -> DebatCharacter:
 	return player_character if player_character.is_active else opponent_character
@@ -431,17 +461,29 @@ func _get_camera_x(character: DebatCharacter, is_choice: bool) -> float:
 		screen_offset = choice_offset_x
 	return character.position.x - screen_offset
 
-func _move_camera_to(target_x: float, instant := false) -> void:
+## Déplace la caméra. Renvoie le temps (en secondes) qu'il lui reste pour arriver : 0 si elle est déjà en place.
+func _move_camera_to(target_x: float, instant := false) -> float:
+	var now := Time.get_ticks_msec() / 1000.0
+	if instant:
+		if _camera_tween:
+			_camera_tween.kill()
+		camera.position.x = target_x
+		_camera_target_x = target_x
+		_camera_arrival_time = now
+		return 0.0
+
+	# Elle est déjà en route vers ce point (ou y est) : on ne la relance pas
+	if is_equal_approx(target_x, _camera_target_x):
+		return maxf(_camera_arrival_time - now, 0.0)
+
 	if _camera_tween:
 		_camera_tween.kill()
-
-	if instant:
-		camera.position.x = target_x
-		return
-
+	_camera_target_x = target_x
+	_camera_arrival_time = now + camera_move_duration
 	_camera_tween = create_tween()
 	_camera_tween.tween_property(camera, "position:x", target_x, camera_move_duration)\
 		.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	return camera_move_duration
 
 # === Chat ===
 
@@ -456,13 +498,14 @@ func _update_chat_context(line: DialogueLine) -> void:
 		chat.set_context(category)
 		if not category.is_empty():
 			chat.react(category, chat.get_reaction_size(3 if cue != "start" else 5, 6 if cue != "start" else 9))
-		if cue == "conclusion":
-			chat.queue_reaction(_get_ending_chat_category(), chat.get_reaction_size(3, 8))
+	# La conclusion peut suivre fin_phase4, qui partage la même catégorie.
+	if cue == "conclusion" and dialog_ui.is_first_line_of_cue(line.id):
+		chat.queue_reaction(_get_ending_chat_category(), chat.get_reaction_size(3, 8))
 
-	# Les spectateurs réagissent à la première apparition de l'invitée
+	# Les spectateurs réagissent à la première apparition de l'adversaire
 	if not _has_reacted_to_opponent and line.character == opponent_character.character_name:
 		_has_reacted_to_opponent = true
-		chat.queue_reaction("reaction_lea", chat.get_reaction_size(2, 4))
+		chat.queue_reaction(GameGlobal.current_chapter.opponent_reaction_chat_category, chat.get_reaction_size(2, 4))
 
 ## Catégorie du JSON de messages du chat qui correspond à un titre du fichier .dialogue
 ## (ex. "p2_e3_choix" → "phases.phase2.p2_e3"). Chaîne vide s'il n'y en a pas.
@@ -492,3 +535,12 @@ func _get_ending_chat_category() -> String:
 	if Debat.credibility >= AVERAGE_CREDIBILITY:
 		return "fin_moyenne"
 	return "fin_defaite"
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		twitch_chat.chat_simulator.messages_json = GameGlobal.current_chapter.get_chat_messages()
+		twitch_chat.messages_label.clear()
+		_unread_messages = 0
+		_update_chat_button()
+		UiKit.set_bar_text(_credibility_bar, tr("HUD_CREDIBILITY") % Debat.credibility)
+		_refresh_viewers_bar(false)

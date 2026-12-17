@@ -1,4 +1,5 @@
-## Écran de score à la fin du débat : crédibilité, viewers, bord politique du joueur et preuves utilisées.
+## Écran de score à la fin du débat : la note (de A+ à F), la crédibilité, les viewers, le bord politique du joueur et
+## les preuves utilisées. Le bouton « Chapitre suivant » boucle la partie (voir [method GameGlobal.finish_chapter]).
 ## Le bord politique vient des médias dont le joueur a présenté les articles : à égalité (ou sans
 ## aucune preuve), il est « flou » (le jeu n'a pas de centre). Voir [method Debat.get_political_lean].
 class_name ScoreScreenUI
@@ -35,24 +36,35 @@ func _ready() -> void:
 	var box := UiKit.make_vbox(10)
 	panel.add_child(box)
 
+	# En haut : le titre à gauche, la note à droite
+	var header := UiKit.make_hbox(16)
+	box.add_child(header)
+	var title_box := UiKit.make_vbox(2)
+	title_box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	title_box.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	header.add_child(title_box)
+
 	var title := Label.new()
 	title.text = tr("SCORE_TITLE")
 	title.add_theme_font_size_override("font_size", 32)
 	title.add_theme_color_override("font_color", UiKit.COLOR_ACCENT)
-	box.add_child(title)
+	title_box.add_child(title)
 
-	var chapter := GameGlobal.current_chapter
+	var chapter: Chapter = GameGlobal.current_chapter
 	if chapter:
-		box.add_child(UiKit.make_label(chapter.title, 20, UiKit.COLOR_MUTED))
+		title_box.add_child(UiKit.make_label(chapter.get_title(), 20, UiKit.COLOR_MUTED))
+	var grade: String = Debat.get_grade()
+	title_box.add_child(UiKit.make_label(_get_grade_comment(grade), 18, _get_grade_color(grade)))
+	header.add_child(_make_grade_stamp(grade))
 
 	box.add_child(_make_stat_row(tr("SCORE_CREDIBILITY"), "%d / %d" % [Debat.credibility, Debat.MAX_CREDIBILITY], UiKit.COLOR_BLUE))
-	var overflow := Debat.get_overflow_viewers()
+	var overflow: int = Debat.get_overflow_viewers()
 	box.add_child(_make_stat_row(tr("SCORE_VIEWERS"), "%d / %d" % [Debat.viewers, Debat.max_viewers], OVERLOAD_COLOR if overflow > 0 else UiKit.COLOR_GOOD))
 	if overflow > 0:
 		box.add_child(UiKit.make_rich_text(tr("SCORE_OVERFLOW_NOTE") % [overflow, Debat.SCORE_PER_OVERFLOW_VIEWER], 17, OVERLOAD_COLOR))
 	box.add_child(_make_stat_row(tr("SCORE_PEAK_VIEWERS"), str(Debat.peak_viewers), UiKit.COLOR_MUTED))
 
-	var lean := Debat.get_political_lean()
+	var lean: Debat.PoliticalLean = Debat.get_political_lean()
 	box.add_child(_make_stat_row(tr("SCORE_POLITICAL_SIDE"), _get_lean_name(lean), _get_lean_color(lean)))
 	box.add_child(UiKit.make_rich_text(_get_lean_explanation(lean), 17, UiKit.COLOR_MUTED))
 
@@ -66,13 +78,13 @@ func _ready() -> void:
 	# Le score : la crédibilité, les viewers jusqu'à la capacité, et ceux en trop (qui valent plus)
 	box.add_child(HSeparator.new())
 	box.add_child(_make_stat_row(tr("SCORE_TOTAL"), str(Debat.get_score()), UiKit.COLOR_ACCENT))
-	var breakdown := Debat.get_score_breakdown()
+	var breakdown: Dictionary = Debat.get_score_breakdown()
 	box.add_child(UiKit.make_rich_text(tr("SCORE_BREAKDOWN") % [breakdown["credibility"], breakdown["viewers"], breakdown["overflow"]], 17, UiKit.COLOR_MUTED))
 
 	var button_row := UiKit.make_hbox(10)
 	button_row.alignment = BoxContainer.ALIGNMENT_END
 	box.add_child(button_row)
-	var next_button := UiKit.make_button(tr("SCORE_CONTINUE"), UiKit.COLOR_GOOD)
+	var next_button := UiKit.make_button(tr("SCORE_NEXT_CHAPTER") if GameGlobal.current_chapter_index + 1 < GameGlobal.chapters.size() else tr("SCORE_FINISH"), UiKit.COLOR_GOOD)
 	next_button.pressed.connect(_on_continue_pressed)
 	button_row.add_child(next_button)
 	next_button.grab_focus()
@@ -85,7 +97,7 @@ func _make_evidence_list() -> Control:
 	for article: Article in Debat.used_evidence:
 		var media_name := article.media.media_name if article.media else "?"
 		var side := _get_side_name(article.media.political_side) if article.media else ""
-		var entry := UiKit.make_label("• %s — %s (%s)" % [media_name, article.title, side], 17, UiKit.COLOR_TEXT)
+		var entry := UiKit.make_label("• %s — %s (%s)" % [media_name, article.get_title(), side], 17, UiKit.COLOR_TEXT)
 		entry.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		list.add_child(entry)
 
@@ -94,6 +106,34 @@ func _make_evidence_list() -> Control:
 	scroll.custom_minimum_size.y = mini(Debat.used_evidence.size(), MAX_VISIBLE_EVIDENCE) * EVIDENCE_ROW_HEIGHT
 	scroll.add_child(list)
 	return scroll
+
+## La note en gros dans un cadre de sa couleur.
+func _make_grade_stamp(grade: String) -> Control:
+	var color := _get_grade_color(grade)
+	var stamp := PanelContainer.new()
+	stamp.custom_minimum_size = Vector2(150, 0)
+	stamp.add_theme_stylebox_override("panel", UiKit.flat(Color(0.1, 0.1, 0.12, 0.9), 12, color, 4, 6.0))
+	var label := UiKit.make_label(grade, 76, color)
+	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	stamp.add_child(label)
+	return stamp
+
+## Chaque lettre a sa couleur : l'or pour les A, le vert pour les B, le bleu pour les C, l'orange pour les D, le rouge pour F.
+func _get_grade_color(grade: String) -> Color:
+	match grade.left(1):
+		"A":
+			return Color(1.0, 0.84, 0.35)
+		"B":
+			return Color(0.45, 0.8, 0.45)
+		"C":
+			return Color(0.4, 0.65, 0.95)
+		"D":
+			return Color(0.95, 0.6, 0.25)
+	return Color(0.9, 0.35, 0.3)
+
+## Un mot sur la note (une phrase par lettre : les « + » ont la même que leur lettre).
+func _get_grade_comment(grade: String) -> String:
+	return tr("SCORE_COMMENT_" + grade.left(1))
 
 func _make_stat_row(stat_name: String, value: String, color: Color) -> Control:
 	var row := UiKit.make_hbox(12)
@@ -122,8 +162,8 @@ func _get_side_name(side: Media.PoliticalSide) -> String:
 	return tr("LEAN_LEFT") if side == Media.PoliticalSide.LEFT else tr("LEAN_RIGHT")
 
 func _get_lean_explanation(lean: Debat.PoliticalLean) -> String:
-	var left := Debat.count_used_evidence(Media.PoliticalSide.LEFT)
-	var right := Debat.count_used_evidence(Media.PoliticalSide.RIGHT)
+	var left: int = Debat.count_used_evidence(Media.PoliticalSide.LEFT)
+	var right: int = Debat.count_used_evidence(Media.PoliticalSide.RIGHT)
 	var detail := tr("SCORE_LEAN_COUNTS") % [left, right]
 	if lean == Debat.PoliticalLean.UNCLEAR:
 		return tr("SCORE_LEAN_UNCLEAR_EXPLANATION") + " " + detail

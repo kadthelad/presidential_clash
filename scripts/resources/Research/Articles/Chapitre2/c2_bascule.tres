@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/midi_et_quart.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_bascule"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"polarisation_fil"
+title = "Douze vidéos suffisent à faire basculer un vote"
+subtitle = "Un test pendant la campagne promet de prédire le bulletin des jeunes."
+content = "Un vidéaste a demandé à ses abonnés de regarder douze clips. Après le dernier, [hl]sept sur dix[/hl] ont choisi le candidat qu’il soutient dans un sondage en direct.\n\nLe vidéaste conclut que ses clips ont retourné 70 % des électeurs de moins de 25 ans. Il n’avait demandé [hl]aucune intention de vote avant la séance[/hl]."
+sources = Array[String](["Capture du vote en direct de la chaîne Douze Déclics"])
+verdict = "Faux. Sans mesure initiale, aucun changement n’est établi. Les abonnés volontaires ne représentent pas tous les jeunes."
+title_en = "Twelve videos can flip a vote"
+subtitle_en = "A campaign experiment claims to predict young people’s ballots."
+content_en = "A creator asked followers to watch twelve clips. After the last one, [hl]seven in ten[/hl] picked the candidate he backed in a live poll.\n\nHe concludes that his clips flipped 70% of voters under 25. He recorded [hl]no voting intentions before the screening[/hl]."
+sources_en = Array[String](["Screenshot of a live poll on the Twelve Clicks channel"])
+verdict_en = "False. There was no baseline to establish a change. Volunteer followers cannot represent all young voters."

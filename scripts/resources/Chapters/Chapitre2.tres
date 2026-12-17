@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="Chapter" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Chapter.gd" id="1_chapter"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Investigations/Chapitre2.tres" id="2_inv"]
+[ext_resource type="Resource" path="res://dialogues/debat_chapitre2.dialogue" id="3_dialogue"]
+[ext_resource type="SpriteFrames" path="res://scripts/resources/Characters/Marcus.tres" id="4_frames"]
+[ext_resource type="JSON" path="res://data/chat/Messages_2.json" id="5_chat"]
+[ext_resource type="JSON" path="res://data/chat/Messages_2_en.json" id="6_chat_en"]
+
+[resource]
+script = ExtResource("1_chapter")
+title = "Chapitre 2 — Hors de ma bulle"
+title_en = "Chapter 2 — Outside my bubble"
+subject = "Égalité femmes-hommes et réseaux sociaux, qui influence les jeunes ?"
+subject_en = "Gender equality and social media — who shapes young people’s views?"
+briefing = "Marcus Vance, coach masculiniste, affirme que son fil reflète ce que pensent les jeunes. Il aime les chiffres qui claquent. Vérifie les comparaisons de salaires, le travail domestique et les violences en ligne.\n\nRetrouve les expériences sur les algorithmes et surtout la question posée aux jeunes de l’Union européenne sur la désinformation. Tu devras pouvoir la citer en direct."
+briefing_en = "Manosphere coach Marcus Vance claims his feed reflects what young people think. He loves a headline number. Check the pay comparisons, domestic work figures and online abuse surveys.\n\nFind the experiments on algorithms and, above all, the question young people in the EU were asked about disinformation. You’ll need to cite it on air."
+thoughts = PackedStringArray("(Marcus Vance, le coach qui promet aux garçons de reprendre le contrôle… Son dernier clip sur les salaires tourne partout.)", "(Salaires, corvées, harcèlement, algorithmes… Et cette enquête européenne sur la désinformation, il me faut la question exacte.)")
+thoughts_en = PackedStringArray("(Marcus Vance, the coach who tells boys to take back control… His latest clip about pay is everywhere.)", "(Pay, chores, harassment, algorithms… I need the exact wording of that European survey question on disinformation, too.)")
+opponent_name = "Marcus"
+opponent_sprite_frames = ExtResource("4_frames")
+opponent_flip_sprite = true
+opponent_scale = Vector2(1, 1)
+opponent_voice_pitch = 0.72
+opponent_reaction_chat_category = "reaction_marcus"
+opponent_admit_chat_category = "marcus_reconnait_erreur"
+chat_messages_json = ExtResource("5_chat")
+chat_messages_json_en = ExtResource("6_chat_en")
+max_viewers = 150
+investigation = ExtResource("2_inv")
+debate_dialogue = ExtResource("3_dialogue")

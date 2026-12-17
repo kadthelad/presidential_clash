@@ -2,54 +2,47 @@
 
 [ext_resource type="Script" uid="uid://cpdsepcmpi7mx" path="res://scenes/ui/components/article_content_container_ui.gd" id="1_6kbf7"]
 
-[sub_resource type="Theme" id="Theme_6kbf7"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sdpoi"]
-
-[sub_resource type="LabelSettings" id="LabelSettings_duko6"]
-font_size = 52
-font_color = Color(0, 0, 0, 1)
-
-[node name="ArticleContainerUI" type="ScrollContainer" unique_id=820797683]
-offset_right = 900.0
-offset_bottom = 500.0
-theme = SubResource("Theme_6kbf7")
+[node name="ArticleContentContainerUI" type="ScrollContainer"]
+size_flags_horizontal = 3
+horizontal_scroll_mode = 0
 script = ExtResource("1_6kbf7")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=366173056]
-propagate_maximum_size = false
+[node name="Column" type="MarginContainer" parent="."]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_top = 22
+theme_override_constants/margin_bottom = 22
 
-[node name="LogoTextureRect" type="TextureRect" parent="VBoxContainer" unique_id=673244836]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(500, 120)
-custom_maximum_size = Vector2(500, 120)
-layout_mode = 2
-size_flags_horizontal = 4
-texture = SubResource("PlaceholderTexture2D_sdpoi")
-expand_mode = 2
-
-[node name="BarColorRect" type="ColorRect" parent="VBoxContainer" unique_id=521820505]
-unique_name_in_owner = true
-custom_minimum_size = Vector2(0, 50)
-custom_maximum_size = Vector2(-1, 50)
-layout_mode = 2
-color = Color(1, 0, 0, 1)
-
-[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1125368399]
+[node name="Body" type="VBoxContainer" parent="Column"]
 unique_name_in_owner = true
 layout_mode = 2
-text = "TITRE"
-label_settings = SubResource("LabelSettings_duko6")
-horizontal_alignment = 1
+theme_override_constants/separation = 14
 
-[node name="ContentRichTextLabel" type="RichTextLabel" parent="VBoxContainer" unique_id=869400152]
+[node name="Header" type="HBoxContainer" parent="Column/Body"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Logo" type="TextureRect" parent="Column/Body/Header"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_colors/default_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/normal_font_size = 24
-text = "WAYOUB WAYOUB"
-fit_content = true
-scroll_active = false
+custom_minimum_size = Vector2(116, 46)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MediaName" type="Label" parent="Column/Body/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+autowrap_mode = 3
+
+[node name="Rule" type="ColorRect" parent="Column/Body"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+
+[node name="Title" type="Label" parent="Column/Body"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3

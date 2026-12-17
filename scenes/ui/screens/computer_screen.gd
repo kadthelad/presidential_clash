@@ -17,6 +17,9 @@ const DEFAULT_APPS: Dictionary[String, Array] = { ## app_name : [app_icon, app_s
 ## Durée (en secondes) pendant laquelle un message du bureau reste affiché.
 const TOAST_DURATION := 3.5
 
+## Émis quand le joueur ouvre une application, ou la ramène au centre de l'écran (utilisé par [TutorialGuide]).
+signal app_opened(app_name: String, app: App)
+
 @onready var computer_grid_container: GridContainer = %ComputerGridContainer
 @onready var main_control: Control = %MainControl
 @onready var wallpaper_texture_rect: TextureRect = $MainControl/VBoxContainer/WallpaperTextureRect
@@ -26,6 +29,7 @@ const TOAST_DURATION := 3.5
 var _app_icons: Dictionary[String, ApplicationIconUI] = {}
 var _credibility_bar: ProgressBar
 var _credibility_label: Label
+var _subject_label: Label
 var _folder_label: Label
 var _toast: PanelContainer
 var _toast_label: Label
@@ -42,10 +46,12 @@ func _on_click_generic(app_name: String, app_icon: ApplicationIconUI) -> void:
 		app_window.setup(app_instance)
 		app_window.position = (get_viewport().get_visible_rect().size - app_window.size) / 2
 		app_icon.application_instance = app_window
+		app_opened.emit(app_name, app_instance)
 	else:
 		var win: AppWindow = app_icon.application_instance
 		win.position = (get_viewport().get_visible_rect().size - win.size) / 2
 		win.bring_to_front()
+		app_opened.emit(app_name, win.app)
 
 ## Ouvre (ou ramène au centre) l'application [param app_name] ("APP_INTERNET", "APP_FILES"...).
 func open_app(app_name: String) -> void:
@@ -111,28 +117,20 @@ func _ready() -> void:
 	_update_credibility_display()
 	_update_folder_label()
 
-	_show_intro_popups()
+	_start_tutorial()
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("game_mouse_click"):
 		if press_sound:
 			press_sound.play()
 
-## Au début de l'enquête : le tutoriel (la toute première fois), puis le sujet du chapitre.
-func _show_intro_popups() -> void:
-	if not SaveData.tutorial_seen:
-		# Le joueur doit attendre 3 secondes avant de pouvoir fermer la fenêtre : il a le temps de lire
-		var buttons: Array[String] = [tr("TUTORIAL_BUTTON")]
-		await SceneUtils.show_popup(self, tr("TUTORIAL_TITLE"), Tutorial.get_intro_text(), buttons, 3.0).closed
-		SaveData.tutorial_seen = true
-		SaveData.save()
-
-	# Une enquête déjà commencée (partie reprise) n'a pas besoin de la présentation du sujet
-	var chapter := GameGlobal.current_chapter
-	if chapter and Debat.reviewed_articles.is_empty():
-		var body := "[b]%s[/b]\n\n%s" % [chapter.subject, chapter.briefing]
-		var buttons: Array[String] = [tr("BRIEFING_BUTTON")]
-		await SceneUtils.show_popup(self, chapter.title, body, buttons).closed
+## Au début de l'enquête, le joueur apparaît dans un coin de l'écran et se parle à lui-même : ses pensées disent ce qu'il y a à
+## faire (voir [TutorialGuide]). La toute première fois, elles accompagnent aussi ses premiers gestes.
+func _start_tutorial() -> void:
+	var guide := TutorialGuide.new()
+	add_child(guide)
+	# La bulle se place juste au-dessus de la barre du bas
+	guide.start(main_control, taskbar.custom_minimum_size.y + 12.0, app_opened)
 
 # === Barre du bas ===
 
@@ -148,13 +146,13 @@ func _build_taskbar() -> void:
 	var row := UiKit.make_hbox(16)
 	margin.add_child(row)
 
-	var chapter := GameGlobal.current_chapter
-	var subject_label := UiKit.make_label(tr("COMPUTER_SUBJECT") % (chapter.subject if chapter else ""), 17, UiKit.COLOR_ACCENT)
-	subject_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	subject_label.clip_text = true
-	subject_label.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
-	subject_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.add_child(subject_label)
+	var chapter: Chapter = GameGlobal.current_chapter
+	_subject_label = UiKit.make_label(tr("COMPUTER_SUBJECT") % (chapter.get_subject() if chapter else ""), 17, UiKit.COLOR_ACCENT)
+	_subject_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	_subject_label.clip_text = true
+	_subject_label.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	_subject_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(_subject_label)
 
 	_folder_label = UiKit.make_label("", 17, UiKit.COLOR_TEXT)
 	_folder_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
@@ -197,3 +195,10 @@ func _update_folder_label() -> void:
 
 func _on_music_finished() -> void:
 	$Music.play()
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_subject_label.text = tr("COMPUTER_SUBJECT") % GameGlobal.current_chapter.get_subject()
+		_update_credibility_display()
+		_update_folder_label()
+		_toast.hide()

@@ -5,9 +5,9 @@
 [ext_resource type="Script" uid="uid://sx7enni0yxjk" path="res://scripts/classes/Chat/ChatSimulator.gd" id="3_sim"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
-bg_color = Color(0.09411765, 0.09411765, 0.105882354, 0.88)
+bg_color = Color(0.08671511, 0.09369657, 0.12451013, 0.8784314)
 border_width_left = 3
-border_color = Color(0.5686275, 0.27450982, 1, 1)
+border_color = Color(0.7887363, 0.00065226795, 0.81947297, 1)
 corner_radius_top_left = 8
 corner_radius_bottom_left = 8
 
@@ -81,7 +81,6 @@ theme_override_font_sizes/normal_font_size = 15
 theme_override_font_sizes/bold_font_size = 15
 bbcode_enabled = true
 scroll_following = true
-selection_enabled = false
 
 [node name="ChatSimulator" type="Node" parent="." unique_id=1204118309]
 unique_name_in_owner = true

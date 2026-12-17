@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/c_nuls.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_sondage"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"jeunesse_ue"
+title = "Les jeunes votent comme leurs créateurs préférés"
+subtitle = "Un baromètre viral revendique 76 % de bulletins influencés."
+content = "D’après un graphique partagé sur plusieurs chaînes, [hl]76 % des jeunes Européens[/hl] auraient modifié leur vote après une vidéo politique trompeuse. Le visuel porte la mention « enquête européenne ».\n\nLe lien en légende renvoie vers [hl]une seconde copie du graphique[/hl]. La question posée et le nom de l’institut ont disparu au recadrage, explique le premier compte à le diffuser."
+sources = Array[String](["Baromètre « Vote et vidéo », image recadrée, auteur non identifié"])
+verdict = "Faux. L’original manque et le chiffre détourne une enquête sur l’exposition ressentie à la désinformation. Aucun changement de vote n’y est mesuré."
+title_en = "Young voters follow their favourite creators"
+subtitle_en = "A viral poll claims 76% of ballots were swayed."
+content_en = "A chart shared on several channels claims [hl]76% of young Europeans[/hl] changed their vote after a misleading political video. The graphic is labelled “European survey”.\n\nThe caption links to [hl]another copy of the same chart[/hl]. The first account to share it says the question and pollster’s name were cropped out."
+sources_en = Array[String](["“Votes and video” poll, cropped graphic, unknown author"])
+verdict_en = "False. The original is missing. The number misrepresents a survey of perceived exposure to disinformation that did not measure vote changes."

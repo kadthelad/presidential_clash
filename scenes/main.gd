@@ -12,5 +12,5 @@ var current_scene: Node:
 func _ready() -> void:
 	GameGlobal.main = self
 	
-	# Commencer sur le menu principal
-	current_scene = SceneUtils.MAIN_MENU_SCREEN.instantiate()
+	# Commencer sur le menu principal (sans écran de chargement : on vient de lancer le jeu)
+	current_scene = load(SceneUtils.MAIN_MENU_PATH).instantiate()

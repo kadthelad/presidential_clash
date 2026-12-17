@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_immonde.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_revenus"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"revenu_annuel"
+title = "Ce qui manque sur la fiche de paie à la fin de l’année"
+subtitle = "Le volume de travail ne suffit pas à expliquer tout l’écart."
+content = "En France, en 2023, parmi les salariés dont l’emploi principal est dans le privé, les femmes ont perçu en moyenne [hl]22,2 % de revenu salarial en moins[/hl] que les hommes sur l’année.\n\nQuand l’Insee ramène les salaires à un [hl]équivalent temps plein[/hl], l’écart reste de [hl]14,2 %[/hl]. Ce calcul rapproche les durées de travail. Les métiers exercés peuvent encore être différents."
+sources = Array[String](["Insee Focus n° 349, 2025, figure 1", "insee.fr/fr/statistiques/8381248"])
+verdict = "Fiable. L’article distingue les sommes réellement perçues du salaire ramené au même temps de travail."
+title_en = "What’s missing from a year’s pay"
+subtitle_en = "Working hours alone can’t explain the whole gap."
+content_en = "In France in 2023, among people whose main job was in the private sector, women earned [hl]22.2% less in annual pay[/hl] on average than men.\n\nWhen INSEE converted pay to a [hl]full-time equivalent[/hl], the gap was still [hl]14.2%[/hl]. That adjusts for time worked. The jobs people do can still differ."
+sources_en = Array[String](["INSEE Focus No. 349, 2025, figure 1", "insee.fr/fr/statistiques/8381248"])
+verdict_en = "Reliable. The article distinguishes actual annual earnings from pay adjusted for working time."

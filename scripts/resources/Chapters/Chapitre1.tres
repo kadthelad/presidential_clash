@@ -4,12 +4,27 @@
 [ext_resource type="Resource" path="res://scripts/resources/Research/Investigations/Chapitre1.tres" id="2_inv"]
 [ext_resource type="Resource" uid="uid://pvppr4u8aohn" path="res://dialogues/debat_lea_fontaine.dialogue" id="3_dialogue"]
 
+[ext_resource type="SpriteFrames" path="res://scripts/resources/Characters/Lea.tres" id="4_frames"]
+[ext_resource type="JSON" path="res://data/chat/Messages_1.json" id="5_chat"]
+[ext_resource type="JSON" path="res://data/chat/Messages_1_en.json" id="6_chat_en"]
+
 [resource]
 script = ExtResource("1_chapter")
 title = "Chapitre 1 — La transition écologique"
 subject = "La transition écologique : promesses tenables ?"
 briefing = "Ce soir, tu reçois Léa Fontaine, streameuse écolo, pour un duplex sur la transition écologique. Elle parlera d'emplois verts, d'éoliennes, des efforts de chacun et de transports. Elle est sincère, mais elle se trompe parfois sur les chiffres.\n\nCherche des articles sur ces thèmes dans l'app Internet. Valide les articles fiables, ignore les fake news : les articles validés iront dans ton dossier et te serviront de preuves pendant le live."
+thoughts = PackedStringArray("(Léa Fontaine, streameuse écolo : sincère, mais elle se trompe parfois sur les chiffres.)", "(Emplois verts, éoliennes, efforts de chacun, transports... Il me faudra des preuves sur chacun de ces thèmes.)")
 opponent_name = "Léa"
+opponent_sprite_frames = ExtResource("4_frames")
+opponent_voice_pitch = 1.25
+opponent_reaction_chat_category = "reaction_lea"
+opponent_admit_chat_category = "lea_reconnait_erreur"
+chat_messages_json = ExtResource("5_chat")
+chat_messages_json_en = ExtResource("6_chat_en")
 max_viewers = 100
 investigation = ExtResource("2_inv")
 debate_dialogue = ExtResource("3_dialogue")
+title_en = "Chapter 1 — The green transition"
+subject_en = "The green transition — can we deliver on the promises?"
+briefing_en = "Tonight you’re joined by environmental streamer Léa Fontaine for a remote debate on the green transition. She’ll cover green jobs, wind turbines, individual action and transport. She means well, but sometimes mixes up the numbers.\n\nLook up these topics in the Internet app. Validate reliable articles and ignore fake news. The reliable articles you validate go into your folder as evidence for the stream."
+thoughts_en = PackedStringArray("(Léa Fontaine, environmental streamer. She means well, but sometimes she gets her figures wrong.)", "(Green jobs, wind turbines, individual action, transport… I’ll need evidence on all four.)")

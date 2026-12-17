@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/economiste_libre.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/nord_ouest.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["Chiffres clés du climat (ministère de la Transition 
 is_good_article = true
 evidence_id = &"empreinte_carbone"
 verdict = "Article fiable : mêmes statistiques officielles, avec un avis de la rédaction clairement séparé."
+title_en = "France’s carbon footprint still far off target at around 9 tonnes per person"
+subtitle_en = "Households would have to cut their footprint by a factor of four or five."
+content_en = "Official figures put annual French emissions at [hl]around 9 tonnes[/hl] of CO2 per person, including imports. The long-term climate target is [hl]2 tonnes[/hl] per person.\n\nIn our editorial team’s view, cuts on that scale will require [hl]innovation and investment[/hl]. Bans alone won’t get us there."
+sources_en = Array[String](["Key climate figures, French Ministry for the Ecological Transition"])
+verdict_en = "Reliable. The editorial opinion is clearly separate from the official statistics."

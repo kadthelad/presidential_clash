@@ -1,0 +1,321 @@
+{
+ "debat": "marcus_vance",
+ "total": 229,
+ "messages": {
+  "intro": [
+   "premier sur le live",
+   "le clip de onze secondes 😂",
+   "Marcus en duplex ??",
+   "la vidéo est partout sur mon fil",
+   "mes potes en parlent depuis hier",
+   "on lance le chrono ?",
+   "j’ai ouvert les onglets 🔎",
+   "bonjour de Lille",
+   "le micro est bon",
+   "ce soir on lit les petites lignes",
+   "on peut avoir les liens ?",
+   "j’étais là pour le premier débat 💚"
+  ],
+  "reaction_marcus": [
+   "le costume violet 👀",
+   "ses lunettes brillent plus que mon avenir",
+   "sa formation encore mdr",
+   "je connais ce gars du sport",
+   "il est sûr de lui",
+   "ma sœur m’a envoyé sa vidéo",
+   "la montre est à l’heure au moins ?",
+   "team Marcus pour l’instant"
+  ],
+  "phases": {
+   "phase1": {
+    "debut": [
+     "on sort les fiches de paie",
+     "question de salaire ça me parle",
+     "brut ou net ?",
+     "miniature vs réalité"
+    ],
+    "p1_e1": [
+     "22,2 sur l’année ?",
+     "et si on corrige les heures ?",
+     "le montage est suspect 😂",
+     "il manque une colonne",
+     "c’est quoi un équivalent temps plein ?",
+     "regardez la tasse"
+    ],
+    "p1_e2": [
+     "3,8 j’ai déjà vu ça",
+     "même boîte même poste ?",
+     "le donc est rapide",
+     "on sait pour l’ancienneté ?",
+     "il a le vrai chiffre là",
+     "ça prouve quoi sur la cause ?"
+    ],
+    "fin": [
+     "trois chiffres trois questions",
+     "capture d’écran pour mon cours",
+     "la miniature va déborder",
+     "GG pour les salaires"
+    ]
+   },
+   "phase2": {
+    "debut": [
+     "qui fait la vaisselle chez vous ?",
+     "le dentiste c’est moi",
+     "j’ai oublié ma lessive 😭",
+     "on parle enfin du quotidien"
+    ],
+    "p2_e1": [
+     "la liste se fait toute seule ?",
+     "mon appli aussi partage en deux",
+     "qui a installé l’appli déjà",
+     "cocher c’est rapide",
+     "j’ai trois courses à faire là",
+     "il généralise depuis sa cuisine"
+    ],
+    "p2_e2": [
+     "ah le fameux vrai mec",
+     "mords pas à l’hameçon",
+     "c’est devenu un casting ?",
+     "reste sur les courses",
+     "le chat va pas arbitrer son couple 😂",
+     "attaque perso"
+    ],
+    "p2_e3": [
+     "44 % ça compte aussi",
+     "aux US hein",
+     "il manque le taux des filles",
+     "même âge svp",
+     "on peut aider les deux",
+     "les rumeurs ça fait mal"
+    ],
+    "fin": [
+     "enfin un accord",
+     "merci de parler des victimes",
+     "on passe aux applis ?",
+     "pause respiration"
+    ]
+   },
+   "phase3": {
+    "debut": [
+     "mon fil à 2 h du mat 💀",
+     "le réveil à six heures sans moi",
+     "du sport aux conseils de couple en trois scrolls",
+     "qui choisit la suite ?"
+    ],
+    "p3_e1": [
+     "un miroir vraiment ?",
+     "des vidéos ou des gens ?",
+     "j’ai vu ce test TikTok",
+     "ça grimpe vite en cinq jours",
+     "mon fil me surprend souvent",
+     "recommandé ça veut pas dire approuvé"
+    ],
+    "p3_e2": [
+     "je veux le fil par date",
+     "Facebook et Insta cette fois",
+     "la campagne de 2020 ?",
+     "on mesure comment la polarisation ?",
+     "garanti ou remboursé ?",
+     "voir autre chose ça change mon vote ?"
+    ],
+    "p3_e3": [
+     "jamais jamais ?",
+     "trois mois ça passe vite",
+     "et sur cinq ans ?",
+     "il élargit encore",
+     "stats de première année ça",
+     "un petit effet invisible ?"
+    ],
+    "fin": [
+     "team note de bas de page",
+     "le graphique arrive",
+     "prêts pour le sondage ?",
+     "je garde la légende"
+    ]
+   },
+   "phase4": {
+    "debut": [
+     "dernier round 🥊",
+     "les créateurs et la politique",
+     "les sondages du chat ça compte ?",
+     "le dossier est prêt ?"
+    ],
+    "p4_e1": [
+     "je regarde les deux perso",
+     "37 % aux États-Unis",
+     "suivre pour vérifier ici 👋",
+     "il confond audience et confiance ?",
+     "regarder c’est gratuit",
+     "qui lit encore le journal ?"
+    ],
+    "p4_e2": [
+     "76 % de quoi ??",
+     "la capture est coupée",
+     "retrouve la question",
+     "cette fois faut le papier",
+     "le sondage européen vite",
+     "vu ou cru ?",
+     "sept jours je crois",
+     "gros enjeu là"
+    ],
+    "fin": [
+     "on veut le lien épinglé",
+     "quel dernier round",
+     "plus de onze secondes 😂",
+     "le chat a survécu",
+     "GG les deux"
+    ]
+   }
+  },
+  "marcus_reconnait_erreur": [
+   "il concède un point 👀",
+   "il a baissé d’un ton",
+   "marquez la minute",
+   "on garde la correction dans le clip",
+   "respect pour la correction",
+   "ses lunettes ont pris cher"
+  ],
+  "bonne_reponse": {
+   "preuve": [
+    "dossier ouvert 📂",
+    "voilà la source",
+    "c’est écrit dessus",
+    "la bonne référence au bon moment",
+    "la préparation paie",
+    "ça c’est du concret",
+    "lecture en direct",
+    "montre le tableau !"
+   ]
+  },
+  "mauvaise_reponse": {
+   "preuve": [
+    "pas ce papier 😭",
+    "ça parle d’autre chose",
+    "la preuve est où ?",
+    "dur pour les jauges",
+    "le dossier a glissé",
+    "on voulait la source exacte",
+    "Marcus attend toujours"
+   ]
+  },
+  "choix_popularite": [
+   "clippez ça 😂",
+   "le chat se réveille",
+   "la répartie 🔥",
+   "ouch la punchline",
+   "prochain short trouvé",
+   "ça part en extrait"
+  ],
+  "choix_credibilite": [
+   "la question précise",
+   "on garde le cap",
+   "propre et calme",
+   "on vérifie avant de juger",
+   "carré",
+   "j’aime la nuance"
+  ],
+  "choix_erreur": [
+   "tu lui tends une perche",
+   "aïe ce raccourci",
+   "ça répond à côté",
+   "il t’a eu",
+   "reprends la question",
+   "mauvais angle 😬"
+  ],
+  "temps_presse": [
+   "alors alors",
+   "prends une seconde",
+   "regarde les mots exacts",
+   "le suspense",
+   "je retiens mon souffle",
+   "ouvre le dossier ?"
+  ],
+  "credibilite_hausse": [
+   "ça inspire confiance",
+   "bien vérifié 📈",
+   "l’enquête paie",
+   "je note la réf"
+  ],
+  "credibilite_baisse": [
+   "ça se fragilise",
+   "moins convaincu là",
+   "aïe la crédibilité",
+   "attention à la suite"
+  ],
+  "viewers_hausse": [
+   "bienvenue aux nouveaux",
+   "on débarque en raid 🚀",
+   "le clip tourne",
+   "ça monte"
+  ],
+  "viewers_baisse": [
+   "le chat ralentit",
+   "restez pour la fin",
+   "y a encore quelqu’un ?",
+   "on perd du monde"
+  ],
+  "generique": [
+   "qui a le lien ?",
+   "j’ai raté quoi ?",
+   "je regarde avec mon frère",
+   "on en parle demain en cours",
+   "ça va vite",
+   "hmm",
+   "j’écoute en faisant la vaisselle",
+   "mon fil c’est que des chats",
+   "les modos sont là 👀",
+   "on reste cool",
+   "d’accord avec ça",
+   "pas convaincu",
+   "ce format est trop bien",
+   "vous gardez le replay ?",
+   "je prends des notes",
+   "j’ai cligné des yeux et j’ai raté un truc",
+   "le chat en feu 🔥",
+   "quelqu’un peut résumer ?",
+   "les commentaires vont être longs",
+   "gardez le contexte dans les clips"
+  ],
+  "spam_emotes": [
+   "🔥🔥",
+   "👀",
+   "📊📊",
+   "😂",
+   "🧐",
+   "🍿",
+   "GG",
+   "💀",
+   "📂",
+   "👏👏",
+   "W",
+   "L",
+   "🤝",
+   "🔎"
+  ],
+  "fin_victoire": [
+   "GG la vérif 🏆",
+   "les sources ont gagné",
+   "ça valait le coup de rester",
+   "on veut un autre débat",
+   "le chat valide",
+   "j’ai appris un truc",
+   "gros live respect"
+  ],
+  "fin_moyenne": [
+   "des hauts et des bas",
+   "quelques raccourcis des deux côtés",
+   "j’ai quand même appris",
+   "on fera mieux",
+   "match serré",
+   "GG pour l’effort"
+  ],
+  "fin_defaite": [
+   "Marcus a pris le dessus",
+   "il faut refaire le dossier",
+   "ça pique 📉",
+   "dur ce soir",
+   "on veut la revanche",
+   "on retente avec les sources ?"
+  ]
+ }
+}

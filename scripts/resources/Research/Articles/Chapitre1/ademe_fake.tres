@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/info_verite_24.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/midi_et_quart.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["« Un expert qui préfère rester anonyme »"])
 is_good_article = false
 evidence_id = &"rapport_ademe"
 verdict = "Fake news : un « rapport secret » introuvable, un chiffre démesuré et aucune source vérifiable."
+title_en = "EXCLUSIVE! Going green will create 2 MILLION jobs next year!"
+subtitle_en = "The secret report the mainstream media won’t show you."
+content_en = "A [hl]secret report[/hl] that “the authorities don’t want you to see” says the green transition could create [hl]2 million jobs[/hl] [hl]as soon as next year[/hl]!\n\nAn “expert who wishes to remain anonymous” insists “everyone already knows”. Share this story before it gets censored!"
+sources_en = Array[String](["“An expert who wishes to remain anonymous”"])
+verdict_en = "Fake news. An untraceable “secret report”, a wildly inflated figure and no verifiable source."

@@ -1,5 +1,5 @@
 keys,fr,en
-MAIN_MENU_START,Commencer,Start
+MAIN_MENU_START,Nouvelle partie,New game
 MAIN_MENU_SETTINGS,Paramètres,Settings
 MAIN_MENU_CREDITS,Crédits,Credits
 MAIN_MENU_QUIT,Quitter,Quit
@@ -26,9 +26,9 @@ SETTINGS_SAVE_ERROR,Erreur lors de la sauvegarde des paramètres!,Error while sa
 DIALOG_HINT_BAR,[G] Options [R] Historique [O] Autoplay [C] Chat,[G] Settings [R] History [O] Autoplay [C] Chat
 LOADING,Chargement,Loading
 INVESTIGATION_SEARCH,Rechercher…,Search…
-INVESTIGATION_RECOMMENDATIONS,Recommandations:,Recommendations:
-INVESTIGATION_VALIDATE,VALIDER L’ARTICLE,VALIDATE ARTICLE
-INVESTIGATION_IGNORE,IGNORER L’ARTICLE,IGNORE ARTICLE
+INVESTIGATION_RECOMMENDATIONS,Recherches recommandées,Recommended searches
+INVESTIGATION_VALIDATE,Valider,Validate
+INVESTIGATION_IGNORE,Ignorer,Ignore
 ARTICLE_VERIFY,VÉRIFIER L’ARTICLE,VERIFY ARTICLE
 ARTICLE_FOLDER,DOSSIER DE RECHERCHE,RESEARCH FOLDER
 CHAT_TITLE,CHAT EN DIRECT,LIVE CHAT
@@ -49,18 +49,15 @@ APP_MAILS,Mails,Mails
 APP_NOTES,Notes,Notes
 APP_WALLPAPERS,Fonds d'écran,Wallpapers
 APP_SETTINGS,Paramètres,Settings
-START_LIVESTREAM,Lancer le live,Start the live
+START_LIVESTREAM,Lancer le live,Go live
 COMPUTER_SUBJECT,Sujet : %s,Subject: %s
 COMPUTER_FOLDER_COUNT,Dossier : %d article(s),Folder: %d article(s)
 HUD_CREDIBILITY,Crédibilité : %d,Credibility: %d
 HUD_VIEWERS,Viewers : %d / %d,Viewers: %d / %d
-TUTORIAL_TITLE,Bienvenue !,Welcome!
-TUTORIAL_BUTTON,Compris !,Got it!
-BRIEFING_BUTTON,C'est parti !,Let's go!
-LIVE_CONFIRM_TITLE,Lancer le live ?,Start the live?
-LIVE_CONFIRM_BODY,"Tu as %d article(s) dans ton dossier. Une fois le live lancé, tu ne pourras plus faire de recherches.","You have %d article(s) in your folder. Once the live starts, you can no longer research."
+LIVE_CONFIRM_TITLE,Lancer le live ?,Go live?
+LIVE_CONFIRM_BODY,"Tu as %d article(s) dans ton dossier. Une fois le live lancé, tu ne pourras plus faire de recherches.","You have %d article(s) in your folder. Once you’re on air, you can no longer research."
 LIVE_CONFIRM_EMPTY_WARNING,Ton dossier est vide : tu n'auras aucune preuve à présenter !,Your folder is empty: you will have no evidence to present!
-LIVE_CONFIRM_YES,Lancer le live,Start the live
+LIVE_CONFIRM_YES,Lancer le live,Go live
 LIVE_CONFIRM_NO,Pas encore,Not yet
 INVESTIGATION_SUBJECT,Sujet du débat : %s,Debate subject: %s
 ARTICLE_SOURCES,Sources :,Sources:
@@ -83,18 +80,18 @@ RECOVERY_CREDIBILITY_TITLE,Crédibilité à zéro !,Credibility at zero!
 RECOVERY_CREDIBILITY_BODY,Plus personne ne te fait confiance… Tu présentes des excuses publiques pour reprendre le live : +%d de crédibilité.,Nobody trusts you anymore… You publicly apologise to carry on: +%d credibility.
 RECOVERY_CREDIBILITY_BUTTON,Présenter des excuses,Apologise
 RECOVERY_VIEWERS_TITLE,Plus aucun viewer !,No viewers left!
-RECOVERY_VIEWERS_BODY,Le live est vide… Un autre streamer te fait un raid : +%d viewers.,The live is empty… Another streamer raids you: +%d viewers.
+RECOVERY_VIEWERS_BODY,Le live est vide… Un autre streamer te fait un raid : +%d viewers.,Your stream is empty… Another streamer raids you: +%d viewers.
 RECOVERY_VIEWERS_BUTTON,Accueillir le raid,Welcome the raid
-SCORE_TITLE,Fin du live,End of the live
+SCORE_TITLE,Fin du live,Stream summary
 SCORE_CREDIBILITY,Crédibilité,Credibility
 SCORE_VIEWERS,Viewers,Viewers
 SCORE_PEAK_VIEWERS,Record de viewers,Peak viewers
-SCORE_POLITICAL_SIDE,Bord politique,Political side
+SCORE_POLITICAL_SIDE,Bord politique,Political lean
 SCORE_EVIDENCE_USED,Preuves présentées,Evidence presented
 SCORE_NO_EVIDENCE,Aucune preuve présentée.,No evidence presented.
 SCORE_CONTINUE,Continuer,Continue
 SCORE_LEAN_COUNTS,"(médias de gauche : %d, médias de droite : %d)","(left-wing media: %d, right-wing media: %d)"
-SCORE_LEAN_EXPLANATION,Ton bord politique dépend des médias dont tu as présenté les articles.,Your political side depends on the media whose articles you presented.
+SCORE_LEAN_EXPLANATION,Ton bord politique dépend des médias dont tu as présenté les articles.,Your political lean depends on the media whose articles you presented.
 SCORE_LEAN_UNCLEAR_EXPLANATION,Autant de médias de gauche que de droite : on ne sait pas de quel bord tu es.,As many left-wing as right-wing media: it is unclear which side you are on.
 LEAN_LEFT,Gauche,Left
 LEAN_RIGHT,Droite,Right
@@ -118,3 +115,75 @@ DEBATE_OVERLOAD_PENALTY,Surcharge ! Pertes x%.1f,Overload! Losses x%.1f
 SCORE_OVERFLOW_NOTE,"Surcharge : %d viewers en trop, comptés x%d dans le score.","Overload: %d extra viewers, counted x%d in the score."
 SCORE_TOTAL,Score,Score
 SCORE_BREAKDOWN,Crédibilité : %d  ·  Viewers : %d  ·  Surcharge : %d,Credibility: %d  ·  Viewers: %d  ·  Overload: %d
+SCORE_NEXT_CHAPTER,Chapitre suivant,Next chapter
+SCORE_COMMENT_A,Exceptionnel : tu as dominé ce débat !,Outstanding: you dominated this debate!
+SCORE_COMMENT_B,Du bon travail : un débat solide.,Good work: a solid debate.
+SCORE_COMMENT_C,Tu as tenu bon malgré quelques hésitations.,You held your ground despite a few stumbles.
+SCORE_COMMENT_D,Soirée difficile : il faut mieux vérifier avant de répondre.,A rough night: check things better before answering.
+SCORE_COMMENT_F,Le live a tourné au fiasco... Retente ta chance !,The stream turned into a disaster... Try again!
+THANKS_TITLE,Merci d'avoir joué !,Thanks for playing!
+THANKS_BODY,Tu as terminé tous les chapitres de Mordus Inc. Merci d’avoir pris le temps de vérifier les faits avec nous !,You’ve finished every chapter of Mordus Inc. Thanks for taking the time to check the facts with us!
+THANKS_BUTTON,À bientôt !,See you soon!
+RECOVERY_INVESTIGATION,Retourner à l'enquête,Back to the investigation
+RECOVERY_MAIN_MENU,Menu principal,Main menu
+DEBATE_EVIDENCE_MISSING,Pas de preuve ! Grosse perte de crédibilité et de viewers.,No evidence! Big loss of credibility and viewers.
+FOLDER_NO_EVIDENCE,Je n'ai pas cette preuve,I don't have this evidence
+LOADING_TIP_TITLE,ASTUCE,TIP
+LOADING_TIP_GENERAL_1,"Ton enquête est sauvegardée automatiquement : « Continuer », dans le menu, la reprend là où tu l'avais laissée.",Your investigation is saved automatically: “Continue” in the menu picks it up where you left off.
+LOADING_TIP_GENERAL_2,"Ni la gauche ni la droite n'ont le monopole de la vérité : juge l'article, pas le bord du média.","Neither the left nor the right has a monopoly on the truth: judge the article, not the outlet's side."
+LOADING_TIP_GENERAL_3,"Pas de vrai game over : si une jauge tombe à zéro, tu peux continuer, retourner à l'enquête ou revenir au menu.","There is no real game over: if a gauge drops to zero, you can carry on, go back to the investigation or return to the menu."
+LOADING_TIP_GENERAL_4,"Ta note finale va de A+ à F : pour viser le A+, remplis tes deux jauges, crédibilité et viewers.","Your final grade goes from A+ to F: to aim for A+, fill both gauges, credibility and viewers."
+LOADING_TIP_GENERAL_5,"Dans les paramètres, tu peux régler le volume (musique, effets, voix), la langue et la vitesse des dialogues.","In the settings you can adjust the volume (music, effects, voices), the language and the dialog speed."
+LOADING_TIP_GENERAL_6,"Ton bord politique dépend des médias dont tu présentes les articles en preuve : gauche, droite, ou flou si c'est égal.","Your political lean depends on the outlets whose articles you present as evidence: left, right, or unclear if it's even."
+LOADING_TIP_INVESTIGATION_1,Les mots surlignés dans un article sont ses passages importants : lis-les attentivement avant de juger.,The highlighted words in an article are its key passages: read them carefully before you judge.
+LOADING_TIP_INVESTIGATION_2,Un article ne se juge qu'une fois : réfléchis avant de cliquer sur Valider ou Ignorer.,An article can only be judged once: think before you click Validate or Ignore.
+LOADING_TIP_INVESTIGATION_3,"Un titre qui crie, un expert sans nom, une source introuvable : autant de signes d'une fausse information.","A screaming headline, a nameless expert, an untraceable source: all signs of fake news."
+LOADING_TIP_INVESTIGATION_4,Seuls les articles fiables que tu valides entrent dans ton dossier : ce sont tes seules preuves pour le débat.,Only the reliable articles you validate go into your folder: they are the only evidence you can use in the debate.
+LOADING_TIP_INVESTIGATION_5,"Ignorer une fake news rapporte de la crédibilité ; te tromper sur un article, dans un sens ou l'autre, en coûte.","Ignoring a fake news story earns you credibility; getting an article wrong, either way, costs you some."
+LOADING_TIP_INVESTIGATION_6,Regarde les sources citées : un article fiable dit d'où viennent ses chiffres.,Look at the sources an article cites: a reliable article says where its figures come from.
+LOADING_TIP_INVESTIGATION_7,Tu peux redimensionner les fenêtres du bureau en tirant sur leurs bords ou leurs coins.,You can resize the desktop windows by dragging their edges or corners.
+LOADING_TIP_INVESTIGATION_8,"L'app Notes te rappelle le sujet du débat, et tu peux y écrire ce que tu veux retenir.","The Notes app reminds you of the debate subject, and you can write down what you want to remember."
+LOADING_TIP_INVESTIGATION_9,L'app Dossiers garde les articles que tu as validés : clique sur un papier pour le relire.,The Files app keeps the articles you have validated: click a paper to read it again.
+LOADING_TIP_DEBATE_1,"Les réponses changent de place à chaque fois, sauf la preuve, toujours en dernier : lis avant de cliquer.","The answers change places every time, except the evidence, which is always last: read before you click."
+LOADING_TIP_DEBATE_2,Aucune couleur ne te dit quelle réponse est mauvaise : une erreur peut être orange ou bleue.,No colour tells you which answer is wrong: a mistake can be orange or blue.
+LOADING_TIP_DEBATE_3,"Orange : une réponse percutante, plus de viewers mais un peu moins de crédibilité. Bleu : c'est l'inverse.",Orange is punchy: more viewers but a little less credibility. Blue is the opposite.
+LOADING_TIP_DEBATE_4,Ton adversaire peut avoir raison. Vérifie le chiffre et ce qu’on lui fait dire.,Your opponent can be right. Check both the figure and the claim it’s used to support.
+LOADING_TIP_DEBATE_5,"Reprendre un chiffre sans le vérifier, ce n'est pas vérifier : méfie-toi des réponses trop confiantes.",Repeating a figure without checking it is not fact-checking: beware of overconfident answers.
+LOADING_TIP_DEBATE_6,"À un moment du live, une preuve est obligatoire : sans le bon article, tu perds gros, mais le débat continue.","At some point in the stream, evidence is required: without the right article you lose big, but the debate goes on."
+LOADING_TIP_DEBATE_7,Entrée ou clic gauche pour passer à la ligne suivante. Maintiens Shift pour accélérer les dialogues.,Press Enter or left-click for the next line. Hold Shift to speed through the dialog.
+LOADING_TIP_DEBATE_8,"[G] ouvre les paramètres, [R] l'historique des dialogues, [O] la lecture automatique et [C] le chat.","[G] opens the settings, [R] the dialog history, [O] autoplay and [C] the chat."
+LOADING_TIP_DEBATE_9,"Trop de viewers, c'est bien : ils rapportent des points en plus. Mais tes erreurs te coûtent alors plus cher.",Too many viewers is good: they earn extra points. But your mistakes then cost you more.
+LOADING_TIP_DEBATE_10,"Après une erreur, tu peux souvent retenter ta réponse. Attention, une preuve obligatoire ne laisse qu’une chance !",Most mistakes give you another try. You only get one shot at mandatory evidence!
+LOADING_TIP_DEBATE_11,Le chat réagit à ce qui se dit : lis ses messages pour sentir ce que pensent tes spectateurs.,The chat reacts to what is said: read its messages to feel what your viewers think.
+THOUGHT_WELCOME_1,"(Ça y est : ce soir, c'est mon premier live avec un invité !)",(Here we go: tonight is my first live show with a guest!)
+THOUGHT_WELCOME_2,"(Avant de passer à l'antenne, je dois préparer le débat. Une erreur en direct, et ma crédibilité en prendrait un sacré coup.)","(Before going on air, I need to prepare for the debate. One mistake live and my credibility would take a serious hit.)"
+THOUGHT_SUBJECT,(Le sujet de ce soir : « %s ».),(Tonight's topic: “%s”.)
+THOUGHT_NOTES,"(Si je perds le fil, j'ai les Mails et les Notes sur le bureau.)","(If I lose track, I have Mails and Notes on the desktop.)"
+THOUGHT_INTERNET,"(Pour me documenter, rien de tel qu'Internet... Je devrais y faire un tour.)","(For research, nothing beats the Internet... I should have a look.)"
+THOUGHT_SEARCH,(Ces recherches recommandées collent au sujet. Je vais commencer par l'une d'elles.),(These recommended searches fit the topic. I'll start with one of them.)
+THOUGHT_ARTICLE_OPEN,(Des articles de médias différents... J'en ouvre un pour voir s'il tient la route.),(Articles from different outlets... Let me open one to see if it holds up.)
+THOUGHT_ARTICLE_READ,"(Les mots surlignés, ce sont sûrement les passages importants. Je lis tout avant de me faire un avis.)",(The highlighted words must be the key passages. I'll read everything before making up my mind.)
+THOUGHT_VERIFY,"(En haut, à côté du dossier, je peux valider un article fiable ou ignorer une fausse info.)","(At the top, beside my folder, I can validate reliable articles or ignore fake stories.)"
+THOUGHT_FOLDER,"(Un article validé va dans mon dossier : c'est là que je piocherai mes preuves en direct. Me tromper, en revanche, me coûterait de la crédibilité.)","(A validated article goes into my folder: that's where I'll draw my evidence from live. Getting it wrong, though, would cost me credibility.)"
+THOUGHT_READY,"(J'ai de quoi me défendre, maintenant. Quand je serai prêt, j'ouvrirai OBS pour lancer le live.)","(I have enough to hold my own now. When I'm ready, I'll open OBS to go live.)"
+THOUGHT_SKIP,Passer,Skip
+SCORE_FINISH,Terminer,Finish
+NAME_TITLE,Ton pseudo à l’antenne,Your on-air name
+NAME_BODY,Quel nom verra le chat ? Choisis ton pseudo (%d caractères maximum) ou garde « Streamer ».,What should the chat call you? Pick a name (up to %d characters) or keep “Streamer”.
+NAME_START,Commencer,Start
+WEB_FOLDER,Dossier,Folder
+WEB_BACK,Page précédente,Previous page
+WEB_PROGRESS,%d/%d analysés,%d/%d reviewed
+WEB_TODO,À vérifier,To check
+WEB_VALID,Validé,Validated
+WEB_IGNORED,Ignoré,Ignored
+CREDITS_BODY,"[b]Mordus Inc.[/b]\nUn jeu sérieux sur les streamers politiques et l'élection présidentielle de 2027.\n\n[b]Équipe[/b]\n• Nathan Weiss : chef de projet, game design, graphismes, écriture\n• Kadir Ekici : chef de développement, game design, sons/musique\n• Emile Flatter : développement\n\nProjet T3 du groupe VIN26-T3-J, IUT Robert Schuman, Université de Strasbourg.","[b]Mordus Inc.[/b]\nAn educational game about political streamers and the 2027 French presidential election.\n\n[b]Team[/b]\n• Nathan Weiss — Project lead, game design, art and writing\n• Kadir Ekici — Lead developer, game design, sound and music\n• Emile Flatter — Development\n\nT3 project by VIN26-T3-J at IUT Robert Schuman, University of Strasbourg."
+MAIL_TEAM,Équipe Mordus Inc.,Mordus Inc. team
+MAIL_WELCOME_TITLE,Bienvenue au poste !,Welcome aboard!
+MAIL_WELCOME_BODY,"Salut,\n\nTu es streamer politique et tu ne laisses passer que la vérité pendant tes lives. Chaque [b]chapitre[/b] se joue en deux temps :\n\n[b]Phase 1 : l'enquête.[/b] On te donne le sujet d'un débat. Sur cet ordinateur, tu cherches des articles, tu les lis, et tu gardes uniquement les fiables dans ton dossier.\n\n[b]Phase 2 : le débat.[/b] Tu lances le live (icône OBS) et tu affrontes ton invité, sous le regard du chat. Tes deux jauges : la [b]crédibilité[/b] et le nombre de [b]viewers[/b].\n\nIl n'y a pas de vrai « game over » : si une jauge tombe à zéro, tu pourras en regagner un peu et continuer, retourner à l'enquête ou revenir au menu.\n\nBon courage !","Hi there,\n\nYou’re a political streamer on a mission to keep your broadcasts factual. Each [b]chapter[/b] has two parts.\n\n[b]Phase 1 • Research[/b]\nYou get a debate topic. Use this computer to find articles, read them and keep the reliable ones in your folder.\n\n[b]Phase 2 • Debate[/b]\nGo live with OBS and take on your guest while the chat watches. Keep an eye on both meters, [b]credibility[/b] and [b]viewers[/b].\n\nIf either hits zero, you can recover a few points and continue, go back to your research or return to the menu.\n\nGood luck!"
+MAIL_RESEARCH_TITLE,Phase 1 : mener l'enquête,Phase 1 • Research
+MAIL_RESEARCH_BODY,"[b]Internet[/b] : sur la page d'accueil, choisis une recherche recommandée. Tu y trouves des articles de médias différents. Les [b]mots surlignés[/b] sont les passages importants.\n\n[b]Juger un article[/b] : utilise les boutons à côté du dossier.\n• [b]Valider[/b] un article fiable le range dans ton dossier.\n• [b]Ignorer[/b] une fake news te fait regagner un peu de crédibilité.\n• Valider une fake news, ou ignorer un vrai article, te fait perdre de la crédibilité.\nUn article ne se juge qu'une fois : réfléchis avant de cliquer !\n\n[b]Dossiers[/b] : la liste de tous les articles fiables que tu as validés. C'est ici que tu choisiras tes preuves pendant le débat.\n\n[b]Notes[/b] : un bloc-notes pour te rappeler du sujet et de ce que tu as trouvé.\n\nQuand tu as assez de preuves, clique sur [b]Lancer le live[/b].","Open [b]Internet[/b] and pick a recommended search. Results come from different outlets. Pay attention to the [b]highlighted passages[/b].\n\n[b]Review each article[/b] using the buttons beside your folder.\n• [b]Validate[/b] a reliable story to file it as evidence.\n• [b]Ignore[/b] a false story to recover some credibility.\n• Validating a false story or ignoring a reliable one costs credibility.\nYou only get one decision per article. Take your time!\n\n[b]Files[/b] holds the reliable articles you validated. Choose your evidence here during the debate.\n\n[b]Notes[/b] reminds you of the topic and lets you jot down findings.\n\nOnce you have enough evidence, click [b]Go live[/b]."
+MAIL_LIVE_TITLE,Phase 2 : le live,Phase 2 • Going live
+MAIL_LIVE_BODY,"À chaque réplique de ton invité, tu choisis ta réponse. Leur ordre change à chaque fois, et [b]aucune couleur ne te dit laquelle est mauvaise[/b] : c'est à toi de juger les propos de ton adversaire. Parfois, il faut lui donner raison !\n\n• [color=#f39e33][b]Orange[/b][/color] : une bonne réponse percutante. Tu gagnes des viewers, mais tu perds un peu de crédibilité.\n• [color=#4d8cf2][b]Bleu[/b][/color] : une bonne réponse rigoureuse. Tu gagnes de la crédibilité, mais tu perds quelques viewers.\n• [color=#59bf59][b]Vert[/b][/color] : tu présentes une [b]preuve[/b] (toujours en dernier). Tu choisis un article de ton dossier. La bonne preuve rapporte beaucoup de crédibilité ET de viewers. Un mauvais article en fait perdre beaucoup plus qu'une simple mauvaise réponse !\n\nUne mauvaise réponse peut être orange ou bleue : tu perds alors des viewers ET de la crédibilité. Parfois, il n'y a qu'une seule bonne réponse.\n\nÀ un moment du live, tu devras [b]absolument présenter une preuve[/b]. Sans le bon article dans ton dossier, tu perds beaucoup plus encore, mais le live continue.\n\n[b]La barre de viewers[/b] a une capacité : le nombre de viewers que tu peux gérer (petite pour le premier débat). Si tu en as plus, la barre devient dorée : les viewers en trop te rapportent [b]plus de points[/b] au score, mais tes mauvaises décisions (mauvaise réponse, mauvaise preuve) te coûtent [b]plus cher[/b], jusqu'à 75 % de plus.\n\nLe [b]chat[/b] est ouvert au début du live : tu peux le fermer et le rouvrir avec le bouton « Chat » (ou la touche C).\n\nAprès une erreur, tu peux généralement réessayer. La preuve obligatoire fait exception.\n\nÀ la fin du live, un écran de score affiche ta crédibilité, tes viewers et ton [b]bord politique[/b], qui dépend des médias dont tu as présenté les articles.","Pick a reply when your guest makes a claim. The order changes each time. [b]Colours won’t give away a mistake[/b]. Sometimes your guest has a point!\n\n• [color=#f39e33][b]Orange[/b][/color] gives a punchy answer. A good one attracts viewers but costs some credibility.\n• [color=#4d8cf2][b]Blue[/b][/color] gives a careful answer. A good one builds credibility but costs a few viewers.\n• [color=#59bf59][b]Green[/b][/color] lets you present [b]evidence[/b] from your folder. It always comes last. The right article boosts both meters. A mismatch costs more than an ordinary mistake.\n\nA wrong answer can be orange or blue. You lose both viewers and credibility. Sometimes only one answer works.\n\nAt one point you [b]must present evidence[/b]. Missing the right article costs you dearly, but the show goes on.\n\nYour [b]viewer meter[/b] shows how many viewers you can handle. It starts small. Exceed that limit and the bar turns gold. Extra viewers earn [b]bonus points[/b], but mistakes cost [b]up to 75% more[/b].\n\nThe [b]chat[/b] starts open. Toggle it with the Chat button or C.\n\nAfter most mistakes, your guest responds and you get another try.\n\nAt the end, you’ll see your credibility, viewers and [b]political lean[/b], based on which outlets you used as evidence."
+MAIL_CHECK_TITLE,Astuces : repérer les fake news,How to spot fake news
+MAIL_CHECK_BODY,"Quelques réflexes avant de valider un article :\n\n• [b]Les sources.[/b] Sont-elles citées ? Existent-elles vraiment ? Un chiffre sans source est suspect.\n• [b]Le ton.[/b] Un titre qui crie, des majuscules, « on vous cache la vérité » : méfiance.\n• [b]Le média.[/b] Connais-tu ce site ? Les médias n'ont pas tous la même ligne éditoriale : certains penchent à gauche, d'autres à droite. Un article fiable peut être écrit par un média orienté, mais il doit rester exact.\n• [b]Les nuances.[/b] Une vraie information dit souvent « environ », « d'après », « sous réserve de ».\n\nCompare toujours plusieurs articles avant de te décider.","A few checks before you validate a story.\n\n• [b]Sources.[/b] Does the article name them? Can you find them? Be wary of unsourced figures.\n• [b]Tone.[/b] Look out for screaming headlines, ALL CAPS and claims that someone is hiding the truth.\n• [b]Outlet.[/b] Do you know the site? Some outlets lean left, others right. An opinionated outlet can report accurately. Check the facts.\n• [b]Nuance.[/b] Look for qualifications like “roughly”, “according to” and “provided that”.\n\nCompare several articles before you decide."

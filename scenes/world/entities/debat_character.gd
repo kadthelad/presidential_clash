@@ -14,7 +14,7 @@ const INACTIVE_COLOR := Color(0.5, 0.5, 0.55)
 const ACTIVE_COLOR := Color.WHITE
 const FADE_DURATION := 0.2
 ## Hauteur (en pixels) du petit saut quand le personnage se met à parler.
-const HOP_HEIGHT := 12.0
+const HOP_HEIGHT := 18.0
 ## Animations de base : le personnage écoute / le personnage parle.
 const IDLE_ANIMATION := &"default"
 const SPEAKING_ANIMATION := &"speaking"
@@ -60,7 +60,6 @@ func _ready() -> void:
 
 ## Met le personnage en avant (il parle) ou en retrait (c'est quelqu'un d'autre qui parle).
 func set_active(active: bool) -> void:
-	var was_active := is_active
 	is_active = active
 
 	if _color_tween:
@@ -71,8 +70,9 @@ func set_active(active: bool) -> void:
 	# Une expression en cours reste affichée : seule l'animation de base change
 	if current_expression == &"":
 		_play_base_animation()
-	if active and not was_active:
-		_hop()
+	# Un personnage qui se tait ne saute plus (le saut qu'il attendait est annulé)
+	if not active:
+		_cancel_hop()
 
 ## Joue l'expression [param expression] : l'animation de ce nom dans les SpriteFrames du personnage.
 ## Elle reste affichée jusqu'à la prochaine expression, jusqu'à [method clear_expression], ou pendant
@@ -122,11 +122,18 @@ func _play_base_animation() -> void:
 	if _has_animation(animation_name):
 		animated_sprite.play(animation_name)
 
-## Petit saut pour montrer que le personnage prend la parole.
-func _hop() -> void:
+## Petit saut pour montrer que le personnage parle : à appeler à chaque nouvelle réplique, même quand il parlait déjà.
+## [param delay] : attente (en secondes) avant le saut, par exemple le temps que la caméra arrive jusqu'à lui.
+func hop(delay := 0.0) -> void:
+	_cancel_hop()
+	_hop_tween = create_tween()
+	if delay > 0.0:
+		_hop_tween.tween_interval(delay)
+	_hop_tween.tween_property(animated_sprite, "position:y", -HOP_HEIGHT, 0.08).set_ease(Tween.EASE_OUT)
+	_hop_tween.tween_property(animated_sprite, "position:y", 0.0, 0.12).set_ease(Tween.EASE_IN)
+
+## Arrête le saut en cours (ou en attente) et remet le sprite à sa place.
+func _cancel_hop() -> void:
 	if _hop_tween:
 		_hop_tween.kill()
 	animated_sprite.position.y = 0.0
-	_hop_tween = create_tween()
-	_hop_tween.tween_property(animated_sprite, "position:y", -HOP_HEIGHT, 0.08).set_ease(Tween.EASE_OUT)
-	_hop_tween.tween_property(animated_sprite, "position:y", 0.0, 0.12).set_ease(Tween.EASE_IN)

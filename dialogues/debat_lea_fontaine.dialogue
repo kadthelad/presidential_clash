@@ -2,30 +2,52 @@
 # Mordus Inc. — Chapitre 1 : le débat contre Léa Fontaine (écologie)
 # Sujet global : « La transition écologique, promesses tenables ? »
 #
-# Phase 1 : Les emplois verts        (2 arguments)
-# Phase 2 : Les éoliennes            (2 arguments)
-# Phase 3 : La participation de tous (2 arguments)
-# Phase 4 : Les transports           (1 argument)
+# Phase 1 : Les emplois verts        (2 arguments : p1_e2, p1_e3)
+# Phase 2 : Les éoliennes            (2 arguments : p2_e1, p2_e4)
+# Phase 3 : La participation de tous (3 arguments : p3_e1, p3_e2, p3_e4)
+# Phase 4 : Les transports           (1 argument  : p4_e3, où il FAUT présenter une preuve)
+# Les numéros d'arguments (pX_eY) sont ceux des messages du chat (data/chat/Messages_1.json) : ils changent
+# ce que les spectateurs disent. Si on en renomme un, il faut aussi choisir la catégorie du chat qui lui va.
 #
-# Chaque argument = un titre ~ pX_eY (Léa parle) + un titre ~ pX_eY_choix (les 4 choix).
-# Les 4 choix, reconnaissables au tag [#color=...] :
-#   popularite  (orange) : BONNE réponse. Plus de viewers, moins de crédibilité.
-#   credibilite (bleu)   : BONNE réponse. Plus de crédibilité, moins de viewers.
-#   preuve      (vert)   : BONNE réponse si le joueur présente le bon article.
-#                          [#color=preuve, evidence=xxx] : xxx = ce que l'article doit prouver
-#                          (le champ evidence_id de l'article). Le jeu choisit la branche avec
-#                          « if Debat.last_evidence_correct ». Mauvais article : on revient au choix.
-#   erreur      (gris)   : la MAUVAISE réponse, évidente. On revient au choix.
+# Chaque argument = un titre ~ pX_eY (Léa parle) + un titre ~ pX_eY_choix (les choix du joueur).
+# Un choix, c'est une ligne qui commence par « - » : le texte du bouton, puis des étiquettes [#...].
+# Les boutons s'affichent dans un ordre différent à chaque fois, sauf la preuve, toujours en dernier.
+#
+# L'étiquette color est le TYPE du choix : c'est lui qui décide des effets (voir Debat.gd).
+#   popularite  (orange) : BONNE réponse, plus percutante. Plus de viewers, moins de crédibilité.
+#   credibilite (bleu)   : BONNE réponse, plus rigoureuse. Plus de crédibilité, moins de viewers.
+#   erreur               : MAUVAISE réponse. Pour qu'on ne la reconnaisse pas à sa couleur, elle prend celle d'une
+#                          bonne : [#color=erreur, style=popularite] (orange) ou [#color=erreur, style=credibilite] (bleu).
+#                          Elle doit ressembler à un vrai coup de débat : le défaut se découvre dans ce que dit le joueur
+#                          (croire un chiffre sans le vérifier, inventer une source, contester ce qui est vrai...).
+#   preuve      (vert)   : [#color=preuve, evidence=xxx] : xxx = ce que l'article doit prouver (le champ evidence_id de
+#                          l'article). Le jeu choisit la branche avec « if Debat.last_evidence_correct ».
+#                          Mauvais article : grosse perte, et on revient au choix.
+#                          Avec en plus forced=true, c'est le SEUL choix : le joueur doit prouver quelque chose. S'il n'a pas
+#                          le bon article (ou aucun), il perd encore plus, mais le débat continue : la branche « else »
+#                          ne doit donc PAS revenir au choix.
+# Un argument n'a pas toujours deux bonnes réponses : parfois une seule, et parfois Léa dit vrai (il ne faut pas la
+# contester). Un choix sans option « preuve » veut dire qu'aucun article du dossier ne peut servir.
 # Les gains et les pertes (viewers, crédibilité) sont gérés par le jeu : voir Debat.gd.
-# Bonne réponse : on passe à la suite. Mauvaise réponse : Léa reprend son idée, on revient au choix.
+# Bonne réponse : on passe à la suite. Mauvaise réponse : Léa réagit, on revient au choix.
 # « Joueur » = le personnage principal (renommer si besoin).
-# Expressions des personnages (facultatif) : à la fin d'une ligne, [#expression=nom] change l'animation de celui
-# qui parle et [#reaction=nom] celle de l'autre personnage ; [#expression=default] revient à la normale. Exemples :
-#   Léa: Quoi ?! [#expression=angry]
-#   Joueur: Hmm... [#reaction=smug]
-# « nom » est une animation des SpriteFrames du personnage (ignorée tant qu'elle n'existe pas).
-# L'expression reste jusqu'au prochain choix ou à la prochaine partie (titre ~). Le jeu en joue aussi tout seul :
-# thinking (le joueur choisit), proof (preuve), countered (Léa contrée), wrong (le joueur se trompe) : voir DebatExpressions.gd.
+# Les pensées du joueur s'écrivent entre parenthèses : Joueur: (Hmm, elle a raison.) Le jeu les affiche en bleu, dans la boîte de
+# dialogue comme dans l'historique : il n'y a rien d'autre à écrire.
+#
+# Expressions des personnages : à la fin d'une ligne, [#expression=nom] change l'animation de celui qui parle et
+# [#reaction=nom] celle de l'autre personnage ; [#expression=default] revient à la normale. On peut les combiner :
+#   Léa: Quoi ?! [#expression=argue, reaction=shock]
+# « nom » est une animation des SpriteFrames du personnage. Si elle n'existe pas (pas encore dessinée, ou pas pour ce
+# personnage), le personnage garde son animation normale (default). Une expression reste jusqu'au prochain choix ou à la
+# prochaine partie (titre ~), ou jusqu'à ce qu'une autre ligne la change : d'où les « reaction=default » plus bas.
+# Animations utilisées dans ce fichier :
+#   Joueur : appeal (il prend la décision orange, qui apporte des viewers), respond (une réponse simple), respond_wrong
+#            (sa réponse se fait démonter : elle prend la suite de respond), shock (Léa dit une énormité, ou l'attaque),
+#            present_proof (il présente un article)
+#   Léa    : argue (elle avance un argument, ou en oppose un au joueur), prooven_wrong (la bonne preuve la prend en défaut)
+#   (appeal de Léa existe mais n'est pas encore utilisé)
+# Le jeu en joue aussi tout seul, si l'animation existe : thinking (le joueur choisit), proof (preuve), countered (Léa
+# contrée), wrong (le joueur se trompe) : voir DebatExpressions.gd. Les étiquettes de ce fichier passent avant.
 # =====================================================================
 
 ~ start
@@ -45,86 +67,82 @@ Léa: Ça me va ! J'ai rien à cacher, moi. Je veux juste que tout le monde devi
 ~ phase1
 Joueur: Première partie : l'écologie, est-ce que ça crée vraiment des emplois ?
 Léa: Évidemment ! C'est même mon sujet préféré.
-=> p1_e1
+=> p1_e2
 
-# --- Argument 1.1 : le rapport de l'ADEME (preuve : rapport_ademe)
-~ p1_e1
-Léa: Donc voilà : 200 000 emplois, l'ADEME l'a dit. C'est acquis !
-=> p1_e1_choix
-
-~ p1_e1_choix
-Joueur: Acquis... Qu'est-ce que dit vraiment ce rapport ?
-Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Sonder le chat [#color=popularite]
-    Joueur: Chat, 200 000 emplois d'un coup, ça vous fait rêver ? Lâchez un « oui » !
-    Léa: Ahah, le chat est de mon côté, c'est cool ! Allez, on avance !
-    => p1_e2
-# Crédibilité
-- Demander les conditions [#color=credibilite]
-    Joueur: « Acquis », vraiment ? Ce chiffre dépend sûrement de conditions, non ?
-    Léa: Hum... Il y a des conditions ? Je ne suis plus sûre. Je regarderai ça, promis.
-    => p1_e2
-# Preuve : rapport_ademe
-- Présenter une preuve [#color=preuve, evidence=rapport_ademe]
-    if Debat.last_evidence_correct
-        Joueur: J'ai le rapport de l'ADEME sous les yeux. Le chiffre existe, oui.
-        Joueur: Mais il dépend d'un scénario avec un budget public massif pour la rénovation.
-        Joueur: Et ce budget n'a jamais été voté.
-        Léa: Oh... Attends, je relis. Ah oui. « Sous réserve d'un investissement »... Ah mince.
-        Léa: Ok, tu as raison. J'ai dit « acquis » mais c'est un « si ». Je me suis emballée, pardon !
-        => p1_e2
-    else
-        Joueur: Regarde ce document !
-        Léa: Euh... Je ne vois pas le rapport avec les emplois de l'ADEME. C'est quoi ce papier ?
-        Joueur: (Oups... Ce n'est pas le bon document.)
-        => p1_e1_choix
-# Mauvaise réponse
-- Crier au complot [#color=erreur]
-    Joueur: L'ADEME ? Ce sont des menteurs payés par les lobbys, tout le monde le sait !
-    Léa: Quoi ?! Mais non, c'est une agence publique ! Là, tu racontes n'importe quoi.
-    Joueur: (Ça ne tient pas debout...)
-    => p1_e1_choix
-
-# --- Argument 1.2 : le programme de Léa (preuve : programme_lea)
+# --- Argument 1.1 : le rapport de l'ADEME (preuve : rapport_ademe). Deux bonnes réponses.
 ~ p1_e2
-Léa: Justement ! Dans mon programme, je prévois 5 milliards d'euros pour la reconversion des travailleurs.
+Léa: Regarde les chiffres : 200 000 emplois créés en dix ans grâce à la rénovation des logements ! [#expression=argue]
+Léa: C'est écrit dans un rapport de l'ADEME. Donc c'est acquis !
 => p1_e2_choix
 
 ~ p1_e2_choix
-Joueur: 5 milliards... C'est bien ce qui est écrit ?
+Joueur: Un rapport de l'ADEME, 200 000 emplois, « acquis »... Voyons ce que je réponds.
 Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Applaudir son ambition [#color=popularite]
-    Joueur: 5 milliards pour reconvertir les travailleurs, quelle ambition ! Chat, on applaudit ?
-    Léa: Merci, merci ! Ça fait chaud au cœur !
-    => fin_phase1
-# Crédibilité
-- Vérifier le chiffre [#color=credibilite]
-    Joueur: 5 milliards, ça fait beaucoup. Je vérifierai ça dans ton programme après le live.
-    Léa: Bien sûr, c'est transparent ! Vérifie, je t'en prie.
-    => fin_phase1
-# Preuve : programme_lea
-- Présenter une preuve [#color=preuve, evidence=programme_lea]
-    if Debat.last_evidence_correct
-        Joueur: J'ai ton programme ici. Page reconversion : il est écrit 2 milliards, pas 5.
-        Léa: Quoi ? Fais voir... Oh non. C'est 2. J'ai confondu avec un autre chiffre.
-        Léa: Désolée tout le monde, c'est bien 2 milliards. Merci de m'avoir corrigée !
-        => fin_phase1
-    else
-        Joueur: Regarde ce que j'ai trouvé !
-        Léa: Hmm, ça ne parle pas de mon programme... C'est pas le bon papier, non ?
-        Joueur: (Ce n'est pas le bon document.)
-        => p1_e2_choix
-# Mauvaise réponse
-- Lui couper la parole [#color=erreur]
-    Joueur: Stop, stop, on change de sujet : parlons plutôt de ma chaîne !
-    Léa: Euh... On parlait de reconversion, là, non ?
-    Joueur: (Je ne suis pas ici pour parler de moi.)
+# Bonne réponse, rigoureuse : le chiffre dépend de conditions
+- Demander les conditions [#color=credibilite]
+    Joueur: « Acquis », vraiment ? Un rapport chiffre rarement une certitude. À quelles conditions ces 200 000 emplois sont-ils possibles ? [#expression=respond]
+    Léa: Hum... Des conditions ? Je ne les ai pas en tête. Je regarderai ça de plus près, promis. [#reaction=default]
+    => p1_e3
+# Bonne réponse, percutante : qui paie ?
+- Demander qui va payer [#color=popularite]
+    Joueur: Des promesses à 200 000 emplois, on nous en fait depuis dix ans. Ce soir, je veux savoir qui paie pour que ça arrive pour de vrai ! [#expression=appeal]
+    Léa: Bonne question ! Il faudra un gros budget public, c'est vrai... Mais ça vaut le coup, non ? [#reaction=default]
+    => p1_e3
+# Mauvaise réponse : croire un chiffre parce que la source est sérieuse
+- Faire confiance à l'ADEME [#color=erreur, style=credibilite]
+    Joueur: L'ADEME est une agence publique, donc son chiffre est forcément fiable. On peut passer à la suite. [#expression=respond]
+    Léa: Ah... Tu me crois sur parole ? C'est gentil, mais moi, j'ai peut-être mal lu le rapport ! [#expression=argue, reaction=respond_wrong]
+    Joueur: (Ici, on vérifie tout : je ne peux pas accepter un chiffre juste parce que la source est sérieuse.) [#reaction=default]
     => p1_e2_choix
+# Mauvaise réponse : l'attaque facile
+- Se moquer de ses promesses [#color=erreur, style=popularite]
+    Joueur: Encore une promesse de politicienne ! Léa, tu devrais te présenter aux élections ! [#expression=respond]
+    Léa: Hé ! Je ne fais pas de politique, moi, je donne des chiffres ! Réponds sur le fond, s'il te plaît. [#expression=argue, reaction=respond_wrong]
+    Joueur: (Une moquerie n'est pas un argument.) [#reaction=default]
+    => p1_e2_choix
+# Preuve : rapport_ademe
+- Présenter une preuve [#color=preuve, evidence=rapport_ademe]
+    if Debat.last_evidence_correct
+        Joueur: J'ai le rapport de l'ADEME sous les yeux. Le chiffre existe, oui. [#expression=present_proof]
+        Joueur: Mais il dépend d'un scénario avec un budget public massif pour la rénovation.
+        Joueur: Et ce budget n'a jamais été voté.
+        Léa: Oh... Attends, je relis. Ah oui. « Sous réserve d'un investissement »... Ah mince. [#expression=prooven_wrong, reaction=default]
+        Léa: Ok, tu as raison. J'ai dit « acquis » mais c'est un « si ». Je me suis emballée, pardon !
+        => p1_e3
+    else
+        Joueur: Regarde ce document ! [#expression=present_proof]
+        Léa: Euh... Je ne vois pas le rapport avec les emplois de l'ADEME. C'est quoi ce papier ? [#expression=argue, reaction=respond_wrong]
+        Joueur: (Oups... Ce n'est pas le bon document.) [#reaction=default]
+        => p1_e2_choix
+
+# --- Argument 1.2 : Léa dit VRAI (pas de preuve possible). Une seule bonne réponse : ne pas la contester.
+~ p1_e3
+Léa: Et regarde l'éolien : les entreprises recrutent partout en France, il y a des offres d'emploi dans toutes les régions ! [#expression=argue]
+=> p1_e3_choix
+
+~ p1_e3_choix
+Joueur: Des offres d'emploi dans toutes les régions... Qu'est-ce que j'en pense ?
+Joueur: Il me reste peu de temps pour réagir !
+# Seule bonne réponse : elle dit vrai, on le reconnaît
+- Reconnaître qu'elle a raison [#color=credibilite]
+    Joueur: Là-dessus, je te suis : le secteur recrute vraiment, c'est facile à vérifier. Je ne vais pas contester ce qui est vrai. [#expression=respond]
+    Léa: Merci ! Ça fait plaisir quand on reconnaît que j'ai raison, ça arrive aussi ! [#reaction=default]
+    => fin_phase1
+# Mauvaise réponse : contester un fait vrai
+- Contester pour la forme [#color=erreur, style=popularite]
+    Joueur: Des offres d'emploi, tout le monde peut en publier. Ça ne prouve rien du tout ! [#expression=respond]
+    Léa: Ça ne prouve rien ? Les offres sont là, tu peux les consulter sur n'importe quel site de recrutement. [#expression=argue, reaction=respond_wrong]
+    Joueur: (Contester un fait vrai, ce n'est pas vérifier.) [#reaction=default]
+    => p1_e3_choix
+# Mauvaise réponse : trop de zèle
+- Exiger toutes les sources [#color=erreur, style=credibilite]
+    Joueur: Avant de te croire, je veux une source pour chacune de ces offres d'emploi. [#expression=respond]
+    Léa: Une source par offre ? Il y en a des milliers ! Tu veux vraiment passer la soirée là-dessus ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Trop de zèle : un fait aussi simple n'a pas besoin de ça.) [#reaction=default]
+    => p1_e3_choix
 
 ~ fin_phase1
-Joueur: Voilà pour les emplois verts. Reste à savoir ce qui est vraiment financé !
+Joueur: Voilà pour les emplois verts : tout n'est pas aussi simple que les gros titres.
 Léa: Et il faut accompagner ceux qui changent de métier. Je suis d'accord !
 => phase2
 
@@ -137,83 +155,90 @@ Joueur: Deuxième partie : les éoliennes. Sujet qui fâche !
 Léa: Les éoliennes, je les adore ! Ça tourne, c'est joli, et c'est propre.
 => p2_e1
 
-# --- Argument 2.1 : la part de l'éolien (preuve : bilan_rte)
+# --- Argument 2.1 : la part de l'éolien (preuve : bilan_rte). Une seule bonne réponse.
 ~ p2_e1
-Léa: Et puis l'éolien, ça produit déjà un tiers de l'électricité en France !
+Léa: Et puis l'éolien, ça produit déjà un tiers de l'électricité en France ! Un tiers ! [#expression=argue, reaction=shock]
 => p2_e1_choix
 
 ~ p2_e1_choix
-Joueur: Un tiers de notre électricité ? Juste avec l'éolien ?
+Joueur: Un tiers de notre électricité ? Juste avec l'éolien ? [#expression=shock]
 Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Faire une blague [#color=popularite]
-    Joueur: Un tiers ? Chat, Léa veut mettre une éolienne dans chaque salon !
-    Léa: Ahah ! Pas dans tous les salons, mais l'idée me plaît !
-    => p2_e2
-# Crédibilité
-- Demander la source [#color=credibilite]
-    Joueur: Un tiers ? Tu peux me donner la source de ce chiffre ?
-    Léa: Euh... J'ai lu ça quelque part. Je retrouve ça plus tard !
-    => p2_e2
+# Seule bonne réponse : demander la source, et rappeler que le nucléaire domine
+- Demander sa source [#color=credibilite]
+    Joueur: Un tiers ? Tu as la source de ce chiffre ? En France, c'est surtout le nucléaire qui produit notre électricité. [#expression=respond]
+    Léa: Euh... J'ai lu ça quelque part. Je retrouve ça plus tard ! [#reaction=default]
+    => p2_e4
+# Mauvaise réponse : applaudir un chiffre sans le vérifier
+- S'enthousiasmer avec elle [#color=erreur, style=popularite]
+    Joueur: Un tiers de l'électricité grâce au vent, c'est énorme ! Bravo Léa, ça donne de l'espoir ! [#expression=respond]
+    Léa: Merci ! Mais... tu ne veux pas vérifier le chiffre ? Moi-même, je ne suis plus très sûre... [#expression=argue, reaction=respond_wrong]
+    Joueur: (Applaudir un chiffre sans le vérifier, c'est le répéter.) [#reaction=default]
+    => p2_e1_choix
+# Mauvaise réponse : corriger une erreur avec une autre erreur
+- Rectifier le chiffre [#color=erreur, style=credibilite]
+    Joueur: Un tiers ? C'est faux. En réalité, l'éolien produit plus de la moitié de l'électricité française. [#expression=respond]
+    Léa: Plus de la moitié ?! Là, tu en rajoutes ! Ce n'est pas du tout ce que je savais. [#expression=argue, reaction=respond_wrong]
+    Joueur: (J'ai corrigé une erreur avec une autre erreur...) [#reaction=default]
+    => p2_e1_choix
 # Preuve : bilan_rte
 - Présenter une preuve [#color=preuve, evidence=bilan_rte]
     if Debat.last_evidence_correct
-        Joueur: Le bilan de RTE, le gestionnaire du réseau électrique, dit autre chose.
-        Joueur: En 2023, l'éolien c'est environ 10 % de la production.
+        Joueur: Le bilan de RTE, le gestionnaire du réseau électrique, dit autre chose. [#expression=present_proof]
+        Joueur: En 2023, l'éolien c'est environ 10 % de la production. Le nucléaire en assure l'essentiel.
         Joueur: Le tiers, ce serait plutôt toutes les renouvelables réunies, et même là on est un peu en dessous.
-        Léa: Ah ! Oui, j'ai mélangé « éolien » et « renouvelables ». Oups.
+        Léa: Ah ! Oui, j'ai mélangé « éolien » et « renouvelables ». Oups. [#expression=prooven_wrong, reaction=default]
         Léa: Bon, 10 %, c'est déjà bien, et ça augmente ! Mais tu as raison, pas un tiers.
-        => p2_e2
+        => p2_e4
     else
-        Joueur: Voici un document qui prouve que tu as tort !
-        Léa: Il parle d'électricité, ton document ? Je ne vois pas ce chiffre dedans...
-        Joueur: (Ce n'est pas le bon document.)
+        Joueur: Voici un document qui prouve que tu as tort ! [#expression=present_proof]
+        Léa: Il parle d'électricité, ton document ? Je ne vois pas ce chiffre dedans... [#expression=argue, reaction=respond_wrong]
+        Joueur: (Ce n'est pas le bon document.) [#reaction=default]
         => p2_e1_choix
-# Mauvaise réponse
-- Nier l'existence du vent [#color=erreur]
-    Joueur: Le vent, c'est une invention du gouvernement, ça ne produit rien du tout !
-    Léa: Hein ? Le vent existe, quand même ! Là, je ne te suis plus.
-    Joueur: (J'ai dit n'importe quoi...)
-    => p2_e1_choix
 
-# --- Argument 2.2 : le recyclage (preuve : arrete_2020)
-~ p2_e2
-Léa: Et en fin de vie, aucun problème : une loi oblige à recycler 100 % d'une éolienne. Pales comprises !
-=> p2_e2_choix
+# --- Argument 2.2 : le recyclage (preuve : arrete_2020). Deux bonnes réponses.
+~ p2_e4
+Léa: Et en fin de vie, aucun problème : une loi oblige à recycler 100 % d'une éolienne. Pales comprises ! [#expression=argue, reaction=shock]
+=> p2_e4_choix
 
-~ p2_e2_choix
-Joueur: 100 %, pales comprises... Vraiment ?
+~ p2_e4_choix
+Joueur: 100 %, pales comprises... Vraiment ? [#expression=shock]
 Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Chauffer le chat [#color=popularite]
-    Joueur: Chat, 100 % recyclé, ça vous paraît réaliste ? Dites-le moi en émotes !
-    Léa: Ahah, ça spamme dans le chat ! Je sens que ça vous intéresse.
+# Bonne réponse, rigoureuse : quelle loi ?
+- Demander la loi exacte [#color=credibilite]
+    Joueur: Une loi, vraiment ? Laquelle ? J'aimerais lire ce qu'elle impose exactement, surtout pour les pales. [#expression=respond]
+    Léa: Euh... Je ne me souviens plus de son nom. Mais j'ai lu que c'était 100 %, je te dis ! [#reaction=default]
     => fin_phase2
-# Crédibilité
-- Nuancer calmement [#color=credibilite]
-    Joueur: Je ne suis pas sûr que la loi impose de tout recycler. On devrait vérifier ça.
-    Léa: Tu as peut-être raison... Je vais me renseigner.
+# Bonne réponse, percutante : ça sonne trop beau
+- Dire que c'est trop beau [#color=popularite]
+    Joueur: 100 % d'une éolienne, même les pales en matériaux composites ? Franchement, ça sonne trop beau pour être vrai ! [#expression=appeal]
+    Léa: Trop beau ? C'est pourtant ce que j'ai lu... Mais bon, je ne vais pas me battre pour un pourcentage ! [#reaction=default]
     => fin_phase2
+# Mauvaise réponse : inventer une source
+- Confirmer avec l'Europe [#color=erreur, style=credibilite]
+    Joueur: Oui, je confirme : c'est un règlement européen qui l'impose, 100 % de la machine. [#expression=respond]
+    Léa: Ah bon, un règlement européen ? Je ne savais pas ! Tu as la référence ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Je viens d'inventer une source... Il ne faut jamais faire ça.) [#reaction=default]
+    => p2_e4_choix
+# Mauvaise réponse : la blague qui esquive
+- Faire une blague [#color=erreur, style=popularite]
+    Joueur: 100 % recyclé ? Mes vieilles chaussettes ont plus de défauts qu'une éolienne ! [#expression=respond]
+    Léa: Ahah ! Mais tu ne réponds pas à ma question : c'est vrai, oui ou non ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Une blague ne remplace pas une réponse.) [#reaction=default]
+    => p2_e4_choix
 # Preuve : arrete_2020
 - Présenter une preuve [#color=preuve, evidence=arrete_2020]
     if Debat.last_evidence_correct
-        Joueur: La règle, c'est un arrêté de 2020. Il oblige à recycler ou réutiliser au moins 90 % de la masse d'une éolienne démantelée.
-        Joueur: Mais pour les pales, l'objectif est bien plus bas, parce qu'elles sont très difficiles à recycler.
+        Joueur: La règle, c'est un arrêté de 2020. Il oblige à recycler ou réutiliser au moins 90 % de la masse d'une éolienne démantelée. [#expression=present_proof]
+        Joueur: Mais pour les pales, l'objectif est bien plus bas : 35 %, puis 45 % à partir de 2025.
         Joueur: Donc pas 100 %.
-        Léa: Ah... 90 %, et moins pour les pales. Bon, c'est beaucoup, mais ce n'est pas « tout ».
+        Léa: Ah... 90 %, et beaucoup moins pour les pales. Bon, c'est beaucoup, mais ce n'est pas « tout ». [#expression=prooven_wrong, reaction=default]
         Léa: Merci, je note. Je ne dirai plus « 100 % », promis !
         => fin_phase2
     else
-        Joueur: Lis ce document, il montre que tu as tort !
-        Léa: Il ne parle pas du recyclage des éoliennes, ton papier... Tu t'es trompé de feuille ?
-        Joueur: (Ce n'est pas le bon document.)
-        => p2_e2_choix
-# Mauvaise réponse
-- Tout lui accorder [#color=erreur]
-    Joueur: Oui oui, tout est recyclé à 100 %, même le béton, même les nuages !
-    Léa: Euh... Tu te moques de moi, là ? Même moi, je n'ai pas dit ça.
-    Joueur: (Je ne suis pas sérieux...)
-    => p2_e2_choix
+        Joueur: Lis ce document, il montre que tu as tort ! [#expression=present_proof]
+        Léa: Il ne parle pas du recyclage des éoliennes, ton papier... Tu t'es trompé de feuille ? [#expression=argue, reaction=respond_wrong]
+        Joueur: (Ce n'est pas le bon document.) [#reaction=default]
+        => p2_e4_choix
 
 ~ fin_phase2
 Joueur: Voilà pour les éoliennes : un sujet qui mérite qu'on vérifie les chiffres.
@@ -229,84 +254,121 @@ Joueur: Troisième partie : est-ce que c'est à chacun de nous de changer, ou pl
 Léa: Aux deux ! Mais d'abord à nous, les citoyens. Moi, je fais tout bien.
 => p3_e1
 
-# --- Argument 3.1 : les petits gestes (preuve : etude_carbone4)
+# --- Argument 3.1 : Léa attaque le joueur (pas de preuve possible). Deux bonnes réponses : ne pas mordre à l'appât.
 ~ p3_e1
-Léa: Si chacun fait ses petits gestes, on règle 80 % du problème ! C'est l'étude de Carbone 4 qui le dit.
+Léa: D'ailleurs, toi, tu es venu au studio en voiture, non ? Avec ta tête, je parie que tu roules en SUV ! [#expression=argue, reaction=shock]
 => p3_e1_choix
 
 ~ p3_e1_choix
-Joueur: 80 % avec les petits gestes... Carbone 4 dit vraiment ça ?
+Joueur: Elle vient de m'attaquer sur ma voiture... [#expression=shock]
 Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Faire le tour du chat [#color=popularite]
-    Joueur: Chat, qui trie ses déchets ici ? Un petit « moi ! » dans le chat !
-    Léa: Ahah, tout le monde trie ! Je suis fière de vous !
+# Bonne réponse, calme : revenir au sujet
+- Recentrer le débat [#color=credibilite]
+    Joueur: On parlait de politique climatique, pas de ma voiture. Revenons au sujet, si tu veux bien. [#expression=respond]
+    Léa: Oups, pardon, c'était pour rire ! Revenons-y. [#reaction=default]
     => p3_e2
-# Crédibilité
-- Demander le chiffre exact [#color=credibilite]
-    Joueur: 80 %, ça paraît énorme. Tu as le chiffre exact et la source ?
-    Léa: Hum... Je crois que c'est dans l'étude de Carbone 4. Mais je ne m'en souviens plus bien.
+# Bonne réponse, percutante : désamorcer par l'humour
+- Répondre par l'humour [#color=popularite]
+    Joueur: Un SUV ? Je n'ai même pas le permis, Léa ! Chat, vous avez vu ? Elle m'imagine en gros 4x4 ! [#expression=appeal]
+    Léa: Ahah, touchée ! Allez, on reprend sérieusement. [#reaction=default]
     => p3_e2
-# Preuve : etude_carbone4
-- Présenter une preuve [#color=preuve, evidence=etude_carbone4]
-    if Debat.last_evidence_correct
-        Joueur: L'étude s'appelle « Faire sa part ? », elle date de 2019.
-        Joueur: Elle dit que les gestes individuels réalistes font baisser notre empreinte d'environ 25 %.
-        Joueur: Et jusqu'à 45 % avec un effort vraiment héroïque.
-        Joueur: Le reste dépend de l'État et des entreprises : les transports, l'énergie, l'industrie.
-        Léa: Oh... Donc c'est l'inverse de ce que je disais. Les gestes, c'est un quart, pas 80 %.
-        Léa: Mais un quart, c'est déjà énorme ! Faut quand même les faire, hein. Bon, je me suis plantée, désolée.
-        => p3_e2
-    else
-        Joueur: Cette étude dit le contraire de ce que tu racontes !
-        Léa: Cette étude parle d'autre chose, non ? Je ne vois pas le rapport avec les petits gestes.
-        Joueur: (Ce n'est pas le bon document.)
-        => p3_e1_choix
-# Mauvaise réponse
-- Nier le climat [#color=erreur]
-    Joueur: Le réchauffement climatique, c'est une légende. Laisse tomber les gestes !
-    Léa: Quoi ?! On est en plein débat sur l'écologie, là !
-    Joueur: (Je n'aurais pas dû dire ça...)
+# Mauvaise réponse : prendre l'appât et se justifier
+- Se justifier longuement [#color=erreur, style=credibilite]
+    Joueur: Je t'explique : c'est une petite citadine, d'occasion, et je fais du covoiturage quand je peux... [#expression=respond]
+    Léa: Je ne t'ai rien demandé de tout ça ! On a perdu deux minutes sur ta voiture, là. [#expression=argue, reaction=respond_wrong]
+    Joueur: (Elle m'a piégé : je me suis laissé entraîner hors du sujet.) [#reaction=default]
+    => p3_e1_choix
+# Mauvaise réponse : la contre-attaque
+- Contre-attaquer [#color=erreur, style=popularite]
+    Joueur: Et toi, tu as pris l'avion trois fois cette année, non ? Les streameuses écolos, tu parles ! [#expression=respond]
+    Léa: Ça n'a rien à voir ! Et c'était pour un festival du climat, d'ailleurs. [#expression=argue, reaction=respond_wrong]
+    Joueur: (Répondre à une attaque par une attaque, ce n'est pas un argument.) [#reaction=default]
     => p3_e1_choix
 
-# --- Argument 3.2 : l'empreinte carbone moyenne (preuve : empreinte_carbone)
+# --- Argument 3.2 : les petits gestes (preuve : etude_carbone4). Une seule bonne réponse.
 ~ p3_e2
-Léa: En tout cas, un Français émet en moyenne autour de 20 tonnes de CO2 par an !
-Léa: Et pour tenir les objectifs climat, il faudrait descendre vers 2 tonnes.
+Léa: Si chacun fait ses petits gestes, on règle 80 % du problème ! C'est l'étude de Carbone 4 qui le dit. [#expression=argue, reaction=shock]
 => p3_e2_choix
 
 ~ p3_e2_choix
-Joueur: 20 tonnes par an... C'est vraiment le chiffre ?
+Joueur: 80 % avec les petits gestes... Carbone 4 dit vraiment ça ? [#expression=shock]
 Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Faire réagir le chat [#color=popularite]
-    Joueur: 20 tonnes ! Chat, vous vous rendez compte ? Mettez un « OMG » dans le chat !
-    Léa: Ahah, le chat s'enflamme ! C'est dingue, hein ?
+# Seule bonne réponse : contredire sa lecture de l'étude
+- Contredire sa lecture [#color=popularite]
+    Joueur: Je connais cette étude, Léa, et elle dit plutôt l'inverse : les petits gestes ne suffisent pas, le reste dépend de l'État et des entreprises. [#expression=appeal]
+    Léa: Ah bon ? Je croyais l'avoir bien lue... Je la relirai, promis ! [#reaction=default]
+    => p3_e4
+# Mauvaise réponse : croire un chiffre parce que la source est sérieuse
+- Saluer sa source [#color=erreur, style=credibilite]
+    Joueur: Carbone 4 est un cabinet sérieux : si l'étude dit 80 %, c'est que c'est vrai. [#expression=respond]
+    Léa: Voilà ! ... Mais tu l'as lue, toi, cette étude ? Moi, j'ai peut-être mal retenu le chiffre. [#expression=argue, reaction=respond_wrong]
+    Joueur: (Une source sérieuse ne rend pas un chiffre vrai : il faut vérifier ce qu'elle dit.) [#reaction=default]
+    => p3_e2_choix
+# Mauvaise réponse : la blague qui esquive
+- Plaisanter sur les gestes [#color=erreur, style=popularite]
+    Joueur: 80 % rien qu'en éteignant la lumière ? Alors j'éteins mon écran, et la planète est sauvée ! [#expression=respond]
+    Léa: Ahah... mais tu ne réponds pas à ma question : cette étude, tu en penses quoi ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Une blague ne remplace pas un argument.) [#reaction=default]
+    => p3_e2_choix
+# Preuve : etude_carbone4
+- Présenter une preuve [#color=preuve, evidence=etude_carbone4]
+    if Debat.last_evidence_correct
+        Joueur: L'étude s'appelle « Faire sa part ? », elle date de 2019. [#expression=present_proof]
+        Joueur: Elle dit que les gestes individuels réalistes font baisser notre empreinte d'environ 25 %.
+        Joueur: Et jusqu'à 45 % avec un effort vraiment héroïque. Le reste dépend de l'État et des entreprises.
+        Léa: Oh... Donc c'est l'inverse de ce que je disais. Les gestes, c'est un quart, pas 80 %. [#expression=prooven_wrong, reaction=default]
+        Léa: Mais un quart, c'est déjà énorme ! Faut quand même les faire, hein. Bon, je me suis plantée, désolée.
+        => p3_e4
+    else
+        Joueur: Cette étude dit le contraire de ce que tu racontes ! [#expression=present_proof]
+        Léa: Cette étude parle d'autre chose, non ? Je ne vois pas le rapport avec les petits gestes. [#expression=argue, reaction=respond_wrong]
+        Joueur: (Ce n'est pas le bon document.) [#reaction=default]
+        => p3_e2_choix
+
+# --- Argument 3.3 : l'empreinte carbone (preuve : empreinte_carbone). Deux bonnes réponses.
+~ p3_e4
+Léa: En tout cas, un Français émet en moyenne autour de 20 tonnes de CO2 par an ! [#expression=argue, reaction=shock]
+Léa: Et pour tenir les objectifs climat, il faudrait descendre vers 2 tonnes.
+=> p3_e4_choix
+
+~ p3_e4_choix
+Joueur: 20 tonnes par an... C'est vraiment le chiffre ? [#expression=shock]
+Joueur: Il me reste peu de temps pour réagir !
+# Bonne réponse, rigoureuse : que mesure ce chiffre ?
+- Demander le périmètre [#color=credibilite]
+    Joueur: 20 tonnes, ça me semble énorme. Tu parles de l'empreinte moyenne d'un Français, importations comprises ? Quelle est ta source ? [#expression=respond]
+    Léa: Hum... Je crois ? Je mélange peut-être avec un autre pays. Bonne idée de vérifier ! [#reaction=default]
     => fin_phase3
-# Crédibilité
-- Vérifier le chiffre [#color=credibilite]
-    Joueur: 20 tonnes, ça me semble beaucoup. On vérifie avant de s'affoler ?
-    Léa: Bonne idée... Je ne voudrais pas affoler tout le monde pour un chiffre faux.
+# Bonne réponse, percutante : donner le bon ordre de grandeur
+- Avancer le chiffre de 9 t [#color=popularite]
+    Joueur: 20 tonnes ? Je crois qu'on est plutôt autour de 9 tonnes par Français. Tu confonds sûrement avec un autre pays ! [#expression=appeal]
+    Léa: Plutôt 9 ? Possible... Tu as peut-être raison. [#reaction=default]
     => fin_phase3
+# Mauvaise réponse : dramatiser un chiffre faux
+- Dramatiser le chiffre [#color=erreur, style=popularite]
+    Joueur: 20 tonnes ! C'est catastrophique : il faut tout interdire dès demain, voitures, avions, viande ! [#expression=respond]
+    Léa: Tout interdire ? Je n'ai jamais dit ça ! Et ce chiffre, il n'est même pas sûr... [#expression=argue, reaction=respond_wrong]
+    Joueur: (J'ai dramatisé un chiffre qui est peut-être faux.) [#reaction=default]
+    => p3_e4_choix
+# Mauvaise réponse : tout valider sans vérifier
+- Valider ses objectifs [#color=erreur, style=credibilite]
+    Joueur: Passer de 20 à 2 tonnes, c'est l'objectif, très bien. Je valide ces chiffres. [#expression=respond]
+    Léa: Tu valides ? Même le 20 ? Attends, je ne suis pas sûre de ce chiffre moi-même... [#expression=argue, reaction=respond_wrong]
+    Joueur: (Valider des chiffres sans les vérifier : encore raté.) [#reaction=default]
+    => p3_e4_choix
 # Preuve : empreinte_carbone
 - Présenter une preuve [#color=preuve, evidence=empreinte_carbone]
     if Debat.last_evidence_correct
-        Joueur: Les chiffres officiels parlent d'environ 9 tonnes de CO2 par an et par Français, importations comprises.
+        Joueur: Les chiffres officiels parlent d'environ 9 tonnes de CO2 par an et par Français, importations comprises. [#expression=present_proof]
         Joueur: Et l'objectif pour tenir le climat, c'est 2 tonnes. Donc pas 20.
-        Léa: Ah... 9 tonnes. J'ai dû confondre avec les États-Unis, là-bas c'est plus du double !
+        Léa: Ah... 9 tonnes. J'ai dû confondre avec un autre pays, là-bas c'est plus du double ! [#expression=prooven_wrong, reaction=default]
         Léa: Bon, 9 tonnes, ça reste beaucoup trop. Merci pour la correction !
         => fin_phase3
     else
-        Joueur: Voilà un document qui prouve que tu exagères !
-        Léa: Il parle de combien de CO2 par Français, ton document ? Je ne vois pas le chiffre...
-        Joueur: (Ce n'est pas le bon document.)
-        => p3_e2_choix
-# Mauvaise réponse
-- Changer de sujet [#color=erreur]
-    Joueur: Au fait, quelqu'un a une bonne recette de crêpes ?
-    Léa: Euh... Les crêpes ? On parlait d'empreinte carbone, là !
-    Joueur: (Concentre-toi...)
-    => p3_e2_choix
+        Joueur: Voilà un document qui prouve que tu exagères ! [#expression=present_proof]
+        Léa: Il parle de combien de CO2 par Français, ton document ? Je ne vois pas le chiffre... [#expression=argue, reaction=respond_wrong]
+        Joueur: (Ce n'est pas le bon document.) [#reaction=default]
+        => p3_e4_choix
 
 ~ fin_phase3
 Joueur: Donc : les gestes de chacun comptent, mais le reste est collectif.
@@ -320,45 +382,31 @@ Léa: Tout le monde doit s'y mettre, mais pas que les citoyens. Ok, je valide !
 ~ phase4
 Joueur: Dernière partie : les transports. Comment on se déplace demain ?
 Léa: En train ! Et à vélo ! J'ai plein d'idées là-dessus.
-=> p4_e1
+=> p4_e3
 
-# --- Argument 4.1 : les trains de nuit du programme (preuve : programme_lea)
-~ p4_e1
-Léa: Et avec mon programme, on ouvre 50 nouvelles lignes de train de nuit d'ici 2027 !
-=> p4_e1_choix
+# --- Argument 4.1 : les trains de nuit du programme (preuve : programme_lea). LE choix où il faut prouver :
+# une seule option. Sans le bon article, grosse perte, mais le débat continue (on ne revient pas au choix).
+~ p4_e3
+Léa: Et avec mon programme, on ouvre 50 nouvelles lignes de train de nuit d'ici 2027 ! C'est écrit dedans ! [#expression=argue, reaction=shock]
+Léa: Je mets au défi n'importe qui de me prouver le contraire !
+=> p4_e3_choix
 
-~ p4_e1_choix
-Joueur: 50 lignes d'ici 2027... C'est ce qui est écrit ?
-Joueur: Il me reste peu de temps pour réagir !
-# Popularité
-- Faire rêver le chat [#color=popularite]
-    Joueur: 50 lignes de train de nuit ! Chat, qui voudrait dormir dans un train pour partir en vacances ?
-    Léa: Moi la première ! Un lit, un paysage qui défile... le rêve !
-    => conclusion
-# Crédibilité
-- Questionner le calendrier [#color=credibilite]
-    Joueur: 50 lignes d'ici 2027, c'est très rapide. C'est vraiment réaliste ?
-    Léa: Hum... C'est ambitieux, je l'admets. Il faudrait que je regarde mon planning.
-    => conclusion
-# Preuve : programme_lea
-- Présenter une preuve [#color=preuve, evidence=programme_lea]
+~ p4_e3_choix
+Joueur: 50 lignes d'ici 2027... Et elle me met au défi. [#expression=shock]
+Joueur: Cette fois, il n'y a qu'une chose à faire : sortir la preuve !
+# Le seul choix. Sans le bon article, le joueur perd gros, mais on passe à la conclusion.
+- Présenter une preuve [#color=preuve, evidence=programme_lea, forced=true]
     if Debat.last_evidence_correct
-        Joueur: Je reprends ton programme, page transports. C'est écrit 10 lignes de nuit, et d'ici 2030.
+        Joueur: Je reprends ton programme, page transports. C'est écrit 10 lignes de nuit, et d'ici 2030. [#expression=present_proof]
         Joueur: Pas 50 en 2027.
-        Léa: Oh là là... Oui. 10 lignes, 2030. J'ai encore mélangé, c'est la soirée des chiffres, là !
+        Léa: Oh là là... Oui. 10 lignes, 2030. J'ai encore mélangé, c'est la soirée des chiffres, là ! [#expression=prooven_wrong, reaction=default]
         Léa: Merci. Faut vraiment que je relise mon programme avant les lives, moi.
         => conclusion
     else
-        Joueur: Regarde ce qui est écrit dans ce document !
-        Léa: Ce n'est pas du tout mon programme, ça. Tu t'es trompé de papier ?
-        Joueur: (Ce n'est pas le bon document.)
-        => p4_e1_choix
-# Mauvaise réponse
-- Quitter le live [#color=erreur]
-    Joueur: Bon, j'en ai marre, je coupe le live et je vais me coucher.
-    Léa: Quoi ? Tu ne vas quand même pas partir en plein débat !
-    Joueur: (Non, il faut que je continue.)
-    => p4_e1_choix
+        Joueur: Euh... Je l'ai lu quelque part, mais je n'ai pas le bon document sous la main. [#expression=respond]
+        Léa: Tu n'as pas la preuve ? Alors tu ne peux pas me contredire : je maintiens, 50 lignes ! [#expression=argue, reaction=respond_wrong]
+        Joueur: (Je n'avais pas le bon article... Ça me coûte cher.) [#reaction=default]
+        => conclusion
 
 # =====================================================================
 # CONCLUSION

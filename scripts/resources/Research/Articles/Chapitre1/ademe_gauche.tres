@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/aube_citoyenne.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_immonde.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["Rapport de l'ADEME sur la rénovation énergétique", 
 is_good_article = true
 evidence_id = &"rapport_ademe"
 verdict = "Article fiable : il cite le rapport de l'ADEME et rappelle que le chiffre dépend d'un budget qui n'a pas été voté."
+title_en = "Home renovations could create up to 200,000 jobs over ten years"
+subtitle_en = "France’s ecological transition agency assesses the potential of the building sector."
+content_en = "In a report published this year, ADEME estimates that upgrading home insulation could create [hl]200,000 jobs[/hl] over [hl]ten years[/hl], particularly in construction and the skilled trades.\n\nThe agency says this scenario [hl]depends on massive public investment[/hl] that Parliament has yet to approve.\n\nTrade unions call it “a historic opportunity to bring jobs back home”."
+sources_en = Array[String](["ADEME report on energy efficiency renovations", "National construction union press release"])
+verdict_en = "Reliable. The article cites ADEME’s report and explains that the figure depends on a budget awaiting approval."

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_immonde.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_europe"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"jeunesse_ue"
+title = "Info politique des jeunes Européens, les réseaux devant la télévision"
+subtitle = "Le Parlement européen a aussi interrogé les jeunes sur la désinformation."
+content = "Dans l’enquête Jeunesse 2024 menée dans les 27 pays de l’UE, les 16–30 ans citent les réseaux sociaux à [hl]42 %[/hl] parmi leurs principales sources d’information politique et sociale, devant la télévision à 39 %.\n\n[hl]76 % pensent avoir rencontré de la désinformation dans les sept derniers jours[/hl]. Cette déclaration ne permet pas de savoir qui a cru un message, l’a partagé ou a changé de vote."
+sources = Array[String](["Parlement européen et Ipsos, enquête Jeunesse 2024, communiqué du 17 février 2025", "europarl.europa.eu/news/fr/press-room/20250210IPR26795"])
+verdict = "Fiable. Le questionnaire mesure l’exposition perçue sur une semaine. Il ne chiffre pas un effet sur le vote."
+title_en = "Social media edges out TV for young Europeans’ political news"
+subtitle_en = "The European Parliament also asked young people about disinformation."
+content_en = "In the 2024 Youth Survey across all 27 EU countries, [hl]42%[/hl] of 16- to 30-year-olds named social media among their main sources for political and social news, ahead of television at 39%.\n\n[hl]76% thought they had encountered disinformation in the previous seven days[/hl]. The answer cannot tell us who believed a post, shared it or changed their vote."
+sources_en = Array[String](["European Parliament and Ipsos, Youth Survey 2024, press release of 17 February 2025", "europarl.europa.eu/news/en/press-room/20250210IPR26795"])
+verdict_en = "Reliable. The question measures perceived exposure over a week. It does not quantify any effect on voting."

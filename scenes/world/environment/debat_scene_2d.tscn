@@ -6,17 +6,67 @@
 [ext_resource type="Texture2D" uid="uid://d8lxy2meinmg" path="res://assets/textures/entities/fond_debat_mousse.png" id="2_yafsj"]
 [ext_resource type="PackedScene" uid="uid://k1kyfktqj5pe" path="res://scenes/world/entities/debat_character.tscn" id="3_char"]
 [ext_resource type="PackedScene" uid="uid://cnnccx42gehs" path="res://scenes/ui/screens/twitch_chat_ui.tscn" id="4_chat"]
-[ext_resource type="Texture2D" uid="uid://c218c257qilt7" path="res://assets/textures/entities/lea.png" id="4_yafsj"]
+[ext_resource type="Texture2D" uid="uid://bmlsaevgkinvj" path="res://assets/textures/entities/MC_sondage.png" id="4_t7o88"]
+[ext_resource type="Texture2D" uid="uid://cew5i3x3rppq" path="res://assets/textures/entities/MC.png" id="5_aafps"]
+[ext_resource type="Texture2D" uid="uid://up77i5g41lga" path="res://assets/textures/entities/MC_papier.png" id="6_lkb5w"]
+[ext_resource type="Texture2D" uid="uid://dsmc3f7isplbt" path="res://assets/textures/entities/MC_bras_tendu.png" id="7_b8mtu"]
+[ext_resource type="Texture2D" uid="uid://bur265spox23q" path="res://assets/textures/entities/MC_bras_tendu_choque.png" id="8_qiwtu"]
 [ext_resource type="Texture2D" uid="uid://dnpmgs4sjvkal" path="res://assets/textures/entities/Micro.png" id="8_yafsj"]
+[ext_resource type="Texture2D" uid="uid://c1k83g0cep2ds" path="res://assets/textures/entities/MC_choque.png" id="9_taksd"]
+[ext_resource type="Texture2D" uid="uid://dhksbokpvmwus" path="res://assets/textures/ui/podcast.png" id="14_aafps"]
+[ext_resource type="AudioStream" uid="uid://c8ra4a6l5hfql" path="res://assets/audio/sfx/decision_sound.mp3" id="14_decision"]
+[ext_resource type="AudioStream" uid="uid://claskcambmafl" path="res://assets/audio/sfx/wrong_answer.mp3" id="15_wrong"]
+[ext_resource type="AudioStream" uid="uid://dps2chjobm0r1" path="res://assets/audio/sfx/gauge_recovery.mp3" id="16_recovery"]
+[ext_resource type="AudioStream" uid="uid://bpbp4703mrglh" path="res://assets/audio/sfx/win_sound.mp3" id="17_win"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_vio4q"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_4x1x8"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_yafsj")
+"texture": ExtResource("4_t7o88")
+}],
+"loop": 1,
+"name": &"appeal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_aafps")
 }],
 "loop": 1,
 "name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_lkb5w")
+}],
+"loop": 1,
+"name": &"present_proof",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_b8mtu")
+}],
+"loop": 1,
+"name": &"respond",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_qiwtu")
+}],
+"loop": 1,
+"name": &"respond_wrong",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_taksd")
+}],
+"loop": 1,
+"name": &"shock",
 "speed": 5.0
 }]
 
@@ -28,18 +78,21 @@ texture_filter = 3
 scale = Vector2(1.455, 1.455)
 texture = ExtResource("2_yafsj")
 
+[node name="Podcast" type="Sprite2D" parent="BGSprite2D" unique_id=558725602]
+position = Vector2(2.7491434, -142.26804)
+scale = Vector2(0.32085198, 0.32085198)
+texture = ExtResource("14_aafps")
+
 [node name="PlayerCharacter" parent="." unique_id=1204120001 instance=ExtResource("3_char")]
 unique_name_in_owner = true
 position = Vector2(-520, 107)
 character_name = "Joueur"
+sprite_frames = SubResource("SpriteFrames_4x1x8")
 flip_sprite = true
 
 [node name="OpponentCharacter" parent="." unique_id=1204120002 instance=ExtResource("3_char")]
 unique_name_in_owner = true
 position = Vector2(520, 17)
-character_name = "Léa"
-sprite_frames = SubResource("SpriteFrames_vio4q")
-flip_sprite = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=46604853]
 
@@ -85,7 +138,27 @@ scale = Vector2(0.248, 0.248)
 texture = ExtResource("8_yafsj")
 
 [node name="Micro2" type="Sprite2D" parent="." unique_id=1783393268]
-position = Vector2(-314.99997, 229.99998)
+position = Vector2(-314.99997, 162)
 scale = Vector2(0.248, 0.248)
 texture = ExtResource("8_yafsj")
 flip_h = true
+
+[node name="DecisionSound" type="AudioStreamPlayer" parent="." unique_id=1204120101]
+unique_name_in_owner = true
+stream = ExtResource("14_decision")
+bus = &"SFX"
+
+[node name="WrongAnswerSound" type="AudioStreamPlayer" parent="." unique_id=1204120102]
+unique_name_in_owner = true
+stream = ExtResource("15_wrong")
+bus = &"SFX"
+
+[node name="GaugeRecoverySound" type="AudioStreamPlayer" parent="." unique_id=1204120103]
+unique_name_in_owner = true
+stream = ExtResource("16_recovery")
+bus = &"SFX"
+
+[node name="WinSound" type="AudioStreamPlayer" parent="." unique_id=1204120104]
+unique_name_in_owner = true
+stream = ExtResource("17_win")
+bus = &"SFX"

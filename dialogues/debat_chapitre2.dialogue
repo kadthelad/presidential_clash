@@ -1,0 +1,307 @@
+~ start
+Joueur: Salut le chat ! Ce soir, j’ai invité l’homme qui a réussi à faire tenir les inégalités dans un clip de douze secondes.
+Marcus: Onze. La dernière seconde, c’est le lien vers ma formation. Marcus Vance, enchanté. [#expression=smug]
+Joueur: Ton titre, c’était « Les garçons, on vous ment ». On va prendre un peu plus de onze secondes.
+Marcus: Tant que tu laisses tourner la caméra quand tu perds. [#expression=appeal]
+=> phase1
+
+~ phase1
+Joueur: On commence par les salaires. Deux chiffres dans ton clip, un seul sur la miniature.
+Marcus: Le plus petit. Ça change, hein ? [#expression=smug]
+=> p1_e1
+
+~ p1_e1
+Marcus: En France en 2023, 22,2 % de moins pour les femmes dans le privé. Facile, elles travaillent moins d’heures. [#expression=argue]
+Marcus: Mets tout le monde à temps plein et l’écart disparaît. [#expression=smug]
+=> p1_e1_choix
+
+~ p1_e1_choix
+Joueur: (Le revenu de l’année et le salaire à temps plein… Il vient de passer de l’un à l’autre.)
+- Réclamer le deuxième taux [#color=credibilite]
+    Joueur: Alors donne-nous le chiffre après correction des heures. Tu viens de nous en donner un seul. [#expression=respond]
+    Marcus: J’ai coupé cette partie. Trop de chiffres, les gens décrochent.
+    => p1_e2
+- Retrouver la coupe [#color=popularite]
+    Joueur: Chat, à la huitième seconde, sa tasse change de main. C’est là qu’est passé le calcul à temps plein ? [#expression=appeal]
+    Marcus: Bien vu pour le montage. Il reste un écart, mais attends la suite.
+    => p1_e2
+- Garder 22,2 % à temps plein [#color=erreur, style=credibilite]
+    Joueur: Les 22,2 % sont déjà calculés à temps plein. [#expression=respond]
+    Marcus: Relis la légende. C’est ce qu’elles ont touché sur l’année. [#expression=smug, reaction=respond_wrong]
+    Joueur: (J’ai confondu les deux colonnes.) [#reaction=default]
+    => p1_e1_choix
+- Présenter une preuve [#color=preuve, evidence=revenu_annuel]
+    if Debat.last_evidence_correct
+        Joueur: Voici les deux colonnes de l’Insee. En 2023, 22,2 % sur l’année et encore 14,2 % en équivalent temps plein. [#expression=present_proof]
+        Marcus: D’accord, les heures n’expliquent pas tout. Maintenant, compare les métiers. [#expression=countered]
+        => p1_e2
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Ce document ne compare pas le revenu annuel et le temps plein. Tu as les deux colonnes ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p1_e1_choix
+
+~ p1_e2
+Marcus: Même emploi, même établissement, il reste 3,8 % selon l’Insee. Voilà le chiffre que j’ai mis en gros. [#expression=argue]
+Marcus: Donc la discrimination salariale, dossier classé. [#expression=smug, reaction=shock]
+=> p1_e2_choix
+
+~ p1_e2_choix
+Joueur: (Le chiffre existe. C’est le « donc » qui m’intéresse.)
+- Distinguer écart et cause [#color=credibilite]
+    Joueur: Les 3,8 % existent. Tu connais l’expérience et l’ancienneté de chacun ? Sans ça, tu ne peux pas isoler la cause. [#expression=respond]
+    Marcus: Je te l’accorde, « dossier classé », c’était pour le titre.
+    => fin_phase1
+- Récuser les 3,8 % [#color=erreur, style=credibilite]
+    Joueur: L’Insee ne donne jamais ce chiffre. Tu l’as inventé. [#expression=respond]
+    Marcus: Cherche « emploi comparable ». Tu veux que je zoome ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Il a bien lu la ligne. Je dois discuter son interprétation.) [#reaction=default]
+    => p1_e2_choix
+- Tout imputer au sexisme [#color=erreur, style=popularite]
+    Joueur: Tes 3,8 %, c’est exactement le prix du sexisme. Merci pour l’aveu ! [#expression=respond]
+    Marcus: Exactement ? Tu as isolé toutes les autres causes en direct ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Je lui reproche d’aller trop vite et je fais pareil.) [#reaction=default]
+    => p1_e2_choix
+- Présenter une preuve [#color=preuve, evidence=emploi_comparable]
+    if Debat.last_evidence_correct
+        Joueur: L’Insee précise que la comparaison couvre environ 40 % des équivalents temps plein. L’expérience peut varier. [#expression=present_proof]
+        Joueur: Impossible d’en déduire le montant exact des discriminations ou de les exclure. [#expression=present_proof]
+        Marcus: Bon. J’aurais dû laisser la note sous le tableau. [#expression=prooven_wrong]
+        => fin_phase1
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Je parle du même emploi dans le même établissement. Où est cette comparaison ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p1_e2_choix
+
+~ fin_phase1
+Joueur: On garde les trois chiffres à l’écran avec leurs légendes.
+Marcus: Ma miniature va être chargée. [#expression=appeal]
+=> phase2
+
+~ phase2
+Marcus: Parlons aussi de ce qu’on fait gratuitement.
+Joueur: Bonne idée. Qui a pensé à prendre rendez-vous chez le dentiste pour les enfants ?
+=> p2_e1
+
+~ p2_e1
+Marcus: Chez moi, on coche chacun la moitié des cases sur l’appli. La charge mentale, c’est réglé pour ma génération. [#expression=smug]
+=> p2_e1_choix
+
+~ p2_e1_choix
+Joueur: (Qui a fait la liste ? Et depuis quand son couple représente tout le monde ?)
+- Qui a créé les cases ? [#color=popularite]
+    Joueur: Les cases arrivent toutes seules ? Ou quelqu’un vérifie le frigo, prévoit les repas et écrit la liste ? [#expression=appeal]
+    Marcus: C’est ma copine qui prépare la liste le dimanche. Bon, je vois où tu veux en venir.
+    => p2_e2
+- Compter les cases cochées [#color=erreur, style=credibilite]
+    Joueur: Si vous cochez autant de cases, vous portez forcément la même charge. [#expression=respond]
+    Marcus: Même si je coche « sortir le pain » et elle « organiser les vacances » ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Une case ne dit rien de l’effort.) [#reaction=default]
+    => p2_e1_choix
+- Présenter une preuve [#color=preuve, evidence=temps_domestique]
+    if Debat.last_evidence_correct
+        Joueur: En 2010, l’Insee trouvait 4 h 01 de travail domestique contre 2 h 13 dans la population étudiée. [#expression=present_proof]
+        Joueur: Pour savoir où on en est, il faut une enquête récente qui mesure aussi l’organisation. [#expression=present_proof]
+        Marcus: D’accord, mon calendrier ne suffit pas pour parler d’une génération. [#expression=countered]
+        => p2_e2
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Tu vois une durée de travail domestique là-dessus ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p2_e1_choix
+
+~ p2_e2
+Marcus: Tu tiens un débat ou tu demandes la permission de parler ? Un vrai mec assume, il ne se justifie pas. [#expression=appeal, reaction=shock]
+=> p2_e2_choix
+
+~ p2_e2_choix
+Joueur: (Il essaie de me faire passer une audition. Si je joue le jeu, on perd le sujet.)
+- Revenir à la répartition [#color=credibilite]
+    Joueur: Ma virilité ne te dira pas qui prévoit les repas. Quelle tâche d’organisation as-tu prise cette semaine ? [#expression=respond]
+    Marcus: Les courses du samedi. Et oui, il faut du temps pour les prévoir. [#expression=argue]
+    => p2_e3
+- Retourner le défi [#color=erreur, style=popularite]
+    Joueur: Un vrai mec sait faire sa lessive. Tu veux qu’on appelle ta mère ? [#expression=respond]
+    Marcus: On devait compter les tâches et tu veux faire le procès de ma famille ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Il m’a fait adopter son test de virilité.) [#reaction=default]
+    => p2_e2_choix
+- Sonder le chat sur Marcus [#color=erreur, style=credibilite]
+    Joueur: On va demander au chat si tu es un bon compagnon. [#expression=respond]
+    Marcus: Combien de personnes ici vivent avec moi ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Un vote de popularité ne mesure pas ce qu’il fait chez lui.) [#reaction=default]
+    => p2_e2_choix
+
+~ p2_e3
+Marcus: En ligne aussi, les garçons prennent des coups. Chez les Américains de 15 à 17 ans, Pew trouve 44 % pour les garçons. [#expression=argue]
+Marcus: Donc aucune différence avec les filles. On en fait juste plus de bruit. [#expression=smug]
+=> p2_e3_choix
+
+~ p2_e3_choix
+Joueur: (Il manque la moitié de la comparaison.)
+- Demander le taux des filles [#color=credibilite]
+    Joueur: Oui, les garçons sont touchés. Pour conclure à l’égalité, il te faut le taux des filles du même âge. [#expression=respond]
+    Marcus: J’ai la ligne juste au-dessus. Elle est plus haute, effectivement.
+    => fin_phase2
+- Minimiser les 44 % [#color=erreur, style=popularite]
+    Joueur: Moins de la moitié ? Alors les garçons n’ont pas vraiment de problème. [#expression=respond]
+    Marcus: Tu l’expliques comment aux garçons qui se font harceler ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (On peut comparer sans effacer des victimes.) [#reaction=default]
+    => p2_e3_choix
+- Présenter une preuve [#color=preuve, evidence=cyber_ados]
+    if Debat.last_evidence_correct
+        Joueur: Chez Pew en 2022, 54 % des filles et 44 % des garçons de 15 à 17 ans rapportent au moins une des six situations. [#expression=present_proof]
+        Marcus: Dix points. Je retire « aucune différence ». On doit aider les deux. [#expression=countered]
+        => fin_phase2
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Où sont les réponses des ados américains sur le harcèlement ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p2_e3_choix
+
+~ fin_phase2
+Joueur: Là, on est d’accord. Et les plateformes, elles leur montrent quoi, à ces ados ?
+=> phase3
+
+~ phase3
+Marcus: Moi j’enseigne la discipline. Les pompes, le réveil à six heures, la confiance en soi. [#expression=argue]
+Joueur: Et juste après tes vidéos, le fil recommande quoi ?
+=> p3_e1
+
+~ p3_e1
+Marcus: Si ton fil dénigre les femmes, c’est que tu l’as demandé. L’algorithme se contente de te tendre un miroir. [#expression=smug]
+=> p3_e1_choix
+
+~ p3_e1_choix
+Joueur: (Un miroir ou un ampli ? Il me faudrait un test avec des comptes suivis plusieurs jours.)
+- Qui choisit la suite ? [#color=popularite]
+    Joueur: J’ai demandé comment sortir de la solitude. Où est le bouton « maintenant, méprise les femmes » ? [#expression=appeal]
+    Marcus: Il n’y a pas de bouton. Oui, la plateforme choisit la suite.
+    => p3_e2
+- Assimiler vues et adhésion [#color=erreur, style=credibilite]
+    Joueur: Si un garçon voit 56 % de vidéos misogynes, il a 56 % de chances de le devenir. [#expression=respond]
+    Marcus: Tu mesures une opinion ou tu comptes des vidéos ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Je viens de changer d’unité.) [#reaction=default]
+    => p3_e1_choix
+- Présenter une preuve [#color=preuve, evidence=recommandations_test]
+    if Debat.last_evidence_correct
+        Joueur: Sur les comptes tests de l’UCL et du Kent, la part de vidéos misogynes recommandées passe de 13 à 56 % en cinq jours. [#expression=present_proof]
+        Joueur: C’est une amplification sur ces profils. On n’a pas sondé tous les garçons. [#expression=present_proof]
+        Marcus: OK, sur ces comptes, le miroir grossit. Mais ça change vraiment un vote ? [#expression=angry]
+        => p3_e2
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Je veux voir un test des recommandations TikTok. Il est où ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p3_e1_choix
+
+~ p3_e2
+Marcus: Passe Instagram et Facebook en ordre chronologique et en trois mois les camps politiques se rapprochent. Garanti. [#expression=appeal]
+=> p3_e2_choix
+
+~ p3_e2_choix
+Joueur: (Il vient de promettre le résultat d’une expérience. Quelqu’un l’a déjà faite.)
+- Séparer fil et opinions [#color=credibilite]
+    Joueur: Le tri change les publications vues. Tu as mesuré aussi les opinions des participants ? [#expression=respond]
+    Marcus: J’ai regardé mon propre fil. Pour les opinions, d’accord, je vais vite.
+    => p3_e3
+- Généraliser depuis TikTok [#color=erreur, style=credibilite]
+    Joueur: On connaît le résultat sur TikTok. On peut en déduire le vote des utilisateurs d’Instagram. [#expression=respond]
+    Marcus: Autre plateforme, autre question. Tu fais le grand écart. [#expression=smug, reaction=respond_wrong]
+    Joueur: (Il me faut la bonne expérience.) [#reaction=default]
+    => p3_e2_choix
+- Présenter une preuve [#color=preuve, evidence=polarisation_fil]
+    if Debat.last_evidence_correct
+        Joueur: Pendant la campagne américaine de 2020, le fil chronologique a changé les contenus vus sur ces deux plateformes. [#expression=present_proof]
+        Joueur: En trois mois, aucun changement significatif de la polarisation mesurée. [#expression=present_proof]
+        Marcus: Je remballe la garantie. Trois mois, ça reste court. [#expression=countered]
+        => p3_e3
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Je te parle d’un essai du fil chronologique pendant une élection. [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p3_e2_choix
+
+~ p3_e3
+Marcus: Bon, alors puisqu’ils n’ont pas trouvé d’effet, aucun algorithme ne peut polariser qui que ce soit. [#expression=smug]
+=> p3_e3_choix
+
+~ p3_e3_choix
+Joueur: (Il passe de trois mois sur deux plateformes à une règle universelle.)
+- Limiter la conclusion [#color=credibilite]
+    Joueur: On peut dire ce qui a été détecté dans ces conditions. On ne sait pas ce qui se passerait sur cinq ans ou ailleurs. [#expression=respond]
+    Marcus: Tu gardes toujours la petite ligne en bas, toi.
+    => fin_phase3
+- Confirmer un effet nul [#color=erreur, style=credibilite]
+    Joueur: Exactement. Un résultat non significatif prouve un effet nul. [#expression=respond]
+    Marcus: Même un tout petit effet, ils auraient forcément pu le voir ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Un effet peut être trop faible pour être détecté.) [#reaction=default]
+    => p3_e3_choix
+- Garantir l’effet inverse [#color=erreur, style=popularite]
+    Joueur: Si on avait prolongé d’un mois, le résultat aurait forcément changé ! [#expression=respond]
+    Marcus: Tu connais déjà les résultats du mois qu’ils n’ont pas étudié ? [#expression=smug, reaction=respond_wrong]
+    Joueur: (Je viens d’inventer la suite.) [#reaction=default]
+    => p3_e3_choix
+
+~ fin_phase3
+Joueur: Je garde la petite ligne. Et je propose qu’on lise celle sous ton dernier sondage.
+=> phase4
+
+~ phase4
+Marcus: Parlons de ceux qui font vraiment la politique aujourd’hui. Les créateurs. [#expression=smug]
+=> p4_e1
+
+~ p4_e1
+Marcus: En 2024, 37 % des jeunes adultes américains s’informaient régulièrement chez les influenceurs. Ils nous font plus confiance qu’aux journaux. [#expression=argue]
+=> p4_e1_choix
+
+~ p4_e1_choix
+Joueur: (Est-ce que regarder une chaîne veut dire qu’on la croit ?)
+- Je te regarde, moi aussi [#color=popularite]
+    Joueur: Je regarde tous tes clips pour les vérifier. Tu me comptes dans tes fans ? [#expression=appeal]
+    Marcus: T’es surtout mon abonné le plus assidu. D’accord, c’est différent. [#expression=appeal]
+    => p4_e2
+- Déduire la part de la presse [#color=erreur, style=credibilite]
+    Joueur: Donc les 63 % restants font davantage confiance à la presse. [#expression=respond]
+    Marcus: Tu ne leur as même pas demandé s’ils lisaient un journal. [#expression=smug, reaction=respond_wrong]
+    Joueur: (Les deux sources peuvent se recouper.) [#reaction=default]
+    => p4_e1_choix
+- Présenter une preuve [#color=preuve, evidence=info_createurs]
+    if Debat.last_evidence_correct
+        Joueur: Pew demande aux 18–29 ans américains s’ils s’informent régulièrement de cette façon. Aucune comparaison de confiance ici. [#expression=present_proof]
+        Marcus: D’accord pour la confiance. Mais pour l’influence, j’ai mieux. [#expression=countered]
+        => p4_e2
+    else
+        Joueur: Regarde ce passage. [#expression=present_proof]
+        Marcus: Tu as le tableau de Pew sur les créateurs d’actualité ? [#expression=smug, reaction=respond_wrong]
+        Joueur: (Ce document ne répond pas à la question.) [#reaction=default]
+        => p4_e1_choix
+
+~ p4_e2
+Marcus: Dans l’Union européenne, 76 % des jeunes ont changé de vote après une intox. C’est le Parlement européen qui le dit. [#expression=smug, reaction=shock]
+Marcus: Si tu contestes, montre la question. Maintenant. [#expression=argue]
+=> p4_e2_choix
+
+~ p4_e2_choix
+Joueur: (La capture recadrée ou l’enquête originale… Il me faut la question sur les sept derniers jours.)
+- Présenter une preuve [#color=preuve, evidence=jeunesse_ue, forced=true]
+    if Debat.last_evidence_correct
+        Joueur: L’enquête Jeunesse 2024 porte sur les 16–30 ans des 27 pays de l’UE. Les 76 % pensent avoir vu de la désinformation en sept jours. [#expression=present_proof]
+        Joueur: On leur demandait ce qu’ils avaient vu. Ta légende invente ce qu’ils ont fait dans l’isoloir. [#expression=present_proof]
+        Marcus: … Envoie-moi le lien. Je vais corriger la légende devant le chat. [#expression=angry]
+        => fin_phase4
+    else
+        Joueur: Je n’ai pas le questionnaire sous la main. Je ne peux pas confirmer ce que mesure ce chiffre. [#expression=respond]
+        Marcus: Tu n’as pas la question sous les yeux. Le graphique reste en ligne. [#expression=smug, reaction=respond_wrong]
+        Joueur: (Sans le document, je n’ai pas pu le corriger. Ça me coûte cher.) [#reaction=default]
+        => conclusion
+
+~ fin_phase4
+Joueur: On épingle la source avec la correction. Les gens qui verront le clip demain pourront vérifier.
+=> conclusion
+
+~ conclusion
+Joueur: Marcus, tes onze secondes sont écoulées.
+Marcus: Et toi, t’as réussi à faire lire une note de bas de page à tout un chat. [#expression=appeal]
+Joueur: Merci le chat ! Avant de partager un sondage, cherchez la question. À la prochaine !
+=> END

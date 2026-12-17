@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="Investigation" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Investigation.gd" id="1_inv"]
+[ext_resource type="Script" path="res://scripts/classes/Research/Recommendation.gd" id="2_rec"]
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="3_art"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_revenus.tres" id="c2_revenus"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_primes.tres" id="c2_primes"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_poste.tres" id="c2_poste"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_corvees.tres" id="c2_corvees"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_harcelement.tres" id="c2_harcelement"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_planning.tres" id="c2_planning"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_bascule.tres" id="c2_bascule"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_fil.tres" id="c2_fil"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_chrono.tres" id="c2_chrono"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_createurs.tres" id="c2_createurs"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_sondage.tres" id="c2_sondage"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre2/c2_europe.tres" id="c2_europe"]
+
+[sub_resource type="Resource" id="rec0"]
+script = ExtResource("2_rec")
+title = "Salaires, temps de travail et postes comparables"
+title_en = "Pay, working time and comparable jobs"
+articles = Array[ExtResource("3_art")]([ExtResource("c2_revenus"), ExtResource("c2_primes"), ExtResource("c2_poste")])
+
+[sub_resource type="Resource" id="rec1"]
+script = ExtResource("2_rec")
+title = "Charge mentale, tâches et cyberharcèlement"
+title_en = "Mental load, chores and cyberbullying"
+articles = Array[ExtResource("3_art")]([ExtResource("c2_corvees"), ExtResource("c2_harcelement"), ExtResource("c2_planning")])
+
+[sub_resource type="Resource" id="rec2"]
+script = ExtResource("2_rec")
+title = "Masculinisme, algorithmes et polarisation"
+title_en = "Manosphere content, algorithms and polarisation"
+articles = Array[ExtResource("3_art")]([ExtResource("c2_bascule"), ExtResource("c2_fil"), ExtResource("c2_chrono")])
+
+[sub_resource type="Resource" id="rec3"]
+script = ExtResource("2_rec")
+title = "Jeunes, influenceurs et désinformation politique"
+title_en = "Young voters, influencers and disinformation"
+articles = Array[ExtResource("3_art")]([ExtResource("c2_createurs"), ExtResource("c2_sondage"), ExtResource("c2_europe")])
+
+[resource]
+script = ExtResource("1_inv")
+title = "Égalité femmes-hommes et réseaux sociaux, qui influence les jeunes ?"
+title_en = "Gender equality and social media — who shapes young people’s views?"
+description = "Marcus Vance, coach masculiniste, affirme que son fil reflète ce que pensent les jeunes. Il aime les chiffres qui claquent. Vérifie les comparaisons de salaires, le travail domestique et les violences en ligne.\n\nRetrouve les expériences sur les algorithmes et surtout la question posée aux jeunes de l’Union européenne sur la désinformation. Tu devras pouvoir la citer en direct."
+description_en = "Manosphere coach Marcus Vance claims his feed reflects what young people think. He loves a headline number. Check the pay comparisons, domestic work figures and online abuse surveys.\n\nFind the experiments on algorithms and, above all, the question young people in the EU were asked about disinformation. You’ll need to cite it on air."
+recommendations = Array[ExtResource("2_rec")]([SubResource("rec0"), SubResource("rec1"), SubResource("rec2"), SubResource("rec3")])

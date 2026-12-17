@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/cygne_enchaine.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_corvees"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"temps_domestique"
+title = "Qui pense à racheter la lessive ?"
+subtitle = "Le chronomètre mesure les corvées plus facilement que la charge mentale."
+content = "Dans l’enquête Emploi du temps de 2010, le temps domestique quotidien atteignait en moyenne [hl]4 h 01 pour les femmes et 2 h 13 pour les hommes[/hl] de 15 à 60 ans en France métropolitaine, hors étudiants et retraités.\n\nPréparer le dîner prend du temps. Anticiper toute la semaine de menus demande aussi de l’attention. Ces durées anciennes ne chiffrent [hl]ni la charge mentale ni le partage actuel[/hl] dans chaque foyer."
+sources = Array[String](["Insee, enquête Emploi du temps 2009-2010, fiche sur le temps domestique", "insee.fr/fr/statistiques/fichier/1378846/lo_oldcol_01.pdf"])
+verdict = "Fiable. Les moyennes datent de 2010. L’article délimite la population et distingue temps mesuré et travail d’anticipation."
+title_en = "Who remembers to buy detergent?"
+subtitle_en = "Chores are easier to time than the mental load of planning them."
+content_en = "In the 2010 time use survey, women averaged [hl]4 hours 1 minute of domestic work a day, versus 2 hours 13 minutes for men[/hl]. The figures cover ages 15–60 in mainland France, excluding students and retirees.\n\nCooking dinner takes time. Planning a week of meals takes attention too. These old figures measure [hl]neither the mental load nor today’s division of labour[/hl] in individual homes."
+sources_en = Array[String](["INSEE, 2009–10 Time Use Survey, domestic work table", "insee.fr/fr/statistiques/fichier/1378846/lo_oldcol_01.pdf"])
+verdict_en = "Reliable. The article dates the averages, specifies the population and separates time spent from the work of planning."

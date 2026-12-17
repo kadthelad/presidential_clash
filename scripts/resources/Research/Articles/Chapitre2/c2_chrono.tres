@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/quiproquo.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_chrono"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"polarisation_fil"
+title = "Remettre le fil à l’heure ne réconcilie pas forcément les électeurs"
+subtitle = "Une expérience américaine invite à la prudence sur les remèdes à la polarisation."
+content = "Pendant la campagne américaine de 2020, des chercheurs ont attribué à certains participants un [hl]fil chronologique[/hl] sur Facebook ou Instagram. Les contenus vus ont changé, avec notamment plus de politique.\n\nSur [hl]trois mois[/hl], l’équipe n’a détecté [hl]aucun changement significatif de la polarisation[/hl] mesurée. La portée du résultat reste limitée à ces conditions."
+sources = Array[String](["Guess et coll., Science, 2023, expérience sur les fils en période électorale", "pubmed.ncbi.nlm.nih.gov/37498999/"])
+verdict = "Fiable. L’expérience distingue exposition et opinion. Un effet non détecté sur trois mois peut exister dans un autre contexte."
+title_en = "Restoring chronological feeds may not bring voters together"
+subtitle_en = "A US experiment suggests caution about quick fixes for polarisation."
+content_en = "During the 2020 US election campaign, researchers assigned some participants a [hl]chronological feed[/hl] on Facebook or Instagram. What they saw changed, including an increase in political content.\n\nOver [hl]three months[/hl], the team detected [hl]no significant change in measured polarisation[/hl]. The finding applies to those specific conditions."
+sources_en = Array[String](["Guess et al., Science, 2023, election campaign feed experiment", "pubmed.ncbi.nlm.nih.gov/37498999/"])
+verdict_en = "Reliable. The researchers distinguished exposure from opinion. An effect undetected over three months may still occur elsewhere."

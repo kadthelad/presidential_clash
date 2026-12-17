@@ -20,7 +20,12 @@ const EMOTE_CATEGORY := "spam_emotes"
 const RECENT_MESSAGES_MEMORY := 12
 
 @export_group("Données")
-@export var messages_json: JSON = preload("res://data/chat/Messages_1.json")
+## Le débat affecte les messages après le _ready des enfants, et lors d'un changement de langue.
+var messages_json: JSON:
+	set(value):
+		messages_json = value
+		_messages = value.data.get("messages", {}) if value and value.data is Dictionary else {}
+		_recent_messages.clear()
 @export var pseudos_json: JSON = preload("res://data/chat/Pseudos.json")
 
 @export_group("Spectateurs")
@@ -109,11 +114,6 @@ func get_reaction_size(min_count: int = 2, max_count: int = 6) -> int:
 	return clampi(roundi(_chatters.size() * randf_range(0.2, 0.5)), min_count, max_count)
 
 func _load_data() -> void:
-	if messages_json and messages_json.data is Dictionary:
-		_messages = messages_json.data.get("messages", {})
-	else:
-		push_warning("ChatSimulator : fichier de messages invalide")
-	
 	if pseudos_json and pseudos_json.data is Dictionary:
 		for pseudo: Variant in pseudos_json.data.get("pseudos", []):
 			if pseudo is String and not _available_pseudos.has(pseudo):

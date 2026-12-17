@@ -18,9 +18,14 @@ const FOLDER_OPEN_DURATION := 0.5
 const DESK_COLOR := Color(0.67, 0.6, 0.53)
 const PAPER_COLOR := Color(0.94, 0.94, 0.94)
 const INK_COLOR := Color(0.1, 0.1, 0.12)
+## Les mots du nom d'un média qui ne comptent pas dans ses initiales.
+const INITIALS_SKIPPED_WORDS: Array[String] = ["le", "la", "les", "l", "et", "de", "du", "des", "d"]
 
 ## Mode sélection : le joueur doit choisir un article à présenter (à régler avant d'ajouter à l'arbre).
 var selection_mode := false
+## Pendant le débat : le joueur DOIT présenter une preuve (le choix n'a pas d'autre option). Le bouton qui ferme le
+## dossier dit alors « je n'ai pas cette preuve » : c'est un échec qui coûte cher, mais le débat continue.
+var forced := false
 
 var selected_article: Article
 
@@ -105,11 +110,11 @@ func _build_ui() -> void:
 		buttons.alignment = BoxContainer.ALIGNMENT_END
 		sheet_box.add_child(buttons)
 
-		var cancel_button := UiKit.make_button(tr("FOLDER_CANCEL"), Color(0.4, 0.4, 0.46))
+		var cancel_button := UiKit.make_button("FOLDER_NO_EVIDENCE" if forced else "FOLDER_CANCEL", Color(0.4, 0.4, 0.46))
 		cancel_button.pressed.connect(func() -> void: cancelled.emit())
 		buttons.add_child(cancel_button)
 
-		_present_button = UiKit.make_button(tr("FOLDER_PRESENT"), UiKit.COLOR_GOOD)
+		_present_button = UiKit.make_button("FOLDER_PRESENT", UiKit.COLOR_GOOD)
 		_present_button.disabled = true
 		_present_button.pressed.connect(func() -> void:
 			if selected_article:
@@ -131,7 +136,7 @@ func _fill_papers() -> void:
 
 	for article: Article in Debat.bullet_hints:
 		var paper := Button.new()
-		paper.text = "%s — %s" % [_get_initials(article), article.title]
+		paper.text = "%s — %s" % [_get_initials(article), article.get_title()]
 		paper.clip_text = true
 		paper.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 		paper.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -185,29 +190,29 @@ func _show_article(article: Article) -> void:
 	if article.media:
 		if article.media.icon:
 			var logo := TextureRect.new()
-			logo.texture = article.media.icon
+			logo.texture = article.media.get_logo(Vector2(110, 44))
 			logo.custom_minimum_size = Vector2(110, 44)
 			logo.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 			logo.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 			media_row.add_child(logo)
-		media_row.add_child(UiKit.make_label(article.media.media_name, 24, article.media.color.darkened(0.15)))
+		media_row.add_child(UiKit.make_label(article.media.media_name, 24, UiKit.readable_on_light(article.media.color)))
 		var bar := ColorRect.new()
 		bar.color = article.media.color
 		bar.custom_minimum_size.y = 8
 		_detail_box.add_child(bar)
 
-	var title := UiKit.make_label(article.title, 26, INK_COLOR)
+	var title := UiKit.make_label(article.get_title(), 26, INK_COLOR)
 	title.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_detail_box.add_child(title)
 
-	if not article.subtitle.is_empty():
-		_detail_box.add_child(UiKit.make_rich_text("[i]%s[/i]" % article.subtitle, 18, Color(0.35, 0.35, 0.4)))
+	if not article.get_subtitle().is_empty():
+		_detail_box.add_child(UiKit.make_rich_text("[i]%s[/i]" % article.get_subtitle(), 18, Color(0.35, 0.35, 0.4)))
 
 	_detail_box.add_child(UiKit.make_rich_text(article.get_display_content(), 19, INK_COLOR))
 
-	if not article.sources.is_empty():
+	if not article.get_sources().is_empty():
 		var sources := "[b]%s[/b]\n" % tr("ARTICLE_SOURCES")
-		for source: String in article.sources:
+		for source: String in article.get_sources():
 			sources += "• %s\n" % source
 		_detail_box.add_child(UiKit.make_rich_text(sources.strip_edges(), 17, Color(0.3, 0.3, 0.35)))
 
@@ -215,10 +220,16 @@ func _show_article(article: Article) -> void:
 func _get_initials(article: Article) -> String:
 	if article.media == null or article.media.media_name.is_empty():
 		return "??"
-	var words := article.media.media_name.split(" ", false)
+	# Les petits mots (« Le », « L' », « et »...) ne comptent pas : « Midi et Quart » donne « MQ », « L'Héro » donne « HÉ »
+	var words: Array[String] = []
+	for word: String in article.media.media_name.replace("'", " ").replace("’", " ").replace("-", " ").split(" ", false):
+		if not INITIALS_SKIPPED_WORDS.has(word.to_lower()):
+			words.append(word)
+	if words.is_empty():
+		return article.media.media_name.substr(0, 2).to_upper()
 	if words.size() >= 2:
 		return (words[0][0] + words[1][0]).to_upper()
-	return article.media.media_name.substr(0, 2).to_upper()
+	return words[0].substr(0, 2).to_upper()
 
 ## Le dossier s'ouvre comme dans l'ancien décor : on joue la feuille d'animation du dossier.
 func _play_open_animation() -> void:
@@ -240,3 +251,9 @@ func _play_open_animation() -> void:
 	tween.tween_method(set_frame, float(FOLDER_LAST_FRAME), 0.0, FOLDER_OPEN_DURATION)
 	tween.tween_property(_folder_cover, "modulate:a", 0.0, 0.15)
 	tween.tween_callback(_folder_cover.queue_free)
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_fill_papers()
+		if Debat.bullet_hints.is_empty():
+			_show_article(null)

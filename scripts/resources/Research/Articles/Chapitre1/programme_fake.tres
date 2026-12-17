@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/actu_choc.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/c_nuls.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["« Des internautes bien informés »"])
 is_good_article = false
 evidence_id = &"programme_lea"
 verdict = "Fake news : les chiffres sont gonflés et la rédaction avoue elle-même ne pas avoir lu le programme."
+title_en = "SHOCKER! Léa Fontaine wants €50 billion and 100 night trains!"
+subtitle_en = "Her “secret” platform revealed."
+content_en = "We read her platform and it’s HUGE! [hl]€50 billion[/hl] for retraining and [hl]100 night train routes[/hl] [hl]by tomorrow morning[/hl]!\n\nThe streamer “wants to bankrupt France”, according to [hl]well-informed internet users[/hl]. Our staff couldn’t get hold of the document, but “everyone’s talking about it”."
+sources_en = Array[String](["“Well-informed internet users”"])
+verdict_en = "Fake news. The figures are inflated and the editors admit they haven’t read the platform."

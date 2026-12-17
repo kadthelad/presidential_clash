@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_marsaillais.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_fil"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"recommandations_test"
+title = "En cinq jours, les vidéos misogynes envahissent le fil"
+subtitle = "Des chercheurs ont testé les recommandations faites à des profils d’adolescents."
+content = "En 2024, une équipe britannique a publié les résultats d’un test de TikTok. Les comptes simulaient des garçons susceptibles de se radicaliser, avec des centres d’intérêt comme la masculinité ou la solitude.\n\nEn cinq jours, la part de vidéos misogynes recommandées est passée [hl]de 13 % à 56 %[/hl]. L’étude compte [hl]des vidéos proposées à ces profils[/hl]. Elle ne dit pas combien de garçons adhèrent à ces idées."
+sources = Array[String](["UCL et université du Kent, étude sur les recommandations de TikTok, 5 février 2024", "ucl.ac.uk/news/2024/feb/social-media-algorithms-amplify-misogynistic-content-teens"])
+verdict = "Fiable. Le test met en évidence une amplification sur des comptes précis. Il ne mesure pas l’opinion de tous les adolescents."
+title_en = "Misogynistic videos flood test feeds in five days"
+subtitle_en = "Researchers tested recommendations for simulated teen accounts."
+content_en = "In 2024 a UK team published results from a TikTok test. The accounts modelled boys considered vulnerable to radicalisation, with interests including masculinity or loneliness.\n\nOver five days the share of misogynistic recommendations rose [hl]from 13% to 56%[/hl]. The study counted [hl]videos shown to those profiles[/hl]. It did not measure how many boys agreed with them."
+sources_en = Array[String](["UCL and University of Kent, TikTok recommendation study, 5 February 2024", "ucl.ac.uk/news/2024/feb/social-media-algorithms-amplify-misogynistic-content-teens"])
+verdict_en = "Reliable. The test shows amplification on specific accounts. It cannot tell us what all teenagers think."

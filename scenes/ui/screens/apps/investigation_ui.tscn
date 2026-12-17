@@ -4,13 +4,10 @@
 [ext_resource type="FontFile" uid="uid://d1au1rdbdrl5o" path="res://assets/fonts/articles_5/CormorantGaramond-VariableFont_wght.ttf" id="2_x0ar0"]
 [ext_resource type="FontFile" uid="uid://ci5xe0ac5gp6q" path="res://assets/fonts/articles_2/NotoSerif-VariableFont_wdth,wght.ttf" id="3_qylas"]
 [ext_resource type="Texture2D" uid="uid://ctb2qsh27c0ho" path="res://assets/icons/Loupe.png" id="4_rkeoo"]
-[ext_resource type="Script" uid="uid://mjbooyfv7044" path="res://scenes/ui/screens/rotating_item.gd" id="5_sldc3"]
-[ext_resource type="Texture2D" uid="uid://dkliipjfospux" path="res://assets/textures/ui/skibidiloading.png" id="6_s818o"]
 [ext_resource type="Texture2D" uid="uid://f00s8tqr0pj1" path="res://assets/icons/ResearchFolder.png" id="7_qylas"]
-[ext_resource type="Texture2D" uid="uid://dcuvqhtltqhc7" path="res://assets/icons/VerifyArticle.png" id="8_rkeoo"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdpoi"]
-bg_color = Color(0.89492244, 0.89492244, 0.8949224, 1)
+bg_color = Color(0.952, 0.962, 0.98, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_duko6"]
 bg_color = Color(0.23753911, 0.23753914, 0.23753902, 1)
@@ -46,71 +43,20 @@ corner_radius_bottom_left = 64
 
 [sub_resource type="LabelSettings" id="LabelSettings_sdpoi"]
 font = ExtResource("2_x0ar0")
-font_size = 90
+font_size = 49
 font_color = Color(0.8745098, 0.09019608, 0.047058824, 1)
-outline_size = 6
+outline_size = 3
 outline_color = Color(0, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
 content_margin_left = 5.0
-bg_color = Color(0.58103293, 0.581033, 0.58103275, 1)
+bg_color = Color(1, 1, 1, 1)
 corner_radius_top_left = 124
 corner_radius_top_right = 124
 corner_radius_bottom_right = 124
 corner_radius_bottom_left = 124
 expand_margin_left = 6.0
 expand_margin_right = 6.0
-
-[sub_resource type="Theme" id="Theme_s44ce"]
-default_font = ExtResource("2_x0ar0")
-default_font_size = 24
-LinkButton/colors/font_color = Color(0.00036868156, 0.22950602, 0.7526127, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sqera"]
-bg_color = Color(0.6830772, 0.6830774, 0.6830771, 1)
-expand_margin_top = 5.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ma2tj"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.35309732, 0.60479313, 0.33713707, 1)
-corner_radius_top_left = 20
-corner_radius_bottom_left = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k8fqt"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.28292447, 0.49560755, 0.26979813, 1)
-corner_radius_top_left = 20
-corner_radius_bottom_left = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7ujwo"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.28292447, 0.49560755, 0.26979813, 1)
-corner_radius_top_left = 20
-corner_radius_bottom_left = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6g76j"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.71431583, 0.31346714, 0.24359882, 1)
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g07ip"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.6147912, 0.25919658, 0.19697633, 1)
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5gdv"]
-content_margin_left = 10.0
-content_margin_right = 10.0
-bg_color = Color(0.6147912, 0.25919658, 0.19697633, 1)
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
 
 [node name="InvestigationUI" type="Control" unique_id=745641952]
 layout_mode = 3
@@ -169,251 +115,168 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_oturi")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_t7725")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_bjdpk")
 disabled = true
-text = "<-"
+text = "←"
+tooltip_text = "WEB_BACK"
 
 [node name="TopSearchBarLineEdit" type="LineEdit" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer" unique_id=1824306019]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/read_only = SubResource("StyleBoxFlat_42qvo")
+theme_override_colors/font_uneditable_color = Color(0.9,0.92,0.96,1)
 placeholder_text = "INVESTIGATION_SEARCH"
 editable = false
 
-[node name="ReasearchContainer" type="ScrollContainer" parent="BGPanel/TopSearchBar" unique_id=1681618548]
-unique_name_in_owner = true
-visible = false
-layout_mode = 2
-size_flags_vertical = 3
 
-[node name="VBoxContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer" unique_id=1273899096]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="GoogoleContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer" unique_id=1478661428]
-layout_mode = 2
-size_flags_horizontal = 0
-size_flags_vertical = 0
-theme_override_constants/margin_left = 22
-theme_override_constants/margin_top = 24
-metadata/_edit_use_anchors_ = true
-
-[node name="MainContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer" unique_id=682238282]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="TitleLabel" type="Label" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer/MainContainer" unique_id=507257559]
-layout_mode = 2
-text = "GOOGOLE"
-label_settings = SubResource("LabelSettings_sdpoi")
-
-[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/GoogoleContainer/MainContainer" unique_id=1738597991]
+[node name="FolderButton" type="Button" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
-theme_override_fonts/font = ExtResource("3_qylas")
-theme_override_styles/normal = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/focus = SubResource("StyleBoxFlat_m8dyk")
-placeholder_text = "INVESTIGATION_SEARCH"
-editable = false
-right_icon = ExtResource("4_rkeoo")
-icon_expand_mode = 2
-right_icon_scale = 0.65
+text = "WEB_FOLDER"
+tooltip_text = "ARTICLE_FOLDER"
+icon = ExtResource("7_qylas")
+theme_override_constants/icon_max_width = 23
 
-[node name="ArticlesContainer" type="MarginContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer" unique_id=1224382496]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/margin_left = 28
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 28
-
-[node name="ArticlesVBoxContainer" type="VBoxContainer" parent="BGPanel/TopSearchBar/ReasearchContainer/VBoxContainer/ArticlesContainer" unique_id=1856352303]
+[node name="Actions" type="MarginContainer" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer"]
 unique_name_in_owner = true
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_bottom = 0
 
-[node name="ArticleContainer" type="MarginContainer" parent="BGPanel/TopSearchBar" unique_id=2038835399]
-unique_name_in_owner = true
-visible = false
+[node name="Row" type="HBoxContainer" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions"]
 layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/margin_left = 10
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
-theme_override_constants/margin_bottom = 10
-
-[node name="GoogoleContainer" type="ScrollContainer" parent="BGPanel" unique_id=734296397]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = 66.0
-offset_right = -28.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="MarginContainer" type="MarginContainer" parent="BGPanel/GoogoleContainer" unique_id=1482406958]
-layout_mode = 2
-size_flags_horizontal = 6
-size_flags_vertical = 6
-theme_override_constants/margin_left = 22
-theme_override_constants/margin_top = 24
-metadata/_edit_use_anchors_ = true
-
-[node name="MainContainer" type="VBoxContainer" parent="BGPanel/GoogoleContainer/MarginContainer" unique_id=841783414]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="TitleLabel" type="Label" parent="BGPanel/GoogoleContainer/MarginContainer/MainContainer" unique_id=335992705]
-layout_mode = 2
-text = "GOOGOLE"
-label_settings = SubResource("LabelSettings_sdpoi")
-
-[node name="SearchbarLineEdit" type="LineEdit" parent="BGPanel/GoogoleContainer/MarginContainer/MainContainer" unique_id=1014896577]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("3_qylas")
-theme_override_styles/normal = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
-theme_override_styles/focus = SubResource("StyleBoxFlat_m8dyk")
-placeholder_text = "INVESTIGATION_SEARCH"
-editable = false
-right_icon = ExtResource("4_rkeoo")
-icon_expand_mode = 2
-right_icon_scale = 0.65
-
-[node name="RecommendationsVBoxContainer" type="VBoxContainer" parent="BGPanel/GoogoleContainer/MarginContainer/MainContainer" unique_id=459873296]
-unique_name_in_owner = true
-layout_mode = 2
-theme = SubResource("Theme_s44ce")
+alignment = 1
 theme_override_constants/separation = 6
 
-[node name="LoadingPanel" type="Panel" parent="BGPanel" unique_id=2097306701]
+[node name="Status" type="Label" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions/Row"]
 unique_name_in_owner = true
-visible = false
-z_index = 1000
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_top = 52.0
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_sqera")
-script = ExtResource("5_sldc3")
-
-[node name="LoadingCircleTextureRect" type="TextureRect" parent="BGPanel/LoadingPanel" unique_id=654163387]
-unique_name_in_owner = true
-texture_filter = 1
-custom_minimum_size = Vector2(64, 64)
-custom_maximum_size = Vector2(64, 64)
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -32.0
-offset_top = -32.0
-offset_right = 32.0
-offset_bottom = 32.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("6_s818o")
-stretch_mode = 5
-
-[node name="LoadingTimer" type="Timer" parent="BGPanel/LoadingPanel" unique_id=155540850]
-unique_name_in_owner = true
-wait_time = 0.8
-one_shot = true
-
-[node name="ArticleButtons" type="HBoxContainer" parent="." unique_id=189689230]
-unique_name_in_owner = true
-visible = false
-z_index = 100
-layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.8852243
-anchor_right = 1.0
-anchor_bottom = 0.969657
-grow_horizontal = 2
-grow_vertical = 0
-size_flags_horizontal = 4
-size_flags_vertical = 8
-alignment = 1
-metadata/_edit_use_anchors_ = true
-
-[node name="ValidateButton" type="Button" parent="ArticleButtons" unique_id=1213672380]
-custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-theme_override_styles/normal = SubResource("StyleBoxFlat_ma2tj")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_k8fqt")
-theme_override_styles/hover = SubResource("StyleBoxFlat_7ujwo")
+size_flags_vertical = 4
+
+[node name="ValidateButton" type="Button" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(88, 36)
 text = "INVESTIGATION_VALIDATE"
 
-[node name="IgnoreButton" type="Button" parent="ArticleButtons" unique_id=4945663]
-custom_minimum_size = Vector2(0, 64)
+[node name="IgnoreButton" type="Button" parent="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions/Row"]
+unique_name_in_owner = true
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-theme_override_styles/normal = SubResource("StyleBoxFlat_6g76j")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_g07ip")
-theme_override_styles/hover = SubResource("StyleBoxFlat_v5gdv")
+custom_minimum_size = Vector2(88, 36)
 text = "INVESTIGATION_IGNORE"
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1420258412]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 61
-theme_override_constants/margin_bottom = 5
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1548016797]
-custom_minimum_size = Vector2(24, 0)
-custom_maximum_size = Vector2(24, -1)
-layout_mode = 2
-size_flags_horizontal = 0
-alignment = 1
-
-[node name="FolderButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=51666686]
-custom_minimum_size = Vector2(32, 32)
-custom_maximum_size = Vector2(32, 32)
-layout_mode = 2
-size_flags_vertical = 3
-offset_transform_rotation = 1.5707964
-theme_override_constants/line_spacing = -5
-theme_override_font_sizes/font_size = 18
-icon = ExtResource("7_qylas")
-icon_alignment = 1
-expand_icon = true
-
-[node name="VerifyButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=793681634]
+[node name="GoogoleContainer" type="ScrollContainer" parent="BGPanel/TopSearchBar"]
 unique_name_in_owner = true
-custom_minimum_size = Vector2(32, 32)
-custom_maximum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_vertical = 3
-offset_transform_rotation = 1.5707964
-theme_override_constants/line_spacing = -5
-theme_override_font_sizes/font_size = 18
-icon = ExtResource("8_rkeoo")
-icon_alignment = 1
-expand_icon = true
+horizontal_scroll_mode = 0
+
+[node name="Margin" type="MarginContainer" parent="BGPanel/TopSearchBar/GoogoleContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_bottom = 9
+
+[node name="Stack" type="VBoxContainer" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleLabel" type="Label" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin/Stack"]
+layout_mode = 2
+text = "GOOGOLE"
+label_settings = SubResource("LabelSettings_sdpoi")
+horizontal_alignment = 1
+
+[node name="Search" type="LineEdit" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_qylas")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
+theme_override_colors/font_uneditable_color = Color(0.13,0.2,0.34,1)
+theme_override_colors/font_placeholder_color = Color(0.35,0.39,0.46,1)
+placeholder_text = "INVESTIGATION_SEARCH"
+editable = false
+right_icon = ExtResource("4_rkeoo")
+icon_expand_mode = 2
+right_icon_scale = 0.65
+
+[node name="Subject" type="Label" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="Heading" type="Label" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "INVESTIGATION_RECOMMENDATIONS"
+theme_override_colors/font_color = Color(0.2,0.26,0.36,1)
+
+[node name="Recommendations" type="VBoxContainer" parent="BGPanel/TopSearchBar/GoogoleContainer/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Results" type="ScrollContainer" parent="BGPanel/TopSearchBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Margin" type="MarginContainer" parent="BGPanel/TopSearchBar/Results"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_top = 9
+theme_override_constants/margin_bottom = 9
+
+[node name="Stack" type="VBoxContainer" parent="BGPanel/TopSearchBar/Results/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleLabel" type="Label" parent="BGPanel/TopSearchBar/Results/Margin/Stack"]
+layout_mode = 2
+text = "GOOGOLE"
+label_settings = SubResource("LabelSettings_sdpoi")
+horizontal_alignment = 1
+
+[node name="Query" type="LineEdit" parent="BGPanel/TopSearchBar/Results/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_qylas")
+theme_override_styles/read_only = SubResource("StyleBoxFlat_m8dyk")
+theme_override_colors/font_uneditable_color = Color(0.13,0.2,0.34,1)
+theme_override_colors/font_placeholder_color = Color(0.35,0.39,0.46,1)
+placeholder_text = "INVESTIGATION_SEARCH"
+editable = false
+right_icon = ExtResource("4_rkeoo")
+icon_expand_mode = 2
+right_icon_scale = 0.65
+
+[node name="Articles" type="VBoxContainer" parent="BGPanel/TopSearchBar/Results/Margin/Stack"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ArticleContainer" type="PanelContainer" parent="BGPanel/TopSearchBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LoadingPanel" type="ColorRect" parent="BGPanel"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchor_right = 1.0
+offset_top = 48.0
+offset_bottom = 51.0
+mouse_filter = 2
+color = Color(0.14, 0.43, 0.9, 1)
 
 [connection signal="pressed" from="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/UndoButton" to="." method="_on_undo_button_pressed"]
-[connection signal="visibility_changed" from="BGPanel/LoadingPanel" to="BGPanel/LoadingPanel" method="_on_visibility_changed"]
-[connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel" method="_on_loading_timer_timeout"]
-[connection signal="timeout" from="BGPanel/LoadingPanel/LoadingTimer" to="BGPanel/LoadingPanel/LoadingCircleTextureRect" method="_on_loading_timer_timeout"]
-[connection signal="pressed" from="ArticleButtons/ValidateButton" to="." method="_on_validate_button_pressed"]
-[connection signal="pressed" from="ArticleButtons/IgnoreButton" to="." method="_on_ignore_button_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/FolderButton" to="." method="_on_folder_button_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/VerifyButton" to="." method="_on_verify_button_pressed"]
+[connection signal="pressed" from="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/FolderButton" to="." method="_on_folder_button_pressed"]
+[connection signal="pressed" from="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions/Row/ValidateButton" to="." method="_on_validate_button_pressed"]
+[connection signal="pressed" from="BGPanel/TopSearchBar/TopBarPanel/MarginContainer/HBoxContainer/Actions/Row/IgnoreButton" to="." method="_on_ignore_button_pressed"]

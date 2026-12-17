@@ -31,16 +31,20 @@ signal dialogue_finished
 @export var skip_action: StringName = &"game_skip_text"
 
 ## Associe le type d'un choix (tag [#color=...] du fichier .dialogue) à la couleur de son bouton.
-## - popularite : plus de viewers mais moins de crédibilité
-## - credibilite : plus de crédibilité mais moins de viewers
+## - popularite : plus de viewers mais moins de crédibilité (une réponse qui fait réagir)
+## - credibilite : plus de crédibilité mais moins de viewers (une réponse rigoureuse)
 ## - preuve : présenter une preuve (un article du dossier d'enquête)
-## - erreur : la mauvaise réponse
+## - erreur : une mauvaise réponse. Pour qu'elle ne se reconnaisse pas à sa couleur, un choix peut avoir un tag
+##   [#style=popularite] ou [#style=credibilite] : le bouton prend alors la couleur de ce type (l'effet reste celui de « color »).
 @export var response_colors: Dictionary[String, Color] = {
 	"popularite": Color(0.95, 0.62, 0.2),
 	"credibilite": Color(0.3, 0.55, 0.95),
 	"preuve": Color(0.35, 0.75, 0.35),
 	"erreur": Color(0.62, 0.62, 0.68),
 }
+## Les choix s'affichent dans un ordre différent à chaque fois : le joueur ne peut pas retenir « la bonne réponse est la
+## deuxième ». Le choix « preuve » reste toujours en dernier.
+@export var shuffle_responses := true
 
 @export_group("Skip")
 ## Skip (touche [member skip_action] maintenue) : les lignes défilent d'elles-mêmes, une toutes les [member skip_line_delay]
@@ -53,7 +57,6 @@ signal dialogue_finished
 ## plus aigu, plus bas = plus grave. Un personnage qui n'est pas dans la liste a [member default_voice_pitch].
 @export var voice_pitches: Dictionary[String, float] = {
 	"Joueur": 0.85,
-	"Léa": 1.25,
 }
 @export var default_voice_pitch := 1.0
 ## Écart aléatoire de la hauteur d'une lettre à l'autre (0.05 = ± 5 %). Sans lui, la voix sonne comme un robot.
@@ -70,6 +73,7 @@ var response_interceptor: Callable
 @onready var responses_menu: DialogueResponsesMenu = %ResponsesMenu
 ## Le petit son joué à chaque lettre (sur le bus « Voice »).
 @onready var voice_sound: AudioStreamPlayer = %VoiceSound
+@onready var music: AudioStreamPlayer = $Music
 
 var is_waiting_for_input := false
 var is_waiting_for_response := false
@@ -111,8 +115,18 @@ func _ready() -> void:
 	responses_menu.next_action = next_action
 	responses_menu.response_selected.connect(_on_responses_menu_response_selected)
 	main_text_rich_text_label.spoke.connect(_on_text_letter_spoke)
+	_loop_music()
 	if auto_start and is_instance_valid(dialogue_resource):
 		start()
+
+## Le morceau du débat tourne en boucle (les morceaux sont importés sans boucle).
+func _loop_music() -> void:
+	var song := music.stream
+	if song is AudioStreamMP3 or song is AudioStreamOggVorbis:
+		song.loop = true
+	else:
+		# Les autres formats : on relance le morceau quand il se termine
+		music.finished.connect(music.play)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed(&"game_autoplay"):
@@ -176,9 +190,13 @@ func apply_dialogue_line() -> void:
 	show()
 	dialogue_line_started.emit(dialogue_line)
 
+	# Les pensées d'un personnage (le texte entre parenthèses) s'écrivent en bleu, dans la boîte comme dans l'historique
+	dialogue_line.text = UiKit.color_thoughts(dialogue_line.text)
 	speaker_name_label.visible = not dialogue_line.character.is_empty()
-	speaker_name_label.text = tr(dialogue_line.character, "dialogue")
-	_add_history_entry(dialogue_line.character, dialogue_line.text)
+	speaker_name_label.text = _display_name(dialogue_line.character)
+	var width := speaker_name_label.get_minimum_size().x + 48.0
+	speaker_name_label.get_parent().custom_maximum_size.x = maxf(250.0, width)
+	_add_history_entry(dialogue_line.character, dialogue_line.text, dialogue_line.id)
 
 	main_text_rich_text_label.seconds_per_step = GameSettings.get_dialog_step_seconds()
 	main_text_rich_text_label.dialogue_line = dialogue_line
@@ -187,7 +205,7 @@ func apply_dialogue_line() -> void:
 		await main_text_rich_text_label.finished_typing
 
 	if dialogue_line.responses.size() > 0:
-		responses_menu.responses = dialogue_line.responses
+		responses_menu.responses = _get_display_order(dialogue_line.responses)
 		_style_responses()
 		responses_menu.show()
 		responses_shown.emit(dialogue_line.responses)
@@ -210,7 +228,21 @@ func _set_autoplay(enabled: bool) -> void:
 	if enabled and is_waiting_for_input and is_instance_valid(dialogue_line):
 		_autoplay_next()
 
-## Tint each response button by its "color" tag, if it has one.
+## L'ordre dans lequel les choix s'affichent : au hasard (voir [member shuffle_responses]), la preuve toujours en dernier.
+func _get_display_order(responses: Array) -> Array:
+	if not shuffle_responses:
+		return responses
+	var others: Array = []
+	var evidence: Array = []
+	for response: DialogueResponse in responses:
+		if response.get_tag_value("color") == "preuve":
+			evidence.append(response)
+		else:
+			others.append(response)
+	others.shuffle()
+	return others + evidence
+
+## Tint each response button by its "style" tag, or else its "color" tag, if it has one.
 func _style_responses() -> void:
 	var get_focus := false
 	for item: Control in responses_menu.get_children():
@@ -220,7 +252,10 @@ func _style_responses() -> void:
 			get_focus = true
 		if response == null:
 			continue
-		item.modulate = response_colors.get(response.get_tag_value("color"), Color.WHITE)
+		if item is Button:
+			item.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		var style := response.get_tag_value("style")
+		item.modulate = response_colors.get(style if not style.is_empty() else response.get_tag_value("color"), Color.WHITE)
 	is_waiting_for_response = true
 
 ## Go to the next line
@@ -295,7 +330,7 @@ func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
 			return
 
 	is_waiting_for_response = false
-	_add_history_entry("", "[i]> %s[/i]" % response.text)
+	_add_history_entry("", "[i]> %s[/i]" % response.text, response.id)
 	response_chosen.emit(response)
 	_is_handling_response = false
 	next(response.next_id)
@@ -342,7 +377,7 @@ func _build_history_panel() -> void:
 	margin.add_child(box)
 
 	var title := Label.new()
-	title.text = tr("DIALOG_HISTORY_TITLE")
+	title.text = "DIALOG_HISTORY_TITLE"
 	title.add_theme_font_size_override("font_size", 26)
 	title.add_theme_color_override("font_color", UiKit.COLOR_ACCENT)
 	box.add_child(title)
@@ -362,14 +397,47 @@ func _build_history_panel() -> void:
 			await get_tree().process_frame
 			_history_scroll.scroll_vertical = int(_history_scroll.get_v_scroll_bar().max_value))
 
-func _add_history_entry(speaker: String, text: String) -> void:
+func _display_name(speaker: String) -> String:
+	return SaveData.player_name if speaker == "Joueur" else tr(speaker, "dialogue")
+
+func _history_text(speaker: String, text: String) -> String:
+	if speaker.is_empty():
+		return text
+	var safe_name := _display_name(speaker).replace("[", "[lb]")
+	return "[b][color=#%s]%s[/color][/b] : %s" % [UiKit.COLOR_ACCENT.to_html(false), safe_name, text]
+
+func _add_history_entry(speaker: String, text: String, line_id: String) -> void:
 	if text.is_empty():
 		return
-	var line := text if speaker.is_empty() else "[b][color=#%s]%s[/color][/b] : %s" % [UiKit.COLOR_ACCENT.to_html(false), tr(speaker, "dialogue"), text]
-	_history_box.add_child(UiKit.make_rich_text(line, 20))
+	var entry := UiKit.make_rich_text(_history_text(speaker, text), 20)
+	entry.set_meta("line_id", _get_local_id(line_id))
+	_history_box.add_child(entry)
+
+## Retraduit le texte sans rejouer les actions, mélanger les choix ou modifier les jauges.
+func _notification(what: int) -> void:
+	if what != NOTIFICATION_TRANSLATION_CHANGED or not is_node_ready() or not dialogue_line:
+		return
+	if main_text_rich_text_label.is_typing:
+		main_text_rich_text_label.skip_typing()
+	var data: Dictionary = dialogue_resource.lines[_get_local_id(dialogue_line.id)]
+	dialogue_line.text = UiKit.color_thoughts(DialogueManager.translate(data))
+	main_text_rich_text_label.text = dialogue_line.text
+	main_text_rich_text_label.visible_characters = -1
+	for item: Control in responses_menu.get_children():
+		var response: DialogueResponse = item.get_meta("response", null)
+		if response:
+			response.text = DialogueManager.translate(dialogue_resource.lines[_get_local_id(response.id)])
+			item.set("text", response.text)
+	for entry: RichTextLabel in _history_box.get_children():
+		var record: Dictionary = dialogue_resource.lines[entry.get_meta("line_id")]
+		var localized: String = DialogueManager.translate(record)
+		if record.type == "response":
+			entry.text = "[i]> %s[/i]" % localized
+		else:
+			entry.text = _history_text(record.get("character", ""), UiKit.color_thoughts(localized))
 
 func _build_autoplay_label() -> void:
-	_autoplay_label = UiKit.make_label(tr("DIALOG_AUTOPLAY_ON"), 20, UiKit.COLOR_ACCENT)
+	_autoplay_label = UiKit.make_label("DIALOG_AUTOPLAY_ON", 20, UiKit.COLOR_ACCENT)
 	_autoplay_label.visible = false
 	_autoplay_label.set_anchors_preset(Control.PRESET_TOP_LEFT)
 	_autoplay_label.position = Vector2(16, 12)

@@ -1,0 +1,321 @@
+{
+ "debat": "marcus_vance",
+ "total": 229,
+ "messages": {
+  "intro": [
+   "first in chat",
+   "the eleven-second clip 😂",
+   "Marcus on the call??",
+   "that clip is all over my feed",
+   "friends keep talking about this",
+   "start the clock?",
+   "tabs open 🔎",
+   "hi from Lille",
+   "mic sounds good",
+   "fine print night",
+   "links please?",
+   "here since debate one 💚"
+  ],
+  "reaction_marcus": [
+   "purple suit 👀",
+   "glasses brighter than my future",
+   "selling his course again lol",
+   "I know this guy from gym clips",
+   "confident guy",
+   "my sister sent his video",
+   "does the watch tell the right time tho?",
+   "team Marcus for now"
+  ],
+  "phases": {
+   "phase1": {
+    "debut": [
+     "get the payslips out",
+     "pay talk I’m listening",
+     "gross or net?",
+     "thumbnail vs reality"
+    ],
+    "p1_e1": [
+     "22.2 for the year?",
+     "what if we adjust hours?",
+     "shady edit 😂",
+     "missing a column",
+     "what’s a full-time equivalent?",
+     "watch the cup"
+    ],
+    "p1_e2": [
+     "seen 3.8 before",
+     "same place same job?",
+     "that “so” was quick",
+     "do we know seniority?",
+     "he’s got the real number",
+     "what about the cause?"
+    ],
+    "fin": [
+     "three figures three questions",
+     "screenshot for class",
+     "that thumbnail’s full",
+     "pay round GG"
+    ]
+   },
+   "phase2": {
+    "debut": [
+     "who does your dishes?",
+     "I book the dentist",
+     "forgot my laundry 😭",
+     "finally everyday stuff"
+    ],
+    "p2_e1": [
+     "does the list write itself?",
+     "my app splits it too",
+     "who installed the app tho",
+     "ticking is easy",
+     "got errands to run rn",
+     "generalising from his kitchen"
+    ],
+    "p2_e2": [
+     "here comes “real man”",
+     "don’t take the bait",
+     "is this an audition now?",
+     "stick to shopping",
+     "chat’s no relationship court 😂",
+     "personal attack"
+    ],
+    "p2_e3": [
+     "44% matters too",
+     "US data remember",
+     "where’s the girls’ rate?",
+     "same age please",
+     "we can help both",
+     "rumours hurt"
+    ],
+    "fin": [
+     "finally agreed",
+     "thanks for talking about victims",
+     "apps next?",
+     "breathing break"
+    ]
+   },
+   "phase3": {
+    "debut": [
+     "my feed at 2am 💀",
+     "6am alarm no thanks",
+     "gym to dating tips in three swipes",
+     "who picks the next one?"
+    ],
+    "p3_e1": [
+     "a mirror really?",
+     "videos or people?",
+     "saw that TikTok test",
+     "five days is quick",
+     "my feed surprises me",
+     "recommended doesn’t mean endorsed"
+    ],
+    "p3_e2": [
+     "bring back time order",
+     "Facebook and Insta this time",
+     "2020 campaign?",
+     "how do you measure polarisation?",
+     "money back guarantee?",
+     "seeing different posts changes my vote?"
+    ],
+    "p3_e3": [
+     "never ever?",
+     "three months fly by",
+     "what about five years?",
+     "there he goes again",
+     "first year stats",
+     "tiny effect going unnoticed?"
+    ],
+    "fin": [
+     "team fine print",
+     "chart incoming",
+     "ready for the poll?",
+     "keeping the caption"
+    ]
+   },
+   "phase4": {
+    "debut": [
+     "last round 🥊",
+     "creators and politics",
+     "do chat polls count?",
+     "folder ready?"
+    ],
+    "p4_e1": [
+     "I use both personally",
+     "37% in the US",
+     "following to fact-check 👋",
+     "audience or trust?",
+     "watching is free",
+     "who still reads the paper?"
+    ],
+    "p4_e2": [
+     "76% of what??",
+     "cropped screenshot",
+     "find the question",
+     "need the paper this time",
+     "EU survey quick",
+     "seen or believed?",
+     "seven days I think",
+     "high stakes"
+    ],
+    "fin": [
+     "pin the link please",
+     "what a last round",
+     "over eleven seconds 😂",
+     "chat survived",
+     "GG both"
+    ]
+   }
+  },
+  "marcus_reconnait_erreur": [
+   "he gave up a point 👀",
+   "quieter now",
+   "timestamp that",
+   "keep the correction in the clip",
+   "respect for the correction",
+   "those glasses took a hit"
+  ],
+  "bonne_reponse": {
+   "preuve": [
+    "folder open 📂",
+    "there’s the source",
+    "right there in print",
+    "right reference right time",
+    "prep paid off",
+    "something solid",
+    "reading live",
+    "show the table!"
+   ]
+  },
+  "mauvaise_reponse": {
+   "preuve": [
+    "wrong paper 😭",
+    "different topic",
+    "where’s the proof?",
+    "meters took a hit",
+    "folder fumble",
+    "wanted the exact source",
+    "Marcus is waiting"
+   ]
+  },
+  "choix_popularite": [
+   "clip that 😂",
+   "chat woke up",
+   "comeback 🔥",
+   "ouch that line",
+   "found the next short",
+   "instant highlight"
+  ],
+  "choix_credibilite": [
+   "precise question",
+   "staying on track",
+   "clean and calm",
+   "check before judging",
+   "solid",
+   "love the nuance"
+  ],
+  "choix_erreur": [
+   "handing him an opening",
+   "ouch that leap",
+   "missed the point",
+   "he got you",
+   "read the question again",
+   "wrong angle 😬"
+  ],
+  "temps_presse": [
+   "well well",
+   "take a second",
+   "check the wording",
+   "suspense",
+   "holding my breath",
+   "open the folder?"
+  ],
+  "credibilite_hausse": [
+   "earning trust",
+   "checked 📈",
+   "research paid off",
+   "saving the ref"
+  ],
+  "credibilite_baisse": [
+   "getting shaky",
+   "less convinced now",
+   "ouch credibility",
+   "careful now"
+  ],
+  "viewers_hausse": [
+   "welcome newcomers",
+   "raid incoming 🚀",
+   "clip making the rounds",
+   "going up"
+  ],
+  "viewers_baisse": [
+   "chat slowing down",
+   "stay for the ending",
+   "anyone here?",
+   "losing people"
+  ],
+  "generique": [
+   "anyone got the link?",
+   "what did I miss?",
+   "watching with my brother",
+   "bringing this up in class tomorrow",
+   "moving fast",
+   "hmm",
+   "listening while doing dishes",
+   "my feed is all cats",
+   "mods are here 👀",
+   "stay cool",
+   "agree with that",
+   "not convinced",
+   "love this format",
+   "saving the replay?",
+   "taking notes",
+   "blinked and missed something",
+   "chat on fire 🔥",
+   "recap anyone?",
+   "comments gonna be long",
+   "keep the context in the clips"
+  ],
+  "spam_emotes": [
+   "🔥🔥",
+   "👀",
+   "📊📊",
+   "😂",
+   "🧐",
+   "🍿",
+   "GG",
+   "💀",
+   "📂",
+   "👏👏",
+   "W",
+   "L",
+   "🤝",
+   "🔎"
+  ],
+  "fin_victoire": [
+   "fact-check win 🏆",
+   "sources won",
+   "worth staying",
+   "another debate please",
+   "chat approves",
+   "learned something",
+   "great stream respect"
+  ],
+  "fin_moyenne": [
+   "ups and downs",
+   "both cut a few corners",
+   "still learned something",
+   "better next time",
+   "close match",
+   "GG for trying"
+  ],
+  "fin_defaite": [
+   "Marcus got the upper hand",
+   "redo the folder",
+   "that stings 📉",
+   "rough night",
+   "rematch please",
+   "try again with the sources?"
+  ]
+ }
+}

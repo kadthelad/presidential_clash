@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/midi_et_quart.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_planning"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"temps_domestique"
+title = "Les applis de planning ont réglé le problème des corvées"
+subtitle = "Un éditeur de calendriers partagés annonce la parité à la maison."
+content = "Sur les comptes de son application, l’éditeur Planiflash observe que [hl]50 % des cases sont attribuées à chaque partenaire[/hl]. Le communiqué annonce la fin de la charge mentale en France.\n\nL’outil répartit les cases [hl]en alternance par défaut[/hl]. Il ne demande ni qui effectue la tâche ni qui a pensé à l’inscrire."
+sources = Array[String](["Planiflash, communiqué commercial « Une case chacun »"])
+verdict = "Faux. Le partage automatique des cases ne mesure ni les tâches réalisées ni la personne qui les organise."
+title_en = "Scheduling apps have solved the chores problem"
+subtitle_en = "A shared calendar company announces equality at home."
+content_en = "Calendar maker Planiflash says [hl]each partner gets 50% of task slots[/hl] on accounts using its app. Its press release declares the end of the mental load in France.\n\nThe tool [hl]alternates assignments by default[/hl]. It never asks who did the work or who remembered to enter it."
+sources_en = Array[String](["Planiflash, “One slot each” promotional release"])
+verdict_en = "False. Automatic assignments tell us who got a calendar slot. They say nothing about who did or organised the work."

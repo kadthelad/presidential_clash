@@ -39,6 +39,20 @@ func _ready() -> void:
 	_remaining = _delay
 	_update_buttons()
 
+## Ajoute une saisie à une fenêtre déjà affichée. Entrée active le bouton principal.
+func add_input(placeholder: String, max_length: int) -> LineEdit:
+	var field := LineEdit.new()
+	field.placeholder_text = placeholder
+	field.max_length = max_length
+	field.add_theme_font_override("font", UiKit.body_font())
+	field.add_theme_font_size_override("font_size", 22)
+	field.add_theme_stylebox_override("normal", UiKit.flat(UiKit.COLOR_DARK))
+	field.add_theme_stylebox_override("focus", UiKit.flat(UiKit.COLOR_DARK, 8, UiKit.COLOR_ACCENT, 2))
+	_body_label.add_sibling(field)
+	field.text_submitted.connect(func(_value: String) -> void: _on_button_pressed(0))
+	field.grab_focus()
+	return field
+
 ## Les deux boutons de la scène servent de modèles : le premier pour le bouton principal, le second pour
 ## tous les autres (copié s'il y a plus de deux boutons, supprimé s'il n'y en a qu'un).
 func _build_buttons() -> void:
@@ -80,5 +94,7 @@ func _update_buttons() -> void:
 		_buttons[0].grab_focus()
 
 func _on_button_pressed(index: int) -> void:
-	closed.emit(index)
+	if is_queued_for_deletion():
+		return
 	queue_free()
+	closed.emit(index)

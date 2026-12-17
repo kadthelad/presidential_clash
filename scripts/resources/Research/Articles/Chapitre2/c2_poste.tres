@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_hero.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c2_poste"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"emploi_comparable"
+title = "À poste comparable, l’écart se resserre"
+subtitle = "Ce que les fiches de paie permettent vraiment de comparer."
+content = "En 2023, dans le privé en France, l’Insee estime à [hl]3,8 %[/hl] l’écart de salaire net en équivalent temps plein en défaveur des femmes pour [hl]le même emploi dans le même établissement[/hl].\n\nLa comparaison porte sur environ 40 % des équivalents temps plein. L’ancienneté et l’expérience peuvent encore varier. Ce résultat seul ne permet donc ni de mesurer exactement la discrimination ni de l’exclure."
+sources = Array[String](["Insee Focus n° 349, 2025, section « À emploi comparable »", "insee.fr/fr/statistiques/8381248"])
+verdict = "Fiable. Le chiffre est réel, son périmètre est précisé et l’article évite de lui attribuer une cause unique."
+title_en = "A smaller gap in comparable jobs"
+subtitle_en = "How far a payslip comparison can take us."
+content_en = "In the French private sector in 2023, INSEE estimated that women’s full-time equivalent net pay was [hl]3.8% lower[/hl] for [hl]the same job at the same workplace[/hl].\n\nThe comparison covered about 40% of full-time equivalents. Experience and length of service may still differ. The figure alone can neither measure discrimination precisely nor rule it out."
+sources_en = Array[String](["INSEE Focus No. 349, 2025, comparable jobs section", "insee.fr/fr/statistiques/8381248"])
+verdict_en = "Reliable. The article gives the scope of a real estimate and avoids claiming a single cause."

@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/economiste_libre.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/quiproquo.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -11,7 +11,12 @@ subtitle = "2 milliards pour la reconversion, 10 lignes de nuit : qui paiera ?"
 content = "Le programme de Léa Fontaine prévoit [hl]2 milliards d'euros[/hl] pour la [hl]reconversion[/hl] des salariés de l'industrie fossile et [hl]10 lignes de train de nuit[/hl] [hl]d'ici 2030[/hl].\n\nDes montants qui, selon notre analyse, demanderaient de nouveaux prélèvements ou une dette supplémentaire. Le texte reste vague sur le financement."
 good_clues = Array[String]([])
 media = ExtResource("2_media")
-sources = Array[String](["Programme officiel de Léa Fontaine", "Analyse de la rédaction de L'Économiste Libre"])
+sources = Array[String](["Programme officiel de Léa Fontaine", "Analyse de la rédaction de Quiproquo"])
 is_good_article = true
 evidence_id = &"programme_lea"
 verdict = "Article fiable : les chiffres du programme sont exacts, seul le commentaire est orienté."
+title_en = "Léa Fontaine’s platform and the numbers behind her promises"
+subtitle_en = "Two billion euros for retraining and ten night train routes. Who pays?"
+content_en = "Léa Fontaine’s platform earmarks [hl]€2 billion[/hl] for [hl]retraining[/hl] fossil fuel workers and calls for [hl]10 night train routes[/hl] [hl]by 2030[/hl].\n\nOur analysis suggests these plans would require new taxes or extra borrowing. The document is vague about funding."
+sources_en = Array[String](["Léa Fontaine’s official platform", "Analysis by the Quiproquo editorial team"])
+verdict_en = "Reliable. The figures match the platform. The commentary reflects the outlet’s politics."

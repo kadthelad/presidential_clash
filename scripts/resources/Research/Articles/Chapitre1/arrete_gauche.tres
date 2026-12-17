@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="Article" format=3]
 
 [ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
-[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_fil_solidaire.tres" id="2_media"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/cygne_enchaine.tres" id="2_media"]
 
 [resource]
 script = ExtResource("1_article")
@@ -15,3 +15,8 @@ sources = Array[String](["Arrêté du 22 juin 2020 (Journal officiel)", "Fédér
 is_good_article = true
 evidence_id = &"arrete_2020"
 verdict = "Article fiable : il cite le texte de loi, avec ses limites pour les pales."
+title_en = "Strict rules for retired wind turbines leave a question over blades"
+subtitle_en = "A 2020 order requires operators to recycle almost the entire turbine."
+content_en = "A [hl]June 2020 order[/hl] requires operators to recycle or reuse at least [hl]90%[/hl] of a dismantled turbine’s mass.\n\nThe targets are much lower for [hl]blades[/hl], made from composites that are very difficult to recycle. They start at [hl]35%[/hl] by mass and rise to [hl]45%[/hl] in 2025. Environmental groups are calling for new recycling facilities."
+sources_en = Array[String](["Order of 22 June 2020, French Official Journal", "Federation of environmental protection groups"])
+verdict_en = "Reliable. The article cites the legal text and explains the lower targets for blades."

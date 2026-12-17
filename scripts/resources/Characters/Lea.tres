@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" uid="uid://c218c257qilt7" path="res://assets/textures/entities/lea.png" id="4_yafsj"]
+[ext_resource type="Texture2D" uid="uid://bxtbmy1kxf2px" path="res://assets/textures/entities/lea_choquee.png" id="10_yy622"]
+[ext_resource type="Texture2D" uid="uid://cwtg3elxobchw" path="res://assets/textures/entities/lea_contente.png" id="11_ko7cl"]
+[ext_resource type="Texture2D" uid="uid://drdeglrfwjum6" path="res://assets/textures/entities/lea_en_sueur.png" id="13_ops51"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_yy622")
+}],
+"loop": 1,
+"name": &"appeal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_ko7cl")
+}],
+"loop": 1,
+"name": &"argue",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_yafsj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_ops51")
+}],
+"loop": 1,
+"name": &"prooven_wrong",
+"speed": 5.0
+}]
