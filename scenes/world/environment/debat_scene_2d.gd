@@ -14,6 +14,16 @@ const AVERAGE_CREDIBILITY := 40
 const RESEARCH_FOLDER_SCENE := preload("res://scenes/ui/screens/apps/research_folder_ui.tscn")
 const SCORE_SCREEN_SCENE := preload("res://scenes/ui/screens/score_screen_ui.tscn")
 
+## Ordre d'affichage (couches) de l'interface : les jauges sont derrière tout, puis la boîte de
+## dialogue (avec son historique), puis le chat, son bouton, l'indicateur de live et les paramètres.
+## Les paramètres passent donc devant la boîte de dialogue et devant les jauges.
+const LAYER_HUD := 1
+const LAYER_DIALOG := 2
+const LAYER_OVERLAYS := 3
+
+## Couleur de la barre de viewers quand il y en a plus que le streamer ne peut en gérer.
+const OVERLOAD_COLOR := Color(1.0, 0.72, 0.2)
+
 ## Type de choix (tag [#color=...] des choix) → catégorie du chat (hors preuves, voir [method _on_response_chosen]).
 const RESPONSE_CHAT_CATEGORIES: Dictionary[String, String] = {
 	"popularite": "choix_popularite",
@@ -29,8 +39,14 @@ const RESPONSE_CHAT_CATEGORIES: Dictionary[String, String] = {
 @export var choice_offset_x := 330.0
 @export var camera_move_duration := 0.45
 
+@export_group("Décor")
+## Ajoute une copie en miroir du fond de chaque côté, et règle les limites de la caméra dessus : la caméra
+## ne montre ainsi jamais de vide, même quand les personnages sont très éloignés l'un de l'autre.
+@export var extend_background := true
+
 @onready var popup_control: Control = %PopupControl
-@onready var hud_layer: CanvasLayer = $CanvasLayer
+## La couche du chat, de son bouton, de l'indicateur de live et des fenêtres (paramètres).
+@onready var overlay_layer: CanvasLayer = $CanvasLayer
 @onready var dialog_ui: DialogUI = %DialogUI
 @onready var dialog_history_panel: Panel = dialog_ui.dialog_history_panel
 @onready var camera: Camera2D = %Camera2D
@@ -40,6 +56,8 @@ const RESPONSE_CHAT_CATEGORIES: Dictionary[String, String] = {
 
 ## Personnages du débat, par nom tel qu'il est écrit dans le .dialogue.
 var _characters: Dictionary[String, DebatCharacter] = {}
+## Choisit les expressions (animations) des personnages : réfléchit, preuve, contré...
+var _expressions: DebatExpressions
 var _camera_tween: Tween
 var _has_focused_once := false
 var _current_chat_category := ""
@@ -50,10 +68,15 @@ var _picked_article: Article
 var _is_picking_evidence := false
 
 # Jauges affichées en haut à gauche
+var _hud_layer: CanvasLayer
 var _credibility_bar: ProgressBar
-var _credibility_label: Label
-var _viewers_label: Label
+var _viewers_bar: ProgressBar
 var _bar_tween: Tween
+var _viewers_tween: Tween
+
+# Le chat est ouvert au départ : un bouton (ou la touche [C]) le ferme et le rouvre
+var _chat_button: Button
+var _unread_messages := 0
 
 signal _folder_closed
 
@@ -62,10 +85,16 @@ func _ready() -> void:
 	var chapter := GameGlobal.current_chapter
 	if chapter:
 		opponent_character.character_name = chapter.opponent_name
+		Debat.max_viewers = chapter.max_viewers
 	_characters[player_character.character_name] = player_character
 	_characters[opponent_character.character_name] = opponent_character
+	_expressions = DebatExpressions.new(player_character, opponent_character)
 
+	_setup_layers()
+	if extend_background:
+		_extend_background()
 	_build_hud()
+	_build_chat_button()
 
 	dialog_ui.dialogue_line_started.connect(_on_dialogue_line_started)
 	dialog_ui.responses_shown.connect(_on_responses_shown)
@@ -74,6 +103,9 @@ func _ready() -> void:
 	dialog_ui.response_interceptor = _intercept_response
 	Debat.credibility_changed.connect(_on_debat_credibility_changed)
 	Debat.viewers_changed.connect(_on_debat_viewers_changed)
+	twitch_chat.chat_simulator.message_posted.connect(_on_chat_message_posted)
+	# Le chat est ouvert au départ
+	_set_chat_open(true, false)
 
 	if chapter and chapter.debate_dialogue:
 		dialog_ui.start(chapter.debate_dialogue, "start")
@@ -104,6 +136,10 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_released("game_dialog_history"):
 		dialog_history_panel.visible = not dialog_history_panel.visible
 
+	# If [C] is pressed, then we open or close the chat
+	if event.is_action_released("game_chat"):
+		_set_chat_open(not twitch_chat.is_open())
+
 # === Choix du joueur ===
 
 ## Appelée par le dialogue quand le joueur choisit une réponse : c'est ici qu'on applique les gains
@@ -120,6 +156,8 @@ func _intercept_response(response: DialogueResponse) -> bool:
 	else:
 		Debat.apply_choice_effect(choice_type)
 		_last_response_correct = choice_type != "erreur"
+	_expressions.on_choice_made(choice_type, _last_response_correct)
+	_show_overload_penalty()
 
 	# Une jauge à zéro : le joueur peut en regagner un peu et continuer (pas de vrai game over)
 	await SceneUtils.check_depleted_stats(self)
@@ -166,20 +204,23 @@ func _show_evidence_result(article: Article, correct: bool) -> void:
 	var text := tr("DEBATE_EVIDENCE_OK") if correct else tr("DEBATE_EVIDENCE_KO")
 	_float_text(text % article.title, UiKit.COLOR_GOOD if correct else UiKit.COLOR_BAD, Vector2(15, 150), 2.2)
 
+## Quand il y a trop de viewers, une mauvaise décision coûte plus cher : on le dit au joueur.
+func _show_overload_penalty() -> void:
+	if Debat.last_penalty_multiplier > 1.001:
+		_float_text(tr("DEBATE_OVERLOAD_PENALTY") % Debat.last_penalty_multiplier, OVERLOAD_COLOR, Vector2(15, 118), 2.4, 22)
+
 func _on_dialogue_line_started(line: DialogueLine) -> void:
 	_focus_on_line(line)
+	_expressions.on_line_started(line, dialog_ui.get_cue_of_id(line.id), dialog_ui.is_first_line_of_cue(line.id))
 	_update_chat_context(line)
 
 func _on_responses_shown(_responses: Array) -> void:
-	# Les boutons de choix arrivent : le chat se cache sur le côté
-	twitch_chat.slide_out()
+	_expressions.on_choices_shown()
 	if randf() < 0.7:
 		twitch_chat.chat_simulator.queue_reaction("temps_presse", 1 + randi() % 2)
 
-## Le choix du joueur est accepté : le chat revient et réagit.
+## Le choix du joueur est accepté : le chat réagit (qu'il soit ouvert ou non).
 func _on_response_chosen(response: DialogueResponse) -> void:
-	twitch_chat.slide_in()
-
 	var chat := twitch_chat.chat_simulator
 	var choice_type := response.get_tag_value("color")
 	var category := ""
@@ -214,65 +255,153 @@ func _on_dialogue_finished() -> void:
 	score_screen.continue_requested.connect(GameGlobal.finish_chapter)
 	add_child(score_screen)
 
-# === Jauges (crédibilité et viewers) ===
+# === Interface : couches, jauges, chat ===
 
+## Règle l'ordre d'affichage des éléments d'interface (voir les constantes LAYER_*).
+func _setup_layers() -> void:
+	_hud_layer = CanvasLayer.new()
+	_hud_layer.name = "HudLayer"
+	_hud_layer.layer = LAYER_HUD
+	add_child(_hud_layer)
+	dialog_ui.layer = LAYER_DIALOG
+	overlay_layer.layer = LAYER_OVERLAYS
+
+## Les jauges en haut à gauche : la crédibilité, et les viewers (une barre aussi, dont le maximum est
+## le nombre de viewers que le streamer peut gérer : voir [member Chapter.max_viewers]).
 func _build_hud() -> void:
 	var panel := UiKit.make_panel(Color(0.08, 0.08, 0.1, 0.82), 10, 10.0)
 	panel.position = Vector2(15, 15)
 	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	hud_layer.add_child(panel)
+	_hud_layer.add_child(panel)
 
-	var box := UiKit.make_vbox(4)
+	var box := UiKit.make_vbox(6)
 	box.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	panel.add_child(box)
 
-	_credibility_label = UiKit.make_label("", 15, UiKit.COLOR_MUTED)
-	box.add_child(_credibility_label)
-	_credibility_bar = UiKit.make_bar(UiKit.COLOR_BLUE)
+	_credibility_bar = UiKit.make_stat_bar(UiKit.COLOR_BLUE)
 	_credibility_bar.max_value = Debat.MAX_CREDIBILITY
-	_credibility_bar.custom_minimum_size = Vector2(210, 16)
-	box.add_child(_credibility_bar)
-	_viewers_label = UiKit.make_label("", 17, UiKit.COLOR_TEXT)
-	box.add_child(_viewers_label)
-
 	_credibility_bar.value = Debat.credibility
-	_credibility_label.text = tr("HUD_CREDIBILITY") % Debat.credibility
-	_viewers_label.text = tr("HUD_VIEWERS") % Debat.viewers
+	UiKit.set_bar_text(_credibility_bar, tr("HUD_CREDIBILITY") % Debat.credibility)
+	box.add_child(_credibility_bar)
+
+	_viewers_bar = UiKit.make_stat_bar(UiKit.COLOR_GOOD)
+	box.add_child(_viewers_bar)
+	_refresh_viewers_bar(false)
 
 func _update_credibility_hud(new_value: int, old_value: int) -> void:
 	if _credibility_bar == null:
 		return
-	_credibility_label.text = tr("HUD_CREDIBILITY") % new_value
+	UiKit.set_bar_text(_credibility_bar, tr("HUD_CREDIBILITY") % new_value)
 	if _bar_tween:
 		_bar_tween.kill()
 	_bar_tween = create_tween()
 	_bar_tween.tween_property(_credibility_bar, "value", float(new_value), 0.4)
 	if new_value != old_value:
-		_float_text("%+d" % (new_value - old_value), UiKit.COLOR_GOOD if new_value > old_value else UiKit.COLOR_BAD, Vector2(240, 18))
+		_float_text("%+d" % (new_value - old_value), UiKit.COLOR_GOOD if new_value > old_value else UiKit.COLOR_BAD, Vector2(290, 18))
 
 func _update_viewers_hud(new_value: int, old_value: int) -> void:
-	if _viewers_label == null:
+	if _viewers_bar == null:
 		return
-	_viewers_label.text = tr("HUD_VIEWERS") % new_value
+	_refresh_viewers_bar()
 	if new_value != old_value:
-		_float_text("%+d" % (new_value - old_value), UiKit.COLOR_GOOD if new_value > old_value else UiKit.COLOR_BAD, Vector2(240, 58))
+		_float_text("%+d" % (new_value - old_value), UiKit.COLOR_GOOD if new_value > old_value else UiKit.COLOR_BAD, Vector2(290, 50))
+	# Le streamer vient de dépasser ce qu'il peut gérer : on explique ce que ça change
+	if old_value <= Debat.max_viewers and new_value > Debat.max_viewers:
+		_float_text(tr("DEBATE_OVERLOAD"), OVERLOAD_COLOR, Vector2(15, 90), 4.0, 22)
+
+## La barre de viewers est pleine à partir de la capacité ; les viewers en trop sont indiqués à côté
+## et la barre change de couleur (les pertes sont alors plus lourdes, voir [Debat]).
+func _refresh_viewers_bar(animate := true) -> void:
+	_viewers_bar.max_value = Debat.max_viewers
+	var overflow := Debat.get_overflow_viewers()
+	var text := tr("HUD_VIEWERS") % [Debat.viewers, Debat.max_viewers]
+	if overflow > 0:
+		text = tr("HUD_VIEWERS_OVERFLOW") % [Debat.viewers, Debat.max_viewers, overflow]
+	UiKit.set_bar_text(_viewers_bar, text)
+	UiKit.set_bar_fill(_viewers_bar, OVERLOAD_COLOR if overflow > 0 else UiKit.COLOR_GOOD)
+
+	var target := float(mini(Debat.viewers, Debat.max_viewers))
+	if _viewers_tween:
+		_viewers_tween.kill()
+	if animate:
+		_viewers_tween = create_tween()
+		_viewers_tween.tween_property(_viewers_bar, "value", target, 0.4)
+	else:
+		_viewers_bar.value = target
 
 ## Texte qui monte et disparaît (gain ou perte, résultat d'une preuve...).
-func _float_text(text: String, color: Color, from: Vector2, duration := 1.4) -> void:
+func _float_text(text: String, color: Color, from: Vector2, duration := 1.4, font_size := 26) -> void:
 	var label := Label.new()
 	label.text = text
 	label.position = from
-	label.add_theme_font_size_override("font_size", 26)
+	label.add_theme_font_size_override("font_size", font_size)
 	label.add_theme_color_override("font_color", color)
 	label.add_theme_color_override("font_outline_color", Color.BLACK)
 	label.add_theme_constant_override("outline_size", 6)
 	label.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	hud_layer.add_child(label)
+	_hud_layer.add_child(label)
 
 	var tween := label.create_tween().set_parallel(true)
 	tween.tween_property(label, "position:y", from.y + 28.0, duration).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	tween.tween_property(label, "modulate:a", 0.0, duration * 0.4).set_delay(duration * 0.6)
 	tween.chain().tween_callback(label.queue_free)
+
+## Le bouton qui ouvre et ferme le chat, à gauche de l'indicateur de live.
+func _build_chat_button() -> void:
+	_chat_button = UiKit.make_button(tr("CHAT_BUTTON"), Color(0.4, 0.2, 0.75), 16)
+	_chat_button.toggle_mode = true
+	# Il ne prend pas le focus : le clavier reste pour les boutons de choix
+	_chat_button.focus_mode = Control.FOCUS_NONE
+	_chat_button.custom_minimum_size = Vector2(124, 32)
+	_chat_button.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+	_chat_button.offset_right = -104.0
+	_chat_button.offset_left = -228.0
+	_chat_button.offset_top = 12.0
+	_chat_button.offset_bottom = 44.0
+	_chat_button.toggled.connect(func(open: bool) -> void: _set_chat_open(open))
+	overlay_layer.add_child(_chat_button)
+	# Les paramètres (PopupControl) restent devant le bouton, comme devant tout le reste
+	overlay_layer.move_child(_chat_button, popup_control.get_index())
+
+## Ouvre ou ferme le chat (bouton ou touche [C]). Il reçoit des messages même fermé : le bouton
+## indique combien sont arrivés depuis la dernière ouverture.
+func _set_chat_open(open: bool, animate := true) -> void:
+	twitch_chat.set_open(open, animate)
+	if open:
+		_unread_messages = 0
+	if _chat_button:
+		_chat_button.set_pressed_no_signal(open)
+		_update_chat_button()
+
+func _on_chat_message_posted(_pseudo: String, _pseudo_color: Color, _text: String) -> void:
+	if not twitch_chat.is_open():
+		_unread_messages += 1
+		_update_chat_button()
+
+func _update_chat_button() -> void:
+	_chat_button.text = tr("CHAT_BUTTON") if _unread_messages == 0 else tr("CHAT_BUTTON_UNREAD") % mini(_unread_messages, 99)
+
+# === Décor ===
+
+## Copie le fond en miroir de chaque côté (pas de raccord visible) et règle les limites de la caméra
+## sur le tout : plus de vide à l'écran, quelle que soit la distance entre les personnages.
+func _extend_background() -> void:
+	var background := get_node_or_null("BGSprite2D") as Sprite2D
+	if background == null or background.texture == null:
+		return
+	var size := background.texture.get_size() * background.scale
+	for side: int in [-1, 1]:
+		var mirror := background.duplicate() as Sprite2D
+		mirror.name = "BGMirrorLeft" if side < 0 else "BGMirrorRight"
+		mirror.flip_h = not background.flip_h
+		mirror.position = background.position + Vector2(side * size.x, 0.0)
+		add_child(mirror)
+		# Juste derrière les personnages, comme le fond d'origine
+		move_child(mirror, background.get_index() + 1)
+	camera.limit_left = floori(background.position.x - size.x * 1.5)
+	camera.limit_right = ceili(background.position.x + size.x * 1.5)
+	camera.limit_top = floori(background.position.y - size.y * 0.5)
+	camera.limit_bottom = ceili(background.position.y + size.y * 0.5)
 
 # === Caméra et personnages ===
 

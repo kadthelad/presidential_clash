@@ -1,12 +1,20 @@
 ## Fenêtre modale au centre de l'écran : un titre, un texte et quelques boutons.
-## Elle se construit toute seule : voir [method SceneUtils.show_popup] pour l'utiliser.
+## L'apparence est dans la scène (popup_dialog_ui.tscn) et dans son thème (themes/popup_theme.tres) :
+## le script remplit seulement les textes et gère les boutons.
+## Voir [method SceneUtils.show_popup] pour l'utiliser.
 class_name PopupDialogUI
 extends CanvasLayer
 
 ## Émis quand le joueur appuie sur un bouton (index du bouton). La fenêtre se ferme ensuite.
 signal closed(button_index: int)
 
-const MIN_WIDTH := 560.0
+@onready var _title_label: Label = %TitleLabel
+@onready var _body_label: RichTextLabel = %BodyLabel
+@onready var _button_row: HBoxContainer = %ButtonRow
+## Modèle du premier bouton (le bouton principal).
+@onready var _primary_button: Button = %PrimaryButton
+## Modèle des autres boutons.
+@onready var _secondary_button: Button = %SecondaryButton
 
 var _title := ""
 var _body := ""
@@ -23,49 +31,33 @@ func setup(title: String, body: String, buttons: Array[String], close_delay := 0
 	_delay = close_delay
 
 func _ready() -> void:
-	layer = 100
-
-	var dim := ColorRect.new()
-	dim.color = Color(0, 0, 0, 0.65)
-	dim.set_anchors_preset(Control.PRESET_FULL_RECT)
-	dim.mouse_filter = Control.MOUSE_FILTER_STOP
-	add_child(dim)
-
-	var center := CenterContainer.new()
-	center.set_anchors_preset(Control.PRESET_FULL_RECT)
-	center.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	dim.add_child(center)
-
-	var panel := PanelContainer.new()
-	panel.custom_minimum_size.x = MIN_WIDTH
-	panel.add_theme_stylebox_override("panel", UiKit.flat(UiKit.COLOR_PANEL, 14, UiKit.COLOR_ACCENT, 2, 24))
-	center.add_child(panel)
-
-	var box := UiKit.make_vbox(16)
-	panel.add_child(box)
-
-	if not _title.is_empty():
-		var title_label := Label.new()
-		title_label.text = _title
-		title_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		title_label.add_theme_font_size_override("font_size", 26)
-		title_label.add_theme_color_override("font_color", UiKit.COLOR_ACCENT)
-		box.add_child(title_label)
-
-	box.add_child(UiKit.make_rich_text(_body, 20))
-
-	var button_row := UiKit.make_hbox(12)
-	button_row.alignment = BoxContainer.ALIGNMENT_CENTER
-	box.add_child(button_row)
-
-	for i: int in _button_labels.size():
-		var button := UiKit.make_button(_button_labels[i], UiKit.COLOR_BLUE if i == 0 else Color(0.36, 0.36, 0.42))
-		button.pressed.connect(_on_button_pressed.bind(i))
-		button_row.add_child(button)
-		_buttons.append(button)
+	_title_label.text = _title
+	_title_label.visible = not _title.is_empty()
+	_body_label.text = _body
+	_build_buttons()
 
 	_remaining = _delay
 	_update_buttons()
+
+## Les deux boutons de la scène servent de modèles : le premier pour le bouton principal, le second pour
+## tous les autres (copié s'il y a plus de deux boutons, supprimé s'il n'y en a qu'un).
+func _build_buttons() -> void:
+	for i: int in _button_labels.size():
+		var button := _primary_button
+		if i == 1:
+			button = _secondary_button
+		elif i > 1:
+			button = _secondary_button.duplicate() as Button
+			button.unique_name_in_owner = false
+			_button_row.add_child(button)
+		_buttons.append(button)
+
+	for i: int in _buttons.size():
+		_buttons[i].pressed.connect(_on_button_pressed.bind(i))
+	if _buttons.size() < 2:
+		_secondary_button.queue_free()
+	if _buttons.is_empty():
+		_primary_button.queue_free()
 
 func _process(delta: float) -> void:
 	if _remaining <= 0.0:

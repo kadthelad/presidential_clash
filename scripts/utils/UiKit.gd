@@ -116,3 +116,31 @@ static func make_bar(fill_color: Color) -> ProgressBar:
 	bar.add_theme_stylebox_override("background", flat(Color(0, 0, 0, 0.55), 9, Color(1, 1, 1, 0.25), 1, 0.0))
 	bar.add_theme_stylebox_override("fill", flat(fill_color, 9, Color.TRANSPARENT, 0, 0.0))
 	return bar
+
+## Barre de statistique (crédibilité, viewers...) avec son texte écrit au milieu.
+## Voir [method set_bar_text] et [method set_bar_fill].
+static func make_stat_bar(fill_color: Color, width := 230.0, height := 22.0) -> ProgressBar:
+	var bar := make_bar(fill_color)
+	bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	bar.custom_minimum_size = Vector2(width, height)
+	var text := Label.new()
+	text.name = "Text"
+	text.set_anchors_preset(Control.PRESET_FULL_RECT)
+	text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	text.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	text.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	text.add_theme_font_override("font", body_font())
+	text.add_theme_font_size_override("font_size", 14)
+	text.add_theme_color_override("font_color", Color.WHITE)
+	text.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.85))
+	text.add_theme_constant_override("outline_size", 4)
+	bar.add_child(text)
+	return bar
+
+## Écrit le texte d'une barre créée avec [method make_stat_bar].
+static func set_bar_text(bar: ProgressBar, text: String) -> void:
+	(bar.get_node("Text") as Label).text = text
+
+## Change la couleur de remplissage d'une barre.
+static func set_bar_fill(bar: ProgressBar, fill_color: Color) -> void:
+	bar.add_theme_stylebox_override("fill", flat(fill_color, 9, Color.TRANSPARENT, 0, 0.0))

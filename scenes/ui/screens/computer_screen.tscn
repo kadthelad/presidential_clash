@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://gx7bkdrs0cjq" path="res://scenes/ui/screens/computer_screen.gd" id="1_knk0i"]
 [ext_resource type="Texture2D" uid="uid://csbsx7q30vhra" path="res://assets/textures/ui/BG1.png" id="2_18uyr"]
 [ext_resource type="PackedScene" uid="uid://c7usn03h1y5vg" path="res://scenes/shared/application_icon.tscn" id="3_18uyr"]
+[ext_resource type="AudioStream" uid="uid://bc61hiwh772px" path="res://assets/audio/sfx/button_press.mp3" id="4_32o4l"]
+[ext_resource type="AudioStream" uid="uid://dr1m3kq525shh" path="res://assets/audio/music/mainmenu.wav" id="5_ygpis"]
 
 [node name="ComputerScreen" type="CanvasLayer" unique_id=790516493]
 script = ExtResource("1_knk0i")
@@ -67,3 +69,16 @@ custom_minimum_size = Vector2(0, 50)
 custom_maximum_size = Vector2(-1, 100)
 layout_mode = 2
 color = Color(0.13682577, 0.13682574, 0.13682571, 1)
+
+[node name="PressSound" type="AudioStreamPlayer" parent="." unique_id=1363094421]
+unique_name_in_owner = true
+stream = ExtResource("4_32o4l")
+volume_db = -8.0
+bus = &"SFX"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1707569855]
+stream = ExtResource("5_ygpis")
+autoplay = true
+bus = &"Music"
+
+[connection signal="finished" from="Music" to="." method="_on_music_finished"]

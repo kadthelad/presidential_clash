@@ -5,6 +5,7 @@ extends PanelContainer
 @onready var close_button: Button = %CloseButton
 @onready var content: Control = %Content
 @onready var title_bar: HBoxContainer = %TitleBar
+@onready var press_sound: AudioStreamPlayer = %PressSound
 
 var app: App
 

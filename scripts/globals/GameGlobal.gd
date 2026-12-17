@@ -65,6 +65,7 @@ func start_chapter(index: int, resume := false) -> void:
 	var restored := resume and SaveData.restore_investigation(index, get_chapter_articles(chapters[index]))
 	if not restored:
 		Debat.start_chapter()
+	Debat.max_viewers = chapters[index].max_viewers
 	phase = Phase.INVESTIGATION
 	await load_scene(SceneUtils.COMPUTER_SCREEN)
 

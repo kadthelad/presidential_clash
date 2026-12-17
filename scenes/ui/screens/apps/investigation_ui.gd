@@ -4,7 +4,7 @@ extends App
 var article_container_ui_scene := preload("uid://dcfc3xa8cwbil")
 var article_content_container_ui_scene := preload("uid://dt6cnth0hibtc")
 
-@onready var googole_container: MarginContainer = %GoogoleContainer
+@onready var googole_container: Container = %GoogoleContainer
 @onready var reasearch_container: ScrollContainer = %ReasearchContainer
 @onready var article_container: MarginContainer = %ArticleContainer
 @onready var recommendations_v_box_container: VBoxContainer = %RecommendationsVBoxContainer

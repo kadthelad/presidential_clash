@@ -6,21 +6,17 @@ Un jeu sérieux sur les streamers politiques et l'élection présidentielle de 2
 
 [b]Équipe[/b]
 • Nathan Weiss : chef de projet, game design, graphismes, écriture
+• Kadir Ekici : chef de développement, game design, sons/musique
 • Emile Flatter : développement
-• Kadir Ekici : développement
 
 Projet T3 du groupe VIN26-T3-J, IUT Robert Schuman, Université de Strasbourg."""
 
-@onready var menu_buttons: VBoxContainer = $HBoxContainer/VBoxContainer
+@onready var menu_buttons: VBoxContainer = $VBoxContainer
 
 func _ready() -> void:
 	# S'il y a une partie à reprendre, on la propose en premier
 	if _has_progress():
-		var continue_button := Button.new()
-		continue_button.text = "MAIN_MENU_CONTINUE"
-		continue_button.pressed.connect(_on_continue_button_pressed)
-		menu_buttons.add_child(continue_button)
-		menu_buttons.move_child(continue_button, 0)
+		%ContinueButton.show()
 
 func _has_progress() -> bool:
 	return SaveData.has_save() and (SaveData.next_chapter_index > 0 or not SaveData.investigation.is_empty())

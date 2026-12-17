@@ -8,6 +8,12 @@ const MAX_RESPONSE_LINES := 30
 ## une base + un peu de temps par caractère, pour avoir le temps de lire.
 const AUTOPLAY_BASE_DELAY := 1.2
 const AUTOPLAY_DELAY_PER_CHARACTER := 0.02
+## Temps minimum (en secondes) entre deux sons de voix. Le son dure environ 0,08 s : avec une lettre toutes les 0,02 s
+## (vitesse normale), chaque son serait coupé au début par le suivant et on n'entendrait qu'un grésillement.
+const VOICE_MIN_INTERVAL := 0.035
+## Les caractères qui ne font pas de son : les espaces, y compris les espaces insécables des textes français.
+## Pour une voix qui se tait sur la ponctuation, il suffit d'y ajouter par exemple « .,;:!?… ».
+const VOICE_SILENT_CHARACTERS := " \t\n\r\u00a0\u2009\u202f"
 
 ## Émis quand une nouvelle ligne de dialogue commence à s'afficher.
 signal dialogue_line_started(line: DialogueLine)
@@ -36,6 +42,23 @@ signal dialogue_finished
 	"erreur": Color(0.62, 0.62, 0.68),
 }
 
+@export_group("Skip")
+## Skip (touche [member skip_action] maintenue) : les lignes défilent d'elles-mêmes, une toutes les [member skip_line_delay]
+## secondes. Chaque ligne s'affiche tout de suite en entier et reste à l'écran ce temps-là : plus la valeur est grande, plus
+## le skip est lent. Un simple appui fait un seul pas, comme « passer ».
+@export_range(0.1, 2.0, 0.05, "suffix:s") var skip_line_delay := 0.4
+
+@export_group("Voix")
+## Hauteur de la voix de chaque personnage, selon son nom dans le fichier .dialogue : 1.0 = le son tel quel, plus haut =
+## plus aigu, plus bas = plus grave. Un personnage qui n'est pas dans la liste a [member default_voice_pitch].
+@export var voice_pitches: Dictionary[String, float] = {
+	"Joueur": 0.85,
+	"Léa": 1.25,
+}
+@export var default_voice_pitch := 1.0
+## Écart aléatoire de la hauteur d'une lettre à l'autre (0.05 = ± 5 %). Sans lui, la voix sonne comme un robot.
+@export_range(0.0, 0.3, 0.01) var voice_pitch_variation := 0.05
+
 ## Appelée quand le joueur choisit une réponse, avant de passer à la suite du dialogue.
 ## Elle peut attendre (await) et reçoit la [DialogueResponse]. Elle renvoie false pour annuler
 ## le choix : les boutons restent alors affichés. Si elle n'est pas définie, tout choix est accepté.
@@ -45,6 +68,8 @@ var response_interceptor: Callable
 @onready var main_text_rich_text_label: DialogueLabel = %MainTextRichTextLabel
 @onready var pass_text_label: Label = %PassTextLabel
 @onready var responses_menu: DialogueResponsesMenu = %ResponsesMenu
+## Le petit son joué à chaque lettre (sur le bus « Voice »).
+@onready var voice_sound: AudioStreamPlayer = %VoiceSound
 
 var is_waiting_for_input := false
 var is_waiting_for_response := false
@@ -58,6 +83,11 @@ var _history_box: VBoxContainer
 var _history_scroll: ScrollContainer
 var _autoplay_label: Label
 var _is_handling_response := false
+## Skip maintenu : les lignes défilent (voir [method _process]). [member _skip_wait] : temps restant avant la ligne suivante.
+var _skip_held := false
+var _skip_wait := 0.0
+## Instant (en secondes) du dernier son de voix, pour [constant VOICE_MIN_INTERVAL].
+var _last_voice_time := -1.0
 
 var dialogue_line: DialogueLine:
 	set(value):
@@ -80,6 +110,7 @@ func _ready() -> void:
 	main_text_rich_text_label.skip_action = skip_action
 	responses_menu.next_action = next_action
 	responses_menu.response_selected.connect(_on_responses_menu_response_selected)
+	main_text_rich_text_label.spoke.connect(_on_text_letter_spoke)
 	if auto_start and is_instance_valid(dialogue_resource):
 		start()
 
@@ -88,31 +119,43 @@ func _unhandled_input(event: InputEvent) -> void:
 		_set_autoplay(not autoplay)
 		return
 
-	if not visible or not is_instance_valid(dialogue_line) or dialog_history_panel.visible:
+	if not _is_dialogue_active() or is_waiting_for_response:
 		return
 
-	if main_text_rich_text_label.is_typing:
-		if event.is_action_pressed(skip_action) or event.is_action_pressed(next_action):
-			get_viewport().set_input_as_handled()
-			main_text_rich_text_label.skip_typing()
-		return
-
-	if dialogue_line.responses.size() > 0:
-		return
-
-	if is_waiting_for_input and event.is_action_pressed(next_action):
+	# Passer (Entrée, clic gauche) et skip (Shift) font un pas : la ligne s'affiche en entier si elle s'écrit encore, sinon
+	# on passe à la suivante. Maintenir skip fait ensuite défiler les lignes à la suite (voir _process).
+	var is_skip := event.is_action_pressed(skip_action)
+	if is_skip or event.is_action_pressed(next_action):
 		get_viewport().set_input_as_handled()
-		next(dialogue_line.next_id)
-
-func _process(delta: float) -> void:
-	if not visible or not is_instance_valid(dialogue_line) or dialog_history_panel.visible:
-		return
-	if !is_waiting_for_response and Input.is_action_pressed(skip_action):
-		if !is_waiting_for_input:
+		if is_skip:
+			_skip_held = true
+			_skip_wait = skip_line_delay
+		if main_text_rich_text_label.is_typing:
 			main_text_rich_text_label.skip_typing()
-		else:
-			get_viewport().set_input_as_handled()
+		elif is_waiting_for_input:
 			next(dialogue_line.next_id)
+
+## Skip maintenu : une ligne toutes les [member skip_line_delay] secondes, jusqu'au prochain choix. Il faut alors relâcher
+## puis appuyer de nouveau.
+func _process(delta: float) -> void:
+	if not _skip_held:
+		return
+	if not Input.is_action_pressed(skip_action) or is_waiting_for_response or not _is_dialogue_active():
+		_skip_held = false
+		return
+
+	# Chaque ligne s'affiche tout de suite en entier, reste à l'écran un moment, puis la suivante arrive
+	if main_text_rich_text_label.is_typing:
+		main_text_rich_text_label.skip_typing()
+		_skip_wait = skip_line_delay
+	elif is_waiting_for_input:
+		_skip_wait -= delta
+		if _skip_wait <= 0.0:
+			next(dialogue_line.next_id)
+
+## Le dialogue est à l'écran et le joueur peut le faire avancer (l'historique est fermé).
+func _is_dialogue_active() -> bool:
+	return visible and is_instance_valid(dialogue_line) and not dialog_history_panel.visible
 
 ## Start some dialogue
 func start(with_dialogue_resource: DialogueResource = null, cue: String = "", extra_game_states: Array = []) -> void:
@@ -182,6 +225,8 @@ func _style_responses() -> void:
 
 ## Go to the next line
 func next(next_id: String) -> void:
+	# La ligne suivante peut mettre quelques images à arriver : pas de deuxième appel d'ici là
+	is_waiting_for_input = false
 	dialogue_line = await dialogue_resource.get_next_dialogue_line(next_id, temporary_game_states)
 
 ## Renvoie le nom du titre (ex. "p1_e2_choix") du fichier .dialogue qui contient la ligne
@@ -203,6 +248,11 @@ func get_cue_of_id(line_id: String) -> String:
 			found_cue = cue
 			found_id = cue_id.to_int()
 	return found_cue
+
+## Indique si la ligne [param line_id] est la première d'un titre (~) du fichier .dialogue : c'est le début
+## d'une partie du dialogue, ou un retour au début d'un choix.
+func is_first_line_of_cue(line_id: String) -> bool:
+	return dialogue_resource.cues.values().has(_get_local_id(line_id))
 
 ## Indique si choisir [param response] ramène au même choix, c'est-à-dire si c'est une mauvaise
 ## réponse (convention des fichiers .dialogue : « l'adversaire reprend son idée et on revient
@@ -249,6 +299,25 @@ func _on_responses_menu_response_selected(response: DialogueResponse) -> void:
 	response_chosen.emit(response)
 	_is_handling_response = false
 	next(response.next_id)
+
+# === Voix ===
+
+## Chaque lettre qui apparaît fait un petit son : la voix de celui qui parle. Pas de son pour les espaces, ni quand
+## personne ne parle (narration), ni plus souvent que [constant VOICE_MIN_INTERVAL].
+func _on_text_letter_spoke(letter: String, _letter_index: int, _speed: float) -> void:
+	if VOICE_SILENT_CHARACTERS.contains(letter) or not is_instance_valid(dialogue_line) or dialogue_line.character.is_empty():
+		return
+	var now := Time.get_ticks_msec() / 1000.0
+	if now - _last_voice_time < VOICE_MIN_INTERVAL:
+		return
+	_last_voice_time = now
+
+	voice_sound.pitch_scale = get_voice_pitch(dialogue_line.character) * randf_range(1.0 - voice_pitch_variation, 1.0 + voice_pitch_variation)
+	voice_sound.play()
+
+## Hauteur de la voix de [param speaker] (son nom dans le fichier .dialogue) : voir [member voice_pitches].
+func get_voice_pitch(speaker: String) -> float:
+	return voice_pitches.get(speaker, default_voice_pitch)
 
 # === Historique des répliques ===
 

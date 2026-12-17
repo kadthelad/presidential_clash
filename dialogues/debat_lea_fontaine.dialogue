@@ -19,6 +19,13 @@
 # Les gains et les pertes (viewers, crédibilité) sont gérés par le jeu : voir Debat.gd.
 # Bonne réponse : on passe à la suite. Mauvaise réponse : Léa reprend son idée, on revient au choix.
 # « Joueur » = le personnage principal (renommer si besoin).
+# Expressions des personnages (facultatif) : à la fin d'une ligne, [#expression=nom] change l'animation de celui
+# qui parle et [#reaction=nom] celle de l'autre personnage ; [#expression=default] revient à la normale. Exemples :
+#   Léa: Quoi ?! [#expression=angry]
+#   Joueur: Hmm... [#reaction=smug]
+# « nom » est une animation des SpriteFrames du personnage (ignorée tant qu'elle n'existe pas).
+# L'expression reste jusqu'au prochain choix ou à la prochaine partie (titre ~). Le jeu en joue aussi tout seul :
+# thinking (le joueur choisit), proof (preuve), countered (Léa contrée), wrong (le joueur se trompe) : voir DebatExpressions.gd.
 # =====================================================================
 
 ~ start

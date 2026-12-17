@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://3ogatr68v2si" path="res://scenes/ui/screens/dialog_ui.gd" id="1_mwaf6"]
 [ext_resource type="Script" uid="uid://g32um0mltv5d" path="res://addons/dialogue_manager/nodes/dialogue_label/dialogue_label.gd" id="2_dlbl"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/nodes/responses_menu/dialogue_responses_menu.gd" id="3_rspm"]
+[ext_resource type="AudioStream" uid="uid://r1qrtr1pr3r6" path="res://assets/audio/sfx/voice.wav" id="4_ib7vl"]
+[ext_resource type="AudioStream" uid="uid://cdlrk5nlxh33x" path="res://assets/audio/music/debat_tension.mp3" id="5_putyl"]
 
 [sub_resource type="Theme" id="Theme_ib7vl"]
 Button/styles/focus = null
@@ -22,7 +24,7 @@ border_color = Color(0.85490197, 0.8117647, 0.4862745, 1)
 expand_margin_left = 50.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_sdpoi"]
-font_size = 24
+font_size = 28
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m8dyk"]
 bg_color = Color(0.16470589, 0.16470589, 0.16470589, 0.39215687)
@@ -63,8 +65,9 @@ script = ExtResource("3_rspm")
 
 [node name="NamePanel" type="Panel" parent="VBoxContainer" unique_id=795962611]
 custom_minimum_size = Vector2(0, 50)
-custom_maximum_size = Vector2(500, -1)
+custom_maximum_size = Vector2(250, -1)
 layout_mode = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_sdpoi")
 
 [node name="SpeakerNameLabel" type="Label" parent="VBoxContainer/NamePanel" unique_id=1533498501]
@@ -105,6 +108,7 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
+mouse_filter = 2
 theme_override_font_sizes/normal_font_size = 38
 bbcode_enabled = true
 scroll_active = false
@@ -134,3 +138,15 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 10
 text = "DIALOG_HINT_BAR"
+
+[node name="VoiceSound" type="AudioStreamPlayer" parent="." unique_id=1609917272]
+unique_name_in_owner = true
+stream = ExtResource("4_ib7vl")
+volume_db = -9.093
+max_polyphony = 4
+bus = &"Voice"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=864588033]
+stream = ExtResource("5_putyl")
+autoplay = true
+bus = &"Music"

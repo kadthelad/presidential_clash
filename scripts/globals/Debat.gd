@@ -46,6 +46,23 @@ const CHOICE_EFFECTS: Dictionary[String, Vector2i] = {
 const RECOVERY_CREDIBILITY := 15
 const RECOVERY_VIEWERS := 15
 
+# === Capacité de viewers ===
+## Capacité par défaut (chaque chapitre fixe la sienne : voir [member Chapter.max_viewers]).
+const DEFAULT_MAX_VIEWERS := 100
+## Quand il y a plus de viewers que la capacité, les mauvaises décisions coûtent plus cher : les pertes
+## sont multipliées par 1 + (viewers en trop / capacité) * OVERFLOW_PENALTY_BONUS (la surcharge compte
+## au maximum pour 100 % de la capacité : à 2 fois la capacité, les pertes sont x1,75).
+const OVERFLOW_PENALTY_BONUS := 0.75
+## Les choix qui sont de mauvaises décisions (leurs pertes augmentent avec la surcharge).
+const BAD_CHOICE_TYPES: Array[String] = ["preuve_ko", "erreur"]
+
+# === Score de fin de débat ===
+const SCORE_PER_CREDIBILITY := 10
+## Les viewers jusqu'à la capacité valent 1 point chacun...
+const SCORE_PER_VIEWER := 1
+## ...ceux en trop (la surcharge) en valent 3 : c'est le gain du risque pris.
+const SCORE_PER_OVERFLOW_VIEWER := 3
+
 var credibility := START_CREDIBILITY:
 	set(value):
 		var old_value := credibility
@@ -72,6 +89,10 @@ var notes := ""
 
 ## Record de viewers pendant le chapitre (affiché dans l'écran de score).
 var peak_viewers := START_VIEWERS
+## Nombre de viewers que le streamer peut gérer : le maximum de la barre de viewers.
+var max_viewers := DEFAULT_MAX_VIEWERS
+## Multiplicateur de pertes appliqué au dernier choix (1.0 sans surcharge). Sert à l'afficher au joueur.
+var last_penalty_multiplier := 1.0
 
 ## Remet tout à zéro pour commencer un chapitre.
 func start_chapter() -> void:
@@ -124,12 +145,43 @@ func present_evidence(article: Article, expected_evidence: String) -> bool:
 	return correct
 
 ## Applique l'effet d'un type de choix (voir [constant CHOICE_EFFECTS]).
+## Quand il y a trop de viewers, les mauvaises décisions coûtent plus cher (voir [method get_penalty_multiplier]).
 ## Renvoie l'effet appliqué, ou Vector2i.ZERO si le type est inconnu.
 func apply_choice_effect(choice_type: String) -> Vector2i:
 	var effect: Vector2i = CHOICE_EFFECTS.get(choice_type, Vector2i.ZERO)
+	last_penalty_multiplier = get_penalty_multiplier() if BAD_CHOICE_TYPES.has(choice_type) else 1.0
+	effect = Vector2i(roundi(effect.x * last_penalty_multiplier), roundi(effect.y * last_penalty_multiplier))
 	credibility += effect.x
 	viewers += effect.y
 	return effect
+
+## Nombre de viewers au-delà de la capacité (0 s'il n'y en a pas trop).
+func get_overflow_viewers() -> int:
+	return maxi(viewers - max_viewers, 0)
+
+## Le streamer a plus de viewers qu'il ne peut en gérer.
+func is_overloaded() -> bool:
+	return viewers > max_viewers
+
+## Multiplicateur des pertes d'une mauvaise décision : 1.0 jusqu'à la capacité, puis de plus en plus
+## grand avec la surcharge (voir [constant OVERFLOW_PENALTY_BONUS]).
+func get_penalty_multiplier() -> float:
+	var overflow_ratio := clampf(float(get_overflow_viewers()) / maxi(max_viewers, 1), 0.0, 1.0)
+	return 1.0 + overflow_ratio * OVERFLOW_PENALTY_BONUS
+
+## Le détail du score : { "credibility", "viewers", "overflow" } (des points).
+func get_score_breakdown() -> Dictionary:
+	return {
+		"credibility": credibility * SCORE_PER_CREDIBILITY,
+		"viewers": mini(viewers, max_viewers) * SCORE_PER_VIEWER,
+		"overflow": get_overflow_viewers() * SCORE_PER_OVERFLOW_VIEWER,
+	}
+
+## Le score de fin de débat. Les viewers en trop rapportent plus de points, mais ils rendent les
+## mauvaises décisions plus coûteuses : c'est le risque à prendre.
+func get_score() -> int:
+	var breakdown := get_score_breakdown()
+	return breakdown["credibility"] + breakdown["viewers"] + breakdown["overflow"]
 
 ## Nombre de preuves utilisées dont le média est de ce bord.
 func count_used_evidence(side: Media.PoliticalSide) -> int:

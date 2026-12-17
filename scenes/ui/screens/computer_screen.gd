@@ -21,6 +21,7 @@ const TOAST_DURATION := 3.5
 @onready var main_control: Control = %MainControl
 @onready var wallpaper_texture_rect: TextureRect = $MainControl/VBoxContainer/WallpaperTextureRect
 @onready var taskbar: ColorRect = $MainControl/VBoxContainer/BarColorRect
+@onready var press_sound: AudioStreamPlayer = %PressSound
 
 var _app_icons: Dictionary[String, ApplicationIconUI] = {}
 var _credibility_bar: ProgressBar
@@ -110,6 +111,11 @@ func _ready() -> void:
 
 	_show_intro_popups()
 
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("game_mouse_click"):
+		if press_sound:
+			press_sound.play()
+
 ## Au début de l'enquête : le tutoriel (la toute première fois), puis le sujet du chapitre.
 func _show_intro_popups() -> void:
 	if not SaveData.tutorial_seen:
@@ -185,3 +191,7 @@ func _update_credibility_display() -> void:
 
 func _update_folder_label() -> void:
 	_folder_label.text = tr("COMPUTER_FOLDER_COUNT") % Debat.bullet_hints.size()
+
+
+func _on_music_finished() -> void:
+	$Music.play()

@@ -1,7 +1,69 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cq2hkkvrlp6ld"]
 
-[ext_resource type="Script" path="res://scenes/ui/screens/popup_dialog_ui.gd" id="1_popup"]
+[ext_resource type="Script" uid="uid://csecgdelb5tjk" path="res://scenes/ui/screens/popup_dialog_ui.gd" id="1_popup"]
+[ext_resource type="Theme" uid="uid://dfpafct7ehrab" path="res://themes/popup_theme.tres" id="2_theme"]
 
-[node name="PopupDialogUI" type="CanvasLayer"]
+[node name="PopupDialogUI" type="CanvasLayer" unique_id=1624275510]
 layer = 100
 script = ExtResource("1_popup")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=72574966]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+color = Color(0, 0, 0, 0.65)
+
+[node name="Center" type="CenterContainer" parent="Dim" unique_id=1753140220]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Dim/Center" unique_id=455306576]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+theme_type_variation = &"PopupFrame"
+
+[node name="Box" type="VBoxContainer" parent="Dim/Center/Panel" unique_id=1061361438]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleLabel" type="Label" parent="Dim/Center/Panel/Box" unique_id=69725995]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PopupTitle"
+text = "Titre de la fenêtre"
+autowrap_mode = 3
+
+[node name="BodyLabel" type="RichTextLabel" parent="Dim/Center/Panel/Box" unique_id=1348167264]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PopupBody"
+bbcode_enabled = true
+text = "Le texte de la fenêtre, avec du [b]gras[/b] et de la [color=#e8806a]couleur[/color]."
+fit_content = true
+scroll_active = false
+
+[node name="ButtonRow" type="HBoxContainer" parent="Dim/Center/Panel/Box" unique_id=1787453066]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="PrimaryButton" type="Button" parent="Dim/Center/Panel/Box/ButtonRow" unique_id=1942121064]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PopupButtonPrimary"
+text = "Oui"
+
+[node name="SecondaryButton" type="Button" parent="Dim/Center/Panel/Box/ButtonRow" unique_id=1677668680]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PopupButton"
+text = "Non"

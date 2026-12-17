@@ -63,6 +63,10 @@ Quand tu as assez de preuves, clique sur [b]Lancer le live[/b].""",
 • [color=#59bf59][b]Vert[/b][/color] : tu présentes une [b]preuve[/b]. Tu choisis un article de ton dossier. La bonne preuve rapporte beaucoup de crédibilité ET de viewers. Une mauvaise preuve en fait perdre beaucoup plus qu'une simple mauvaise réponse !
 • [color=#9e9eae][b]Gris[/b][/color] : une mauvaise réponse. Tu perds un peu des deux.
 
+[b]La barre de viewers[/b] a une capacité : le nombre de viewers que tu peux gérer (petite pour le premier débat). Si tu en as plus, la barre devient dorée : les viewers en trop te rapportent [b]plus de points[/b] au score, mais tes mauvaises décisions (mauvaise réponse, mauvaise preuve) te coûtent [b]plus cher[/b], jusqu'à 75 % de plus.
+
+Le [b]chat[/b] est ouvert au début du live : tu peux le fermer et le rouvrir avec le bouton « Chat » (ou la touche C).
+
 Si tu te trompes, ton invité reprend son idée et tu dois choisir de nouveau.
 
 À la fin du live, un écran de score affiche ta crédibilité, tes viewers et ton [b]bord politique[/b], qui dépend des médias dont tu as présenté les articles.""",

@@ -1,6 +1,7 @@
 ## Faux chat Twitch affiché en haut à droite de l'écran pendant le live.
-## Il peut se cacher sur le côté droit de l'écran (en laissant dépasser un petit bout)
-## pour laisser la place aux boutons de choix, puis revenir.
+## Il glisse hors de l'écran (sur le côté droit) quand il est fermé, et revient quand on l'ouvre :
+## voir [method set_open]. C'est la scène du débat qui décide quand (elle l'ouvre au départ et
+## donne un bouton au joueur pour le fermer et le rouvrir).
 class_name TwitchChatUI
 extends PanelContainer
 
@@ -10,8 +11,8 @@ const MAX_MESSAGES := 50
 const SLIDE_DURATION := 0.35
 ## Marge entre le chat et le bord droit de l'écran quand il est affiché.
 const SHOWN_MARGIN := 15.0
-## Largeur (en pixels) du chat qui dépasse quand il est caché.
-const PEEK_WIDTH := 30.0
+## Largeur (en pixels) du chat qui dépasse quand il est fermé (0 : il est entièrement caché).
+const PEEK_WIDTH := 0.0
 const TEXT_COLOR := "#efeff1"
 
 @onready var viewers_label: Label = %ViewersLabel
@@ -44,15 +45,28 @@ func add_message(pseudo: String, pseudo_color: Color, text: String) -> void:
 	while messages_label.get_paragraph_count() > MAX_MESSAGES:
 		messages_label.remove_paragraph(0)
 
+## Ouvre ou ferme le chat. [param animate] : false pour le placer tout de suite (au lancement de la scène).
+## Les messages continuent d'arriver quand il est fermé : le joueur les retrouve en l'ouvrant.
+func set_open(open: bool, animate := true) -> void:
+	is_hidden_on_side = not open
+	var target_x := _get_shown_x() if open else _get_hidden_x()
+	if animate:
+		_slide_to(target_x)
+		return
+	if _slide_tween:
+		_slide_tween.kill()
+	position.x = target_x
+
+func is_open() -> bool:
+	return not is_hidden_on_side
+
 ## Montre tout le chat.
 func slide_in() -> void:
-	_slide_to(_get_shown_x())
-	is_hidden_on_side = false
+	set_open(true)
 
 ## Cache le chat sur le côté droit de l'écran, en laissant dépasser [constant PEEK_WIDTH] pixels.
 func slide_out() -> void:
-	_slide_to(_get_hidden_x())
-	is_hidden_on_side = true
+	set_open(false)
 
 func _get_shown_x() -> float:
 	return get_parent_area_size().x - size.x - SHOWN_MARGIN

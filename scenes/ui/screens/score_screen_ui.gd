@@ -7,6 +7,14 @@ extends CanvasLayer
 ## Émis quand le joueur ferme l'écran de score pour passer à la suite.
 signal continue_requested
 
+## Couleur des viewers en trop (la surcharge), comme dans la barre de viewers du débat.
+const OVERLOAD_COLOR := Color(1.0, 0.72, 0.2)
+
+## La liste des preuves montre ce nombre de lignes, puis elle défile : l'écran de score (et son bouton
+## « Continuer ») tient ainsi toujours dans la fenêtre, même avec beaucoup de preuves.
+const MAX_VISIBLE_EVIDENCE := 3
+const EVIDENCE_ROW_HEIGHT := 29
+
 func _ready() -> void:
 	layer = 80
 
@@ -20,11 +28,11 @@ func _ready() -> void:
 	dim.add_child(center)
 
 	var panel := PanelContainer.new()
-	panel.custom_minimum_size.x = 640
-	panel.add_theme_stylebox_override("panel", UiKit.flat(UiKit.COLOR_PANEL, 14, UiKit.COLOR_ACCENT, 2, 26.0))
+	panel.custom_minimum_size.x = 900
+	panel.add_theme_stylebox_override("panel", UiKit.flat(UiKit.COLOR_PANEL, 14, UiKit.COLOR_ACCENT, 2, 22.0))
 	center.add_child(panel)
 
-	var box := UiKit.make_vbox(14)
+	var box := UiKit.make_vbox(10)
 	panel.add_child(box)
 
 	var title := Label.new()
@@ -38,7 +46,10 @@ func _ready() -> void:
 		box.add_child(UiKit.make_label(chapter.title, 20, UiKit.COLOR_MUTED))
 
 	box.add_child(_make_stat_row(tr("SCORE_CREDIBILITY"), "%d / %d" % [Debat.credibility, Debat.MAX_CREDIBILITY], UiKit.COLOR_BLUE))
-	box.add_child(_make_stat_row(tr("SCORE_VIEWERS"), str(Debat.viewers), UiKit.COLOR_GOOD))
+	var overflow := Debat.get_overflow_viewers()
+	box.add_child(_make_stat_row(tr("SCORE_VIEWERS"), "%d / %d" % [Debat.viewers, Debat.max_viewers], OVERLOAD_COLOR if overflow > 0 else UiKit.COLOR_GOOD))
+	if overflow > 0:
+		box.add_child(UiKit.make_rich_text(tr("SCORE_OVERFLOW_NOTE") % [overflow, Debat.SCORE_PER_OVERFLOW_VIEWER], 17, OVERLOAD_COLOR))
 	box.add_child(_make_stat_row(tr("SCORE_PEAK_VIEWERS"), str(Debat.peak_viewers), UiKit.COLOR_MUTED))
 
 	var lean := Debat.get_political_lean()
@@ -49,10 +60,14 @@ func _ready() -> void:
 	box.add_child(UiKit.make_label(tr("SCORE_EVIDENCE_USED"), 20, UiKit.COLOR_ACCENT))
 	if Debat.used_evidence.is_empty():
 		box.add_child(UiKit.make_label(tr("SCORE_NO_EVIDENCE"), 17, UiKit.COLOR_MUTED))
-	for article: Article in Debat.used_evidence:
-		var media_name := article.media.media_name if article.media else "?"
-		var side := _get_side_name(article.media.political_side) if article.media else ""
-		box.add_child(UiKit.make_label("• %s — %s (%s)" % [media_name, article.title, side], 17, UiKit.COLOR_TEXT))
+	else:
+		box.add_child(_make_evidence_list())
+
+	# Le score : la crédibilité, les viewers jusqu'à la capacité, et ceux en trop (qui valent plus)
+	box.add_child(HSeparator.new())
+	box.add_child(_make_stat_row(tr("SCORE_TOTAL"), str(Debat.get_score()), UiKit.COLOR_ACCENT))
+	var breakdown := Debat.get_score_breakdown()
+	box.add_child(UiKit.make_rich_text(tr("SCORE_BREAKDOWN") % [breakdown["credibility"], breakdown["viewers"], breakdown["overflow"]], 17, UiKit.COLOR_MUTED))
 
 	var button_row := UiKit.make_hbox(10)
 	button_row.alignment = BoxContainer.ALIGNMENT_END
@@ -61,6 +76,24 @@ func _ready() -> void:
 	next_button.pressed.connect(_on_continue_pressed)
 	button_row.add_child(next_button)
 	next_button.grab_focus()
+
+## La liste des preuves présentées : média, titre et bord du média. Elle défile à partir de
+## [constant MAX_VISIBLE_EVIDENCE] lignes, et les titres trop longs passent à la ligne.
+func _make_evidence_list() -> Control:
+	var list := UiKit.make_vbox(6)
+	list.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	for article: Article in Debat.used_evidence:
+		var media_name := article.media.media_name if article.media else "?"
+		var side := _get_side_name(article.media.political_side) if article.media else ""
+		var entry := UiKit.make_label("• %s — %s (%s)" % [media_name, article.title, side], 17, UiKit.COLOR_TEXT)
+		entry.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		list.add_child(entry)
+
+	var scroll := ScrollContainer.new()
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.custom_minimum_size.y = mini(Debat.used_evidence.size(), MAX_VISIBLE_EVIDENCE) * EVIDENCE_ROW_HEIGHT
+	scroll.add_child(list)
+	return scroll
 
 func _make_stat_row(stat_name: String, value: String, color: Color) -> Control:
 	var row := UiKit.make_hbox(12)

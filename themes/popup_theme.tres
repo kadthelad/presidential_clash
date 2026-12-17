@@ -1,0 +1,175 @@
+[gd_resource type="Theme" format=3 uid="uid://dfpafct7ehrab"]
+
+[ext_resource type="FontFile" uid="uid://c5cdd58pc110d" path="res://assets/fonts/dialog_font/DoppioOne-Regular.ttf" id="1_doppio"]
+
+[sub_resource type="FontVariation" id="FontVariation_bold"]
+base_font = ExtResource("1_doppio")
+variation_embolden = 0.7
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_disabled"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.162, 0.162, 0.189, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_focus"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.456, 0.456, 0.507, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.85, 0.81, 0.49, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_hover"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.456, 0.456, 0.507, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_normal"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.36, 0.36, 0.42, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_secondary_pressed"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.288, 0.288, 0.336, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_disabled"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.135, 0.225, 0.405, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_focus"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.405, 0.575, 0.915, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_hover"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.405, 0.575, 0.915, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_normal"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.3, 0.5, 0.9, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_primary_pressed"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.24, 0.4, 0.72, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.25136533, 0.2513839, 0.29345778, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[resource]
+PopupBody/base_type = &"RichTextLabel"
+PopupBody/colors/default_color = Color(0.94, 0.94, 0.95, 1)
+PopupBody/font_sizes/bold_font_size = 20
+PopupBody/font_sizes/normal_font_size = 20
+PopupBody/fonts/bold_font = SubResource("FontVariation_bold")
+PopupBody/fonts/normal_font = ExtResource("1_doppio")
+PopupButton/base_type = &"Button"
+PopupButton/colors/font_color = Color(1, 1, 1, 1)
+PopupButton/colors/font_disabled_color = Color(1, 1, 1, 0.5)
+PopupButton/colors/font_focus_color = Color(1, 1, 1, 1)
+PopupButton/colors/font_hover_color = Color(1, 1, 1, 1)
+PopupButton/colors/font_pressed_color = Color(1, 1, 1, 1)
+PopupButton/font_sizes/font_size = 20
+PopupButton/fonts/font = ExtResource("1_doppio")
+PopupButton/styles/disabled = SubResource("StyleBoxFlat_secondary_disabled")
+PopupButton/styles/focus = SubResource("StyleBoxFlat_secondary_focus")
+PopupButton/styles/hover = SubResource("StyleBoxFlat_secondary_hover")
+PopupButton/styles/normal = SubResource("StyleBoxFlat_secondary_normal")
+PopupButton/styles/pressed = SubResource("StyleBoxFlat_secondary_pressed")
+PopupButtonPrimary/base_type = &"PopupButton"
+PopupButtonPrimary/styles/disabled = SubResource("StyleBoxFlat_primary_disabled")
+PopupButtonPrimary/styles/focus = SubResource("StyleBoxFlat_primary_focus")
+PopupButtonPrimary/styles/hover = SubResource("StyleBoxFlat_primary_hover")
+PopupButtonPrimary/styles/normal = SubResource("StyleBoxFlat_primary_normal")
+PopupButtonPrimary/styles/pressed = SubResource("StyleBoxFlat_primary_pressed")
+PopupFrame/base_type = &"PanelContainer"
+PopupFrame/styles/panel = SubResource("StyleBoxFlat_panel")
+PopupTitle/base_type = &"Label"
+PopupTitle/colors/font_color = Color(0.6295279, 0.7567911, 0.51867616, 1)
+PopupTitle/font_sizes/font_size = 26

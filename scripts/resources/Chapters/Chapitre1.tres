@@ -10,5 +10,6 @@ title = "Chapitre 1 — La transition écologique"
 subject = "La transition écologique : promesses tenables ?"
 briefing = "Ce soir, tu reçois Léa Fontaine, streameuse écolo, pour un duplex sur la transition écologique. Elle parlera d'emplois verts, d'éoliennes, des efforts de chacun et de transports. Elle est sincère, mais elle se trompe parfois sur les chiffres.\n\nCherche des articles sur ces thèmes dans l'app Internet. Valide les articles fiables, ignore les fake news : les articles validés iront dans ton dossier et te serviront de preuves pendant le live."
 opponent_name = "Léa"
+max_viewers = 100
 investigation = ExtResource("2_inv")
 debate_dialogue = ExtResource("3_dialogue")

@@ -81,7 +81,7 @@ Le joueur affronte un adversaire **en stream (format duplex)**. Il doit démenti
 
 ## 4. Mécanique de débat
 
-**[Décidé, version du 12/12/2026]** Pendant le débat, après chaque prise de parole de l'adversaire, le joueur a **4 réponses : trois bonnes et une mauvaise** (évidente, le jeu n'est pas fait pour être difficile). Deux jauges suivent la partie : la **crédibilité** (barre de 0 à 100) et la **popularité** (le nombre de viewers).
+**[Décidé, version du 12/12/2026]** Pendant le débat, après chaque prise de parole de l'adversaire, le joueur a **4 réponses : trois bonnes et une mauvaise** (évidente, le jeu n'est pas fait pour être difficile). Deux jauges suivent la partie : la **crédibilité** (barre de 0 à 100) et la **popularité** (le nombre de viewers, aussi une barre, dont le maximum est la capacité du streamer : voir plus bas).
 
 | Couleur | Type de choix (`[#color=...]`) | Effet |
 |---|---|---|
@@ -92,8 +92,10 @@ Le joueur affronte un adversaire **en stream (format duplex)**. Il doit démenti
 
 - Une **mauvaise réponse** (gris) ou une **mauvaise preuve** ramène au **même choix**, jusqu'à ce que le joueur trouve une bonne réponse.
 - Il n'y a **pas de vrai game over** : si la crédibilité ou les viewers tombent à 0, une fenêtre propose d'en regagner un peu (+15) pour continuer.
-- Les chiffres exacts sont dans `scripts/globals/Debat.gd` (`CHOICE_EFFECTS`). C'est le seul endroit à modifier pour équilibrer le jeu.
-- À la fin, un **écran de score** affiche la crédibilité, les viewers et le **bord politique** du joueur (voir section 14).
+- La barre de viewers a une **capacité** propre à chaque chapitre (**100** au chapitre 1, volontairement petite). Au-delà, la barre devient dorée : les viewers en trop rapportent **plus de points** au score (×3 au lieu de ×1), mais les **mauvaises décisions** (réponse grise, mauvaise preuve) coûtent **plus cher** : leurs pertes sont multipliées jusqu'à ×1,75. C'est le risque à prendre.
+- Le **chat** est ouvert au début du live : un bouton « Chat » (ou la touche **C**) le ferme et le rouvre.
+- Les chiffres exacts sont dans `scripts/globals/Debat.gd` (`CHOICE_EFFECTS`, `OVERFLOW_PENALTY_BONUS`, `SCORE_PER_*`). C'est le seul endroit à modifier pour équilibrer le jeu.
+- À la fin, un **écran de score** affiche la crédibilité, les viewers, le **bord politique** du joueur et le **score** total (voir section 14).
 
 *(L'ancienne mécanique « mind chess » à une seule bonne réponse, question / preuve / silence, a été remplacée par celle-ci.)*
 
@@ -215,6 +217,7 @@ Chaque preuve existe sous la forme de **3 articles** dans `scripts/resources/Res
         => p1_e1_choix
 ```
 
+- Une réplique peut changer l'animation des personnages avec une étiquette à la fin de la ligne : `Léa: Quoi ?! [#expression=angry]` (celui qui parle) ou `Joueur: Hmm... [#reaction=smug]` (l'autre personnage). `[#expression=default]` revient à la normale (voir « Les expressions des personnages », section 14).
 - Le libellé d'un bouton doit rester court (environ 30 caractères maximum).
 - Pas de lignes `Chat:` et pas de `set Debat.credibility` / `set Debat.viewers` : le chat et les jauges sont gérés ailleurs.
 - `Joueur` est un nom provisoire pour le personnage principal.
@@ -335,13 +338,15 @@ Seules **B** (25 jours de marge) et **C** (6 jours) ont de la marge. Les trois b
 |---|---|
 | `scripts/globals/GameGlobal.gd` | Enchaîne les écrans, liste des chapitres, sauvegarde automatique de l'enquête |
 | `scripts/globals/Debat.gd` | **État de la partie** (crédibilité, viewers, dossier d'enquête, preuves utilisées) et **toutes les règles chiffrées** |
-| `scripts/classes/Chapter.gd` | Un chapitre = sujet + enquête (articles) + dialogue du débat |
+| `scripts/classes/Chapter.gd` | Un chapitre = sujet + enquête (articles) + dialogue du débat + capacité de viewers (`max_viewers`) |
 | `scripts/classes/Research/` | `Media` (nom, logo, couleur, police, **bord politique**), `Article`, `Recommendation`, `Investigation` |
 | `scenes/ui/screens/computer_screen.*` | Le bureau : icônes des apps, barre du bas (sujet, dossier, crédibilité), tutoriel, bouton « Lancer le live » |
 | `scenes/ui/screens/apps/` | Les applications : Internet, Dossiers (dossier d'enquête), Mails (tutoriel), Notes, Fonds d'écran, Paramètres |
-| `scenes/world/environment/debat_scene_2d.gd` | Le débat : applique les effets des choix, ouvre le dossier pour les preuves, jauges, chat, fin |
-| `scenes/ui/screens/dialog_ui.gd` | La boîte de dialogue (Dialogue Manager) : choix colorés, historique `[R]`, lecture auto `[O]` |
-| `scenes/ui/screens/score_screen_ui.gd` | L'écran de score de fin de débat |
+| `scenes/world/environment/debat_scene_2d.gd` | Le débat : applique les effets des choix, ouvre le dossier pour les preuves, jauges (barres), chat (ouvert au départ), ordre des couches, caméra, fin |
+| `scenes/world/entities/debat_character.*`, `scenes/world/environment/debat_expressions.gd` | Les personnages du débat (sprite animé, `play_expression()`) et le choix de leurs expressions : voir « Les expressions des personnages » |
+| `scenes/ui/screens/dialog_ui.gd` | La boîte de dialogue (Dialogue Manager) : choix colorés, historique `[R]`, lecture auto `[O]`, skip (Shift), voix des personnages |
+| `scenes/ui/screens/score_screen_ui.gd` | L'écran de score de fin de débat (jauges, bord politique, preuves, score total) |
+| `scenes/ui/screens/popup_dialog_ui.*`, `themes/popup_theme.tres` | Les fenêtres modales (tutoriel, « Lancer le live ? », crédits...) : une scène et son thème, à styliser dans l'éditeur. On les ouvre avec `SceneUtils.show_popup()` |
 | `scripts/utils/GameSettings.gd`, `SaveData.gd` | Paramètres (`user://settings.cfg`) et progression (`user://save.cfg`) |
 
 ### Phase 1 : l'enquête
@@ -350,6 +355,50 @@ Seules **B** (25 jours de marge) et **C** (6 jours) ont de la marge. Les trois b
   - ignorer une fake news : **+5 crédibilité** ; valider une fake news ou ignorer un vrai article : **-8** ;
   - seuls les **vrais articles validés** entrent dans le dossier. Un article ne se juge qu'une fois.
 - Un article s'écrit avec `[hl]mot[/hl]` pour surligner les mots importants. Il a un média (qui a ses propres sources), des `sources`, un `evidence_id` et un `verdict` (explication affichée après la décision).
+
+### Phase 2 : la capacité de viewers et le score
+
+- Chaque chapitre fixe le nombre de viewers que le streamer peut gérer : `max_viewers` dans la ressource `Chapter` (100 pour le chapitre 1). C'est le maximum de la barre de viewers, sous la barre de crédibilité.
+- Au-delà de la capacité, la barre devient **dorée** et les viewers en trop sont comptés **×3** dans le score (contre ×1 jusqu'à la capacité). En contrepartie, les **mauvaises décisions** (types `erreur` et `preuve_ko`) coûtent plus cher : leurs pertes sont multipliées par `1 + (viewers en trop ÷ capacité) × 0,75`, soit **×1,75 au maximum** (à partir du double de la capacité). Les choix orange et bleu ne sont jamais multipliés.
+- **Score** de fin de débat : `10 × crédibilité + viewers (jusqu'à la capacité) + 3 × viewers en trop`. Il est affiché à l'écran de score et enregistré dans la sauvegarde (`results[chapitre]["score"]`).
+- Les chiffres sont des constantes de `Debat.gd` : `OVERFLOW_PENALTY_BONUS`, `BAD_CHOICE_TYPES`, `SCORE_PER_CREDIBILITY`, `SCORE_PER_VIEWER`, `SCORE_PER_OVERFLOW_VIEWER`.
+
+### Phase 2 : l'interface du débat
+
+- **Ordre d'affichage** (réglé dans `_setup_layers()`) : jauges (couche 1) < boîte de dialogue et historique (2) < chat, bouton du chat, indicateur de live et **paramètres** (3). Les paramètres passent donc devant les jauges et le bouton du chat.
+- Le **chat est ouvert** au début du live. Le bouton « Chat » (en haut à droite) ou la touche **C** le ferme et le rouvre ; fermé, il reçoit quand même des messages et le bouton affiche combien ne sont pas lus.
+- Les personnages sont très éloignés l'un de l'autre (x = ±520 dans `debat_scene_2d.tscn`). Le fond est prolongé de chaque côté par des copies en miroir (option `extend_background` de la scène) pour que la caméra ne montre jamais de vide.
+
+### Phase 2 : la boîte de dialogue
+
+| Touche | Effet |
+|---|---|
+| **Entrée** ou **clic gauche** (partout, y compris sur la boîte) | Passer : la ligne s'affiche en entier, un deuxième appui passe à la suivante |
+| **Shift** (action `game_skip_text`) | Skip : un appui fait la même chose que « passer ». **Maintenu**, les lignes défilent d'elles-mêmes, une toutes les 0,4 s environ (chacune s'affiche en entier), et s'arrêtent au prochain choix |
+| **R**, **O**, **G**, **C** | Historique, lecture auto, paramètres, chat |
+
+Rien n'avance quand l'historique est ouvert, ni quand le clic est pris par une autre interface (paramètres, chat...). La vitesse du skip se règle dans l'Inspecteur, sur le nœud `DialogUI` (groupe « Skip », `Skip Line Delay`). La barre d'aide en bas de l'écran rappelle ces touches : son texte est la clé `DIALOG_HINT_BAR` de `localization/translations.csv`.
+
+- **Voix.** Chaque lettre qui apparaît joue le son du nœud `VoiceSound` de `dialog_ui.tscn`, sur le bus `Voice` (c'est le curseur « Voix » des paramètres qui règle son volume). Pas de son pour les espaces, ni quand personne ne parle (ligne sans « Nom : »). Le son dure 0,08 s : deux sons ne démarrent jamais à moins de 0,035 s d'écart (`VOICE_MIN_INTERVAL`), donc à vitesse normale (une lettre toutes les 0,02 s) environ une lettre sur deux fait un son.
+- **Une voix par personnage.** La hauteur de chacun est dans la liste `voice_pitches` du nœud `DialogUI` (groupe « Voix » de l'Inspecteur) : le nom écrit dans le `.dialogue` → la hauteur (1,0 = le son tel quel, plus haut = plus aigu). Aujourd'hui : Joueur 0,85 et Léa 1,25. Pour un nouveau personnage, ajouter une ligne ; sans ligne, il prend `default_voice_pitch` (1,0). `voice_pitch_variation` ajoute ± 5 % au hasard à chaque lettre, pour que la voix sonne moins « robot ».
+
+### Phase 2 : les expressions des personnages
+
+Chaque personnage (`DebatCharacter`) est un `AnimatedSprite2D`. Dans ses **SpriteFrames**, `default` est l'animation de base (il écoute) et `speaking` celle de quand il parle (sinon `default` est utilisée). **Toutes les autres animations sont des expressions** (poses, émotions) : il suffit de créer une animation du bon nom pour qu'elle soit jouée, et celles qui n'existent pas encore sont ignorées. Les sprites peuvent donc arriver petit à petit.
+
+- **Ajouter une animation :** sélectionner le personnage dans `debat_character.tscn` (le joueur) ou dans `debat_scene_2d.tscn` (Léa a ses propres SpriteFrames), cliquer sur la ressource *Sprite Frames* dans l'Inspecteur, puis créer l'animation dans le panneau SpriteFrames en bas. Une animation sans *Loop* s'arrête sur sa dernière image.
+- **Jouées automatiquement** (noms dans `scenes/world/environment/debat_expressions.gd`, à changer là si besoin) :
+
+| Animation | Quand | Qui |
+|---|---|---|
+| `thinking` | Les boutons de choix apparaissent | Le joueur |
+| `proof` | Le joueur présente une preuve | Le joueur |
+| `countered` | La bonne preuve est présentée, dès que l'adversaire répond | L'adversaire |
+| `wrong` | Mauvaise réponse ou mauvaise preuve, dès que l'adversaire répond | Le joueur |
+
+- **Dans le dialogue :** `[#expression=nom]` en fin de ligne change celui qui parle, `[#reaction=nom]` l'autre personnage, `[#expression=default]` revient à la normale. Ces étiquettes passent avant les expressions automatiques.
+- **Durée :** une expression reste jusqu'au prochain choix ou à la prochaine partie du débat (un nouveau titre `~`, ou un retour au choix), sauf si le dialogue ou le code la change avant.
+- **Depuis le code :** `personnage.play_expression(&"surprised")` (jusqu'au prochain changement) ou `play_expression(&"surprised", 1.5)` (1,5 seconde), puis `personnage.clear_expression()`. La fonction renvoie `false` si l'animation n'existe pas.
 
 ### Phase 2 : le bord politique
 

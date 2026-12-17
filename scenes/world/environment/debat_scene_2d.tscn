@@ -1,34 +1,45 @@
 [gd_scene format=3 uid="uid://75npw6wev3n2"]
 
-[ext_resource type="Texture2D" uid="uid://20kyotgj0sw4" path="res://assets/icons/icon.svg" id="1_67ws2"]
 [ext_resource type="Script" uid="uid://bekel4n2op8xr" path="res://scenes/world/environment/debat_scene_2d.gd" id="1_es6yg"]
 [ext_resource type="PackedScene" uid="uid://b05wsuskxiwqi" path="res://scenes/ui/screens/dialog_ui.tscn" id="2_psnxp"]
 [ext_resource type="PackedScene" uid="uid://ce73a5xksh0p6" path="res://scenes/ui/screens/live_indicator.tscn" id="2_velsq"]
+[ext_resource type="Texture2D" uid="uid://d8lxy2meinmg" path="res://assets/textures/entities/fond_debat_mousse.png" id="2_yafsj"]
 [ext_resource type="PackedScene" uid="uid://k1kyfktqj5pe" path="res://scenes/world/entities/debat_character.tscn" id="3_char"]
 [ext_resource type="PackedScene" uid="uid://cnnccx42gehs" path="res://scenes/ui/screens/twitch_chat_ui.tscn" id="4_chat"]
+[ext_resource type="Texture2D" uid="uid://c218c257qilt7" path="res://assets/textures/entities/lea.png" id="4_yafsj"]
+[ext_resource type="Texture2D" uid="uid://dnpmgs4sjvkal" path="res://assets/textures/entities/Micro.png" id="8_yafsj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vio4q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_yafsj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="DebatScene2D" type="Node2D" unique_id=1513089126]
 script = ExtResource("1_es6yg")
 
 [node name="BGSprite2D" type="Sprite2D" parent="." unique_id=1539575142]
-scale = Vector2(23.4375, 6.421875)
-texture = ExtResource("1_67ws2")
+texture_filter = 3
+scale = Vector2(1.455, 1.455)
+texture = ExtResource("2_yafsj")
 
 [node name="PlayerCharacter" parent="." unique_id=1204120001 instance=ExtResource("3_char")]
 unique_name_in_owner = true
-position = Vector2(-360, -20)
+position = Vector2(-520, 107)
 character_name = "Joueur"
-sprite_tint = Color(0.45, 0.65, 1, 1)
+flip_sprite = true
 
 [node name="OpponentCharacter" parent="." unique_id=1204120002 instance=ExtResource("3_char")]
 unique_name_in_owner = true
-position = Vector2(360, -20)
+position = Vector2(520, 17)
 character_name = "Léa"
-sprite_tint = Color(0.5, 0.9, 0.5, 1)
+sprite_frames = SubResource("SpriteFrames_vio4q")
 flip_sprite = true
-
-[node name="DialogUI" parent="." unique_id=1508286384 instance=ExtResource("2_psnxp")]
-unique_name_in_owner = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=46604853]
 
@@ -58,9 +69,23 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
+[node name="DialogUI" parent="." unique_id=1508286384 instance=ExtResource("2_psnxp")]
+unique_name_in_owner = true
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1699914031]
 unique_name_in_owner = true
 limit_left = -1500
 limit_top = -411
 limit_right = 1500
 limit_bottom = 411
+
+[node name="Micro" type="Sprite2D" parent="." unique_id=204653535]
+position = Vector2(300, 183)
+scale = Vector2(0.248, 0.248)
+texture = ExtResource("8_yafsj")
+
+[node name="Micro2" type="Sprite2D" parent="." unique_id=1783393268]
+position = Vector2(-314.99997, 229.99998)
+scale = Vector2(0.248, 0.248)
+texture = ExtResource("8_yafsj")
+flip_h = true

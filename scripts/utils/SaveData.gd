@@ -12,7 +12,7 @@ static var tutorial_seen := false
 static var wallpaper_index := 0
 ## Index du prochain chapitre à jouer (donc nombre de chapitres terminés).
 static var next_chapter_index := 0
-## Résultats des chapitres terminés : index (en String) → { "credibility", "viewers", "lean" }.
+## Résultats des chapitres terminés : index (en String) → { "credibility", "viewers", "score", "lean" }.
 static var results: Dictionary = {}
 ## Enquête en cours (voir [method capture_investigation]). Vide s'il n'y en a pas.
 static var investigation: Dictionary = {}
@@ -87,6 +87,7 @@ static func complete_chapter(chapter_index: int) -> void:
 	results[str(chapter_index)] = {
 		"credibility": Debat.credibility,
 		"viewers": Debat.viewers,
+		"score": Debat.get_score(),
 		"lean": int(Debat.get_political_lean()),
 	}
 	next_chapter_index = maxi(next_chapter_index, chapter_index + 1)
