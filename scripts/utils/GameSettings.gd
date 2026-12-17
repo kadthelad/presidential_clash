@@ -6,6 +6,7 @@ extends RefCounted
 const PATH := "user://settings.cfg"
 
 const RESOLUTIONS: Array[String] = [
+	"2560x1440", "2560x1080", "2048x1152",
 	"1920x1200", "1920x1080",
 	"1600x900", "1536x864", "1440x900",
 	"1366x768", "1366x758", "1280x1024", "1280x720",
@@ -104,11 +105,19 @@ static func apply_screen() -> void:
 		return
 
 	if data["screen"]["fullscreen"]:
-		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+		if DisplayServer.window_get_mode() != DisplayServer.WINDOW_MODE_FULLSCREEN:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
 		return
 
 	if DisplayServer.window_get_mode() != DisplayServer.WINDOW_MODE_WINDOWED:
 		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+		# Le gestionnaire de fenêtres (Wayland/Hyprland) traite le changement de mode
+		# de façon asynchrone : on attend quelques frames avant de redimensionner,
+		# sinon la taille demandée est ignorée.
+		var tree := Engine.get_main_loop() as SceneTree
+		if tree:
+			await tree.process_frame
+			await tree.process_frame
 
 	var resolution: PackedStringArray = String(data["screen"]["resolution"]).split("x")
 	var size := Vector2i(int(resolution[0]), int(resolution[1]))
