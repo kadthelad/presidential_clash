@@ -16,6 +16,7 @@ briefing = "Ce soir, tu reçois Léa Fontaine, streameuse écolo, pour un duplex
 thoughts = PackedStringArray("(Léa Fontaine, streameuse écolo : sincère, mais elle se trompe parfois sur les chiffres.)", "(Emplois verts, éoliennes, efforts de chacun, transports... Il me faudra des preuves sur chacun de ces thèmes.)")
 opponent_name = "Léa"
 opponent_sprite_frames = ExtResource("4_frames")
+opponent_scale = Vector2(1.12, 1.12)
 opponent_voice_pitch = 1.25
 opponent_reaction_chat_category = "reaction_lea"
 opponent_admit_chat_category = "lea_reconnait_erreur"

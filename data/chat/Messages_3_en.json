@@ -1,0 +1,332 @@
+{
+ "debat": "jules_goza",
+ "total": 238,
+ "messages": {
+  "intro": [
+   "last stream already?",
+   "that thumbnail lol",
+   "100%??",
+   "team question mark",
+   "I was here for Léa",
+   "the folder returns 📂",
+   "my lecturer on stream?!",
+   "mic sounds good",
+   "there’s gonna be an exam",
+   "brought my whole year group",
+   "bets on the final title?",
+   "hey production crew"
+  ],
+  "reaction_goza": [
+   "top tier moustache",
+   "he grades thumbnails 😭",
+   "Jules seems chill",
+   "that’s my Thursday lecturer",
+   "sounds just like his lectures",
+   "fair question mark tbh",
+   "purple shirt approved",
+   "he came ready with questions"
+  ],
+  "phases": {
+   "phase1": {
+    "debut": [
+     "secret ballot here too",
+     "who invites whom?",
+     "that guest list 👀",
+     "a question before coffee"
+    ],
+    "p1_e1": [
+     "I read that letter",
+     "topic choice matters",
+     "equal time to speak?",
+     "who would disagree?",
+     "a moment of silence for the timer",
+     "I want to hear the objection"
+    ],
+    "p1_e2": [
+     "two different questions?",
+     "you can take sides and listen",
+     "I read people across the aisle too",
+     "what’s a neutral outlet?",
+     "pluralism enters the chat",
+     "slide please"
+    ],
+    "p1_e3": [
+     "can we redo the maths?",
+     "what if we switch campuses?",
+     "methods in the description please",
+     "what’s the threshold?",
+     "replication takes time",
+     "dug out my stats notes"
+    ],
+    "fin": [
+     "four-page title",
+     "long live the description",
+     "timer put away",
+     "how long is the intro?"
+    ]
+   },
+   "phase2": {
+    "debut": [
+     "are we the topic now??",
+     "I knew too 👀",
+     "we know the pause before a joke",
+     "regulars checking in"
+    ],
+    "p2_e1": [
+     "Mina is chat royalty",
+     "pancake recipe please",
+     "I watch every night",
+     "do we really know each other?",
+     "I talk to my screen",
+     "silent viewers too"
+    ],
+    "p2_e2": [
+     "well said",
+     "well said x2",
+     "who started it?",
+     "hide the votes?",
+     "I followed the first thumbs up",
+     "incognito votes 👀"
+    ],
+    "p2_e3": [
+     "twenty seconds for a lecture?",
+     "leave the intro alone",
+     "same side on my feed every day",
+     "that clip without the rest 💀",
+     "keep the captions",
+     "two bubbles in one chat"
+    ],
+    "fin": [
+     "lecturer’s turn",
+     "directed by Mina",
+     "roll the clip",
+     "we want the long cut"
+    ]
+   },
+   "phase3": {
+    "debut": [
+     "heard that line in class",
+     "a sorting machine?",
+     "we don’t all get the same start",
+     "watch the edit"
+    ],
+    "p3_e1": [
+     "five years is a long time",
+     "which year?",
+     "6 and 38 is huge",
+     "what about earlier years?",
+     "last row of the table",
+     "we need several cohorts"
+    ],
+    "p3_e2": [
+     "no prep classes in my town",
+     "rent matters too",
+     "who applied?",
+     "accepted vs enrolled?",
+     "row or column?",
+     "got my second choice myself"
+    ],
+    "fin": [
+     "Mina in the lecture hall 🫶",
+     "who writes the survey?",
+     "can we come?",
+     "will there be a mic in the room?"
+    ]
+   },
+   "phase4": {
+    "debut": [
+     "who pays?",
+     "here comes the budget",
+     "a room’s a start",
+     "research costs money"
+    ],
+    "p4_e1": [
+     "one proposal or one lab?",
+     "one in four 😬",
+     "how long are the contracts?",
+     "thinking of the PhD students",
+     "811 million over how long?",
+     "see you in ten years"
+    ],
+    "p4_e2": [
+     "I finish at 8 on Thursdays",
+     "can we suggest questions?",
+     "last bus is at 7 here",
+     "what about people off camera?",
+     "rent is a good idea",
+     "is the room accessible?"
+    ],
+    "p4_e3": [
+     "last folder 📂",
+     "open or read?",
+     "is the banner ready?",
+     "dates please",
+     "team no uni card",
+     "what exactly does it measure?",
+     "show us the monitor",
+     "got the PDF right here"
+    ],
+    "fin": [
+     "replay title!!",
+     "back to the opening question",
+     "what time on Thursday?",
+     "staying for the last word",
+     "thanks crew",
+     "Mina on the mic 🎤",
+     "gonna miss this stream",
+     "found this channel through Léa"
+    ]
+   }
+  },
+  "goza_reconnait_erreur": [
+   "he’s taking notes",
+   "he actually listens to the answer",
+   "live adjustment",
+   "working through the number together",
+   "respect the nuance",
+   "next slide’s gonna change"
+  ],
+  "bonne_reponse": {
+   "preuve": [
+    "right table!",
+    "fits the question",
+    "solid folder",
+    "there’s the source",
+    "highlighted 👌",
+    "saving the reference",
+    "nice catch on the detail",
+    "evidence right on cue"
+   ]
+  },
+  "mauvaise_reponse": {
+   "preuve": [
+    "still looking for the source",
+    "misses the point",
+    "ouch that folder",
+    "figure still needs checking",
+    "missing the right paper",
+    "can we see the question again?",
+    "bit stuck there"
+   ]
+  },
+  "choix_popularite": [
+   "keeping that one",
+   "way with words 😂",
+   "that’s getting clipped",
+   "chat waking up",
+   "nice delivery",
+   "the crew smiled"
+  ],
+  "choix_credibilite": [
+   "calm answer",
+   "thanks for the detail",
+   "getting somewhere",
+   "writing that down",
+   "good angle",
+   "that clears it up"
+  ],
+  "choix_erreur": [
+   "wait what",
+   "lost me there",
+   "going too fast",
+   "look at the question again",
+   "not convinced",
+   "that’s debatable"
+  ],
+  "temps_presse": [
+   "time flies",
+   "any ideas?",
+   "tick tock",
+   "take a second",
+   "mic is live",
+   "so what’s it gonna be chat?"
+  ],
+  "credibilite_hausse": [
+   "that holds up",
+   "blue bar going up",
+   "okay I’m with you",
+   "getting more precise"
+  ],
+  "credibilite_baisse": [
+   "blue bar 😬",
+   "having doubts",
+   "getting shaky",
+   "time to recover"
+  ],
+  "viewers_hausse": [
+   "welcome to the lecture hall",
+   "make some room",
+   "people flooding in",
+   "grab more chairs"
+  ],
+  "viewers_baisse": [
+   "seats opening up",
+   "people heading out",
+   "fewer of us now",
+   "stay a little longer"
+  ],
+  "generique": [
+   "taking notes",
+   "I’m on mobile",
+   "audio is crisp",
+   "listening while cooking",
+   "brb",
+   "anyone got the link?",
+   "missed the start",
+   "usually just lurking",
+   "chat is fast",
+   "flatmates debating this",
+   "what do you think?",
+   "turning captions on",
+   "my coffee’s cold",
+   "sending my sister the replay",
+   "got a question",
+   "first message here",
+   "listening on the tram",
+   "can we watch again later?",
+   "my pen died",
+   "mods are here"
+  ],
+  "spam_emotes": [
+   "🎤",
+   "👀",
+   "📚",
+   "🤔",
+   "💜",
+   "👏👏",
+   "📝",
+   "☕",
+   "🫡",
+   "💡",
+   "📂",
+   "🎓",
+   "🧐",
+   "✅"
+  ],
+  "fin_victoire": [
+   "GG final stream",
+   "great case for the evidence",
+   "that ending 🥹",
+   "so much growth over three debates",
+   "fact checking paid off",
+   "well done both",
+   "more on Thursday please"
+  ],
+  "fin_moyenne": [
+   "some good bits and some hesitation",
+   "I’ll reread the sources",
+   "tough final debate",
+   "still got questions",
+   "thanks for the discussion",
+   "let’s carry on Thursday"
+  ],
+  "fin_defaite": [
+   "rough final stream",
+   "need to review the documents",
+   "we’ll be back for corrections",
+   "the lecturer got us thinking",
+   "that’s how we learn too",
+   "thanks for sticking it out"
+  ]
+ }
+}

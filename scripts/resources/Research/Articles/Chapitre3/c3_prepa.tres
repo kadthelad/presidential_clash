@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_hero.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_prepa"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"orientation_prepa"
+title = "La prépa après le bac, des choix sous contraintes"
+subtitle = "Les inscriptions éclairent les parcours sans révéler tous les vœux."
+content = "Le SIES a suivi les nouveaux bacheliers de 2024 inscrits dans le supérieur en France. Parmi les enfants de cadres ou de professions intellectuelles supérieures, [hl]14,1 % entrent en classe préparatoire[/hl]. Chez les enfants d’ouvriers, cette part est de [hl]4,1 %[/hl].\n\nCes taux décrivent la destination des inscrits de chaque milieu. Pour distinguer les effets des candidatures, des admissions et des renoncements, il faudrait suivre les trois étapes."
+sources = Array[String](["SIES, État de l’enseignement supérieur n° 19, fiche 13, tableau 13.03", "publication.enseignementsup-recherche.gouv.fr/eesr/FR/T943/l_acces_a_l_enseignement_superieur/"])
+verdict = "Fiable. Le dénominateur est indiqué pour chaque groupe. Une inscription observée ne permet pas de reconstituer les préférences ni les refus."
+title_en = "Who takes the preparatory route after school?"
+subtitle_en = "Enrolment records reveal destinations but leave some choices out."
+content_en = "France’s SIES tracked 2024 school leavers entering higher education. Among those from managerial or higher professional families, [hl]14.1% entered intensive preparatory classes[/hl] for selective schools. The share among children of manual workers was [hl]4.1%[/hl].\n\nThese rates show where enrolled students from each background ended up. Separating applications, offers and decisions to turn down a place would require tracking all three stages."
+sources_en = Array[String](["SIES, State of Higher Education No. 19, section 13, table 13.03", "publication.enseignementsup-recherche.gouv.fr/eesr/FR/T943/l_acces_a_l_enseignement_superieur/"])
+verdict_en = "Reliable. Each group has a clear denominator. Enrolment alone cannot tell us what students preferred or where they were turned down."

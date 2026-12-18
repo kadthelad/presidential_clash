@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/le_marsaillais.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_diplomes"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"diplome_origine"
+title = "Bac +5, des trajectoires qui divergent"
+subtitle = "L’Insee suit l’écart jusque dans les diplômes les plus longs."
+content = "En France hors Mayotte, en 2023, [hl]38,2 % des 25–44 ans[/hl] issus d’un ménage à dominante cadre ou intermédiaire ont obtenu un diplôme de niveau bac +5 ou plus.\n\nLa part tombe à [hl]6,4 %[/hl] pour les ménages à dominante ouvrière ou inactive n’ayant jamais travaillé. Ces parcours ont commencé bien avant la fac. Le tableau ne localise pas l’étape où l’écart se creuse."
+sources = Array[String](["Insee, France, portrait social, édition 2024, niveau de diplôme de la population, figure 3", "insee.fr/fr/statistiques/8242337?sommaire=8242421"])
+verdict = "Fiable. Le contraste est mesuré pour le même âge et le même seuil de diplôme. Il ne chiffre pas la responsabilité de chaque étape du système scolaire."
+title_en = "Who makes it to master’s level?"
+subtitle_en = "The gap extends to some of the longest degrees."
+content_en = "In France excluding Mayotte in 2023, [hl]38.2% of 25- to 44-year-olds[/hl] from predominantly managerial or intermediate occupational households held a degree at master’s level or above.\n\nThe share was [hl]6.4%[/hl] for households classified as mainly manual workers or economically inactive people who had never worked. These paths began long before university. The table cannot pinpoint where the gap widens."
+sources_en = Array[String](["INSEE, France, portrait social, 2024 edition, educational attainment, figure 3", "insee.fr/fr/statistiques/8242337?sommaire=8242421"])
+verdict_en = "Reliable. The comparison uses the same age range and degree threshold. It cannot apportion responsibility among stages of education."

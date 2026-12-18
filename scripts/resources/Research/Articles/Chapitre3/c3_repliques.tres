@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/cygne_enchaine.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_repliques"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"replication"
+title = "Quand une autre équipe refait le test"
+subtitle = "En psychologie, une centaine d’études sont repassées sur la paillasse."
+content = "En 2015, l’Open Science Collaboration a publié des réplications de [hl]100 études issues de trois revues de psychologie[/hl]. L’équipe a comparé les résultats en utilisant plusieurs critères.\n\nUn résultat statistiquement significatif apparaissait dans [hl]97 % des études initiales et 36 % des réplications[/hl]. Un essai qui ne franchit pas le seuil invite à examiner la méthode et l’incertitude. Il ne suffit pas à établir une fraude."
+sources = Array[String](["Open Science Collaboration, Science, 2015, étude de reproductibilité en psychologie", "pubmed.ncbi.nlm.nih.gov/26315443/"])
+verdict = "Fiable. L’article indique le critère statistique et le périmètre. Une réplication qui donne un résultat différent ne prouve pas une intention de tromper."
+title_en = "When another team runs the test"
+subtitle_en = "A second look at a hundred psychology studies."
+content_en = "In 2015, the Open Science Collaboration published replications of [hl]100 studies from three psychology journals[/hl]. The team compared results using several criteria.\n\nA statistically significant result appeared in [hl]97% of the original studies and 36% of the replications[/hl]. Missing a threshold calls for a closer look at methods and uncertainty. It does not establish fraud."
+sources_en = Array[String](["Open Science Collaboration, Science, 2015, Estimating the reproducibility of psychological science", "pubmed.ncbi.nlm.nih.gov/26315443/"])
+verdict_en = "Reliable. The article specifies the statistical test and scope. A different result on replication does not prove intent to mislead."

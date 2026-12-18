@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="Chapter" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Chapter.gd" id="1_chapter"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Investigations/Chapitre3.tres" id="2_inv"]
+[ext_resource type="Resource" path="res://dialogues/debat_chapitre3.dialogue" id="3_dialogue"]
+[ext_resource type="SpriteFrames" path="res://scripts/resources/Characters/JulesGoza.tres" id="4_frames"]
+[ext_resource type="JSON" path="res://data/chat/Messages_3.json" id="5_chat"]
+[ext_resource type="JSON" path="res://data/chat/Messages_3_en.json" id="6_chat_en"]
+
+[resource]
+script = ExtResource("1_chapter")
+title = "Chapitre 3 — Qui tient le micro ?"
+title_en = "Chapter 3 — Who holds the mic?"
+subject = "Un live politique peut-il être neutre ?"
+subject_en = "Can a political stream be neutral?"
+briefing = "Jules Goza, maître de conférences, te propose de relire la miniature de ce dernier live. Enquête sur la neutralité des médias, le poids du chat et les écarts sociaux dans le supérieur.\n\nIl veut aussi ouvrir son labo au quartier. Distingue les projets financés des travaux accessibles à tous. Garde le baromètre de la science ouverte pour la fin du débat."
+briefing_en = "University lecturer Jules Goza wants a second look at the thumbnail for your final stream. Investigate media neutrality, the sway of the chat and social disparities in higher education.\n\nHe also wants to open his lab to the neighbourhood. Distinguish projects that win funding from papers anyone can read. Keep the Open Science Monitor handy for the end of the debate."
+thoughts = PackedStringArray("(J’ai écrit « 100 % neutre » sur la miniature. Jules m’a juste envoyé un point d’interrogation.)", "(Qui influence qui, ici ? Et combien de publications peut-on lire gratuitement ? Il va me falloir le bon baromètre.)")
+thoughts_en = PackedStringArray("(I put “100% neutral” on the thumbnail. Jules replied with a single question mark.)", "(Who influences whom here? And how many papers can we read for free? I’ll need the right report.)")
+opponent_name = "Jules Goza"
+opponent_sprite_frames = ExtResource("4_frames")
+opponent_flip_sprite = true
+opponent_scale = Vector2(1.12, 1.12)
+opponent_voice_pitch = 0.80
+opponent_reaction_chat_category = "reaction_goza"
+opponent_admit_chat_category = "goza_reconnait_erreur"
+chat_messages_json = ExtResource("5_chat")
+chat_messages_json_en = ExtResource("6_chat_en")
+max_viewers = 200
+investigation = ExtResource("2_inv")
+debate_dialogue = ExtResource("3_dialogue")

@@ -5,11 +5,31 @@
 [ext_resource type="Texture2D" uid="uid://cwtg3elxobchw" path="res://assets/textures/entities/lea_contente.png" id="11_ko7cl"]
 [ext_resource type="Texture2D" uid="uid://drdeglrfwjum6" path="res://assets/textures/entities/lea_en_sueur.png" id="13_ops51"]
 
+[sub_resource type="AtlasTexture" id="base_4_yafsj"]
+atlas = ExtResource("4_yafsj")
+region = Rect2(0, 0, 1920, 1005)
+margin = Rect2(0, 75, 0, 75)
+
+[sub_resource type="AtlasTexture" id="base_10_yy622"]
+atlas = ExtResource("10_yy622")
+region = Rect2(0, 0, 1920, 1005)
+margin = Rect2(0, 75, 0, 75)
+
+[sub_resource type="AtlasTexture" id="base_11_ko7cl"]
+atlas = ExtResource("11_ko7cl")
+region = Rect2(0, 0, 1920, 1005)
+margin = Rect2(0, 75, 0, 75)
+
+[sub_resource type="AtlasTexture" id="base_13_ops51"]
+atlas = ExtResource("13_ops51")
+region = Rect2(0, 0, 1920, 1005)
+margin = Rect2(0, 75, 0, 75)
+
 [resource]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("10_yy622")
+"texture": SubResource("base_10_yy622")
 }],
 "loop": 1,
 "name": &"appeal",
@@ -17,7 +37,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("11_ko7cl")
+"texture": SubResource("base_11_ko7cl")
 }],
 "loop": 1,
 "name": &"argue",
@@ -25,7 +45,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("4_yafsj")
+"texture": SubResource("base_4_yafsj")
 }],
 "loop": 1,
 "name": &"default",
@@ -33,7 +53,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("13_ops51")
+"texture": SubResource("base_13_ops51")
 }],
 "loop": 1,
 "name": &"prooven_wrong",

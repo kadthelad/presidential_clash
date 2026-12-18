@@ -1,0 +1,460 @@
+~ start
+Joueur: Bonsoir le chat ! Pour ce dernier live, j’accueille Jules Goza, maître de conférences et… [#expression=default]
+Jules Goza: Et premier râleur de la soirée, je le crains. [#expression=speaking]
+Joueur: Il a corrigé ma miniature avant même de dire bonjour ! [#expression=appeal]
+Jules Goza: J’ai juste ajouté un point d’interrogation à « 100 % neutre ». Tu me laisses le défendre ? [#expression=appeal]
+Joueur: Tu as tout le direct. Par contre, le titre de la rediff, je le choisis. [#expression=default]
+Jules Goza: Tiens, tiens… On pourrait presque commencer par là. [#expression=argue]
+=> phase1
+
+~ phase1
+Joueur: J’aimerais qu’à la fin, personne ne sache ce que je mets dans l’urne. [#expression=default]
+Jules Goza: Garde ton bulletin. Moi, ce qui m’intrigue, c’est ton carnet d’adresses. [#expression=speaking]
+=> p1_e1
+
+~ p1_e1
+Jules Goza: J’ai signé une tribune pour la gratuité des études. Le lendemain, j’avais ton invitation. [#expression=argue]
+Jules Goza: Tu crois aux coïncidences, toi ? [#expression=appeal]
+=> p1_e1_choix
+
+~ p1_e1_choix
+Joueur: (J’avais même surligné la dernière phrase… Qu’est-ce que je dois raconter au chat ?) [#expression=default, reaction=default]
+- Garantir un temps égal [#color=erreur, style=credibilite]
+    Joueur: J’ai prévu vingt minutes chacun. Comme ça, mon biais de départ s’annule. [#expression=default]
+    Jules Goza: Je défends la gratuité pendant vingt minutes. Puis tu prends la parole… [#expression=speaking]
+    Joueur: Pour dire pourquoi ta tribune me plaît. [#expression=appeal]
+    Jules Goza: Et après quarante minutes sur la même thèse, qui a-t-on entendu défendre l’autre ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (J’ai partagé le temps. Ça ne change rien au choix de mon invité.) [#expression=default, reaction=default]
+    => p1_e1_choix
+- Expliquer mon invitation [#color=credibilite]
+    Joueur: Honnêtement ? Ton texte sur les frais d’inscription m’a convaincu. [#expression=default]
+    Jules Goza: Au point de m’inviter le lendemain ? [#expression=appeal]
+    Joueur: Oui, j’ai choisi quelqu’un qui me plaît. Mais il y a une question qui m’a fait hésiter. [#expression=respond]
+    Jules Goza: Tu vas me la poser ? [#expression=speaking]
+    Joueur: Devant tout le monde. Le chat, si je l’oublie, vous me rappelez à l’ordre. [#expression=appeal]
+    Jules Goza: Voilà déjà une promesse qu’ils pourront vérifier ce soir. [#expression=appeal]
+    => p1_e2
+- Garder le vote secret [#color=erreur, style=popularite]
+    Joueur: Tant que mon vote est secret, personne ne peut me reprocher un parti pris. [#expression=default]
+    Jules Goza: Très bien, je ferme l’isoloir. On est en studio, maintenant. [#expression=speaking]
+    Jules Goza: Qui a choisi le sujet de ce soir ? [#expression=argue]
+    Joueur: Moi… Je vois où tu veux en venir. [#expression=respond_wrong]
+    Joueur: (Il me demande un choix de rédaction et moi, je lui sors ma carte d’électeur.) [#expression=default, reaction=default]
+    => p1_e1_choix
+
+~ p1_e2
+Jules Goza: Une étudiante me disait qu’elle aime lire un journal engagé, mais qu’elle veut y entendre plusieurs voix. [#expression=speaking]
+Jules Goza: Tu lui répondrais qu’elle se contredit ? [#expression=argue]
+=> p1_e2_choix
+
+~ p1_e2_choix
+Joueur: (Plusieurs voix dans le même journal… Est-ce qu’elle lui demande d’être neutre ?) [#expression=default, reaction=default]
+- Inviter ma contradictrice [#color=popularite]
+    Joueur: Imagine que demain, j’invite celle qui déteste ta tribune. [#expression=default]
+    Jules Goza: Ah ! Et tu lui laisses le micro combien de temps ? [#expression=speaking]
+    Joueur: Assez pour expliquer ce qui la gêne. Tu crois que ça m’oblige à ne plus aimer ton texte ? [#expression=default]
+    Jules Goza: J’espère bien que non ! [#expression=appeal]
+    Joueur: On peut donc écouter ses objections et garder un avis. [#expression=appeal]
+    Jules Goza: Tu sais, j’aimerais beaucoup l’entendre, moi aussi. [#expression=speaking, reaction=default]
+    => p1_e3
+- Fusionner les deux attentes [#color=erreur, style=credibilite]
+    Joueur: Si elle réclame plusieurs voix, elle réclame forcément un journal neutre. [#expression=default]
+    Jules Goza: Je signe un éditorial. Je cite honnêtement une objection à ma thèse. [#expression=argue]
+    Jules Goza: À quel moment mon texte cesse d’être un éditorial ? [#expression=speaking]
+    Joueur: Eh bien… tu donnes quand même ton avis à la fin. [#expression=respond_wrong]
+    Joueur: (On peut exposer le désaccord puis prendre position. J’ai confondu les deux attentes.) [#expression=default, reaction=default]
+    => p1_e2_choix
+- Présenter une preuve [#color=preuve, evidence=avis_medias]
+    if Debat.last_evidence_correct
+        Joueur: Attends, Jules. En 2021, le Reuters Institute a justement posé deux questions au public. [#expression=present_proof]
+        Jules Goza: Deux ? Sur ma diapo, je n’ai qu’une ligne. [#expression=speaking]
+        Joueur: Là, 74 % souhaitent que les médias présentent plusieurs points de vue. [#expression=respond]
+        Jules Goza: Et si on demande aux médias de chercher à rester neutres sur tous les sujets ? [#expression=argue]
+        Joueur: On passe à 66 %. Tu tiens toujours à les mettre sur la même ligne ? [#expression=present_proof]
+        Jules Goza: Oh ! J’ai confondu les deux questions dans mon cours. [#expression=shock, reaction=shock]
+        Jules Goza: Je vais refaire cette diapo. Et dire à mon étudiante pourquoi. [#expression=countered]
+        => p1_e3
+    else
+        Joueur: J’ai une enquête qui devrait départager ces deux lectures. [#expression=present_proof]
+        Jules Goza: Je suis curieux. Tu peux me lire la première question ? [#expression=speaking]
+        Joueur: Sur les médias, il y a ce passage… [#expression=default]
+        Jules Goza: Et où est-ce qu’on compare les deux attentes du public ? [#expression=argue, reaction=respond_wrong]
+        Joueur: (Pas ici. Il me faut les deux questions, côte à côte.) [#expression=default, reaction=default]
+        => p1_e2_choix
+
+~ p1_e3
+Jules Goza: Laisse-moi deviner ce que tu hésitais à me demander. [#expression=appeal]
+Jules Goza: Si je milite pour la gratuité des études, comment est-ce que je peux encore l’étudier objectivement ? [#expression=argue]
+=> p1_e3_choix
+
+~ p1_e3_choix
+Joueur: (Il vient de poser ma question mieux que moi. Comment mettre son résultat à l’épreuve ?) [#expression=default, reaction=default]
+- S’en tenir à sa déclaration [#color=erreur, style=credibilite]
+    Joueur: Tu nous as dit ce que tu défends. Côté biais, ça me suffit. [#expression=default]
+    Jules Goza: Et si je laisse de côté quelques campus ? [#expression=speaking]
+    Joueur: Lesquels, par exemple ? [#expression=default]
+    Jules Goza: Ceux où mon idée fonctionne le moins bien. Ma déclaration te suffit toujours ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Je sais ce qu’il pense. Je ne sais rien de la façon dont il a choisi ses campus.) [#expression=default, reaction=default]
+    => p1_e3_choix
+- Publier les critères [#color=credibilite]
+    Joueur: Avant de faire le moindre calcul, publie la liste des campus que tu retiens. [#expression=respond]
+    Jules Goza: Tous les noms, par ordre alphabétique ? [#expression=speaking]
+    Joueur: Surtout les critères. Pourquoi ceux-là ? Sur quoi tu t’appuies pour écarter les autres ? [#expression=default]
+    Jules Goza: Comme ça, une autre équipe peut reprendre l’analyse. [#expression=argue]
+    Joueur: Et si vous tombez sur deux résultats différents ? [#expression=appeal]
+    Jules Goza: On saura au moins par où commencer à chercher. J’aime bien ta question. [#expression=appeal]
+    => fin_phase1
+- Présenter une preuve [#color=preuve, evidence=replication]
+    if Debat.last_evidence_correct
+        Joueur: J’aimerais te montrer ce qui s’est passé quand on a refait les tests de cent études en psychologie. [#expression=present_proof]
+        Jules Goza: Avant de recommencer, combien avaient un résultat significatif ? [#expression=speaking]
+        Joueur: Au départ, 97 %. Je te laisse découvrir le deuxième chiffre. [#expression=default]
+        Jules Goza: Seulement 36 % en répétant les tests ? Cet écart me surprend toujours. [#expression=shock, reaction=shock]
+        Joueur: C’est pour ça que je veux voir ta méthode. J’aimerais comprendre d’où peut venir un tel écart. [#expression=respond]
+        Jules Goza: Oui, cherchons ce qui a changé. Ce serait terrible de traiter tous les autres de fraudeurs ! [#expression=argue]
+        => fin_phase1
+    else
+        Joueur: Je te propose de regarder un cas où on a vérifié le résultat. [#expression=present_proof]
+        Jules Goza: Voilà la première équipe. Où est la seconde ? [#expression=speaking]
+        Joueur: Peut-être à la fin, dans les références… [#expression=default]
+        Jules Goza: Je voudrais juste savoir qui a refait le test. [#expression=argue, reaction=respond_wrong]
+        Joueur: (J’ai trouvé une étude. Ce que je cherche, c’est une réplication.) [#expression=default, reaction=default]
+        => p1_e3_choix
+
+~ fin_phase1
+Joueur: Je garde mon avis et je publie mes critères. Il va falloir écrire tout petit sur la miniature. [#expression=default]
+Jules Goza: On m’a dit qu’il y avait de la place sous la vidéo aussi. [#expression=appeal]
+=> phase2
+
+~ phase2
+Jules Goza: Regarde le chat. « Je savais que tu dirais ça. » Tu n’avais même pas encore répondu ! [#expression=speaking]
+Joueur: Ça, c’est Mina. Elle est là depuis le premier direct. [#expression=appeal]
+=> p2_e1
+
+~ p2_e1
+Jules Goza: Incroyable. Elle arrive même à lire tes silences. Et toi, qu’est-ce que tu sais d’elle ? [#expression=argue]
+=> p2_e1_choix
+
+~ p2_e1_choix
+Joueur: (Son pseudo, sa recette de crêpes… Pour le reste, ça va être vite vu.) [#expression=default, reaction=default]
+- En faire ma porte-parole [#color=erreur, style=popularite]
+    Joueur: Mina pourrait voter à ma place. À force, on pense pareil ! [#expression=appeal]
+    Jules Goza: Ah, elle te répond. Tu veux lire son message ? [#expression=speaking]
+    Joueur: « Surtout pas. » Ah. [#expression=respond_wrong]
+    Jules Goza: Elle te connaît assez bien pour te contredire avant même la fin de ta phrase. [#expression=appeal, reaction=respond_wrong]
+    Joueur: (Elle connaît mes réponses par cœur. Ça ne veut pas dire qu’elle les partage.) [#expression=default, reaction=default]
+    => p2_e1_choix
+- Reconnaître l’asymétrie [#color=credibilite]
+    Joueur: Elle me voit des heures chaque semaine. Moi, je lis deux de ses messages au passage. [#expression=default]
+    Jules Goza: Alors, ce lien, tu le qualifierais comment ? [#expression=argue]
+    Joueur: On dit « parasocial », je crois. Ça peut compter pour elle même si c’est très déséquilibré. [#expression=default]
+    Jules Goza: Et quand tu lui recommandes quelque chose ? [#expression=speaking]
+    Joueur: Ça me donne une sacrée raison de peser mes mots. [#expression=respond]
+    => p2_e2
+- Présenter une preuve [#color=preuve, evidence=lien_createur]
+    if Debat.last_evidence_correct
+        Joueur: Pew a demandé à des adultes américains s’ils ressentaient un lien personnel avec un influenceur. [#expression=present_proof]
+        Jules Goza: À tous les adultes ? [#expression=argue]
+        Joueur: À ceux qui s’informent régulièrement auprès de ces influenceurs. Tu parierais sur combien ? [#expression=default]
+        Jules Goza: Vu la vitesse à laquelle Mina te répond, je dirais la majorité. [#expression=appeal]
+        Joueur: Ils sont 31 % à ressentir ce lien. [#expression=present_proof]
+        Jules Goza: Ah ! Je retire mon pari. Et ça laisse Mina tout à fait libre de penser ce qu’elle veut. [#expression=shock]
+        => p2_e2
+    else
+        Joueur: J’ai retrouvé des données sur les habitudes du public. [#expression=present_proof]
+        Jules Goza: Quelle question porte sur la proximité qu’on ressent ? [#expression=speaking]
+        Joueur: On pourrait regarder la fréquence… [#expression=default]
+        Jules Goza: On peut regarder quelqu’un souvent sans jamais se sentir proche de lui, tu sais. [#expression=argue, reaction=respond_wrong]
+        Joueur: (Il me faut une question sur le lien avec un créateur. Ce document ne la pose pas.) [#expression=default, reaction=default]
+        => p2_e1_choix
+
+~ p2_e2
+Jules Goza: Tiens, tu viens d’épingler un « bien dit ». Regarde la rafale qui suit ! [#expression=appeal]
+Jules Goza: Tu crois que le premier a pu entraîner les autres ? [#expression=argue]
+=> p2_e2_choix
+
+~ p2_e2_choix
+Joueur: (J’adore tous ces pouces levés. Ça ne veut pas dire que chacun a décidé dans son coin.) [#expression=default, reaction=default]
+- Cacher le score au départ [#color=popularite]
+    Joueur: Au prochain sondage, on masque le score jusqu’à la fin. [#expression=default]
+    Jules Goza: Même pour toi ? [#expression=speaking]
+    Joueur: Même moi, je saurai pas quel camp applaudir. [#expression=appeal]
+    Jules Goza: Ça enlève un indice visible. Il en reste un, juste sous ton nez. [#expression=argue]
+    Joueur: Sous mon… Ah, mon sourire quand je pose la question ? [#expression=default]
+    Jules Goza: Exactement celui que tu fais là ! [#expression=appeal]
+    => p2_e3
+- Compter des avis indépendants [#color=erreur, style=credibilite]
+    Joueur: On a prévu une voix par compte. Chaque avis est donc indépendant. [#expression=default]
+    Jules Goza: Mettons que je sois le deuxième à voter. [#expression=speaking]
+    Jules Goza: Je peux voir le choix du premier avant de cliquer ? [#expression=argue]
+    Joueur: Oui, mais tu ne peux cliquer qu’une fois… [#expression=respond_wrong]
+    Joueur: (Ma règle empêche les doublons. Elle n’empêche personne de suivre son voisin.) [#expression=default, reaction=default]
+    => p2_e2_choix
+- Présenter une preuve [#color=preuve, evidence=vote_initial]
+    if Debat.last_evidence_correct
+        Joueur: Sur un site d’actualité, des chercheurs ont justement distribué un premier vote positif au hasard. [#expression=present_proof]
+        Jules Goza: Au hasard ? Alors on peut comparer les notes à la fin ! [#expression=speaking]
+        Joueur: Oui. Ce petit coup de pouce a fait monter la note finale de 25 % en moyenne. [#expression=respond]
+        Jules Goza: Un seul vote a fait ça ? Je vais devoir corriger mon exemple. [#expression=shock, reaction=shock]
+        Joueur: On tente l’expérience ici ? [#expression=default]
+        Jules Goza: Volontiers. Là-bas, ils ont mesuré un effet sur les notes. Ici, on a une hypothèse à tester. [#expression=speaking]
+        => p2_e3
+    else
+        Joueur: J’ai un chiffre pour ton effet d’entraînement. [#expression=present_proof]
+        Jules Goza: Avant le chiffre, une question. Qui a attribué le premier vote ? [#expression=argue]
+        Joueur: Je cherche dans le protocole… [#expression=default]
+        Jules Goza: Et qui s’est assuré qu’il était attribué au hasard ? [#expression=speaking, reaction=respond_wrong]
+        Joueur: (Aucun vote ici. Où est passée l’expérience sur les notes ?) [#expression=default, reaction=default]
+        => p2_e2_choix
+
+~ p2_e3
+Jules Goza: Mina a résumé mon cours en vingt secondes. Son clip tourne en boucle dans ma bulle. [#expression=speaking]
+Joueur: Et le mien, où je te critique ? [#expression=default]
+Jules Goza: Jamais vu. Comment faire court sans enfermer le public dans la version qui lui plaît ? [#expression=argue]
+=> p2_e3_choix
+
+~ p2_e3_choix
+Joueur: (Je ne choisis pas ce qui défile chez lui. Mais les ciseaux, c’est moi qui les tiens.) [#expression=default, reaction=default]
+- Garder le clash en boucle [#color=erreur, style=popularite]
+    Joueur: Je passe en boucle le moment où on se coupe la parole. [#expression=appeal]
+    Jules Goza: Ah, celui où tu dis « mais » et moi « attends » ? [#expression=speaking]
+    Joueur: Parfait, les deux camps sont dans la vidéo ! [#expression=default]
+    Jules Goza: Et quelqu’un qui la découvre saura sur quoi on se dispute ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (J’ai gardé la dispute et coupé le sujet. Joli montage.) [#expression=default, reaction=default]
+    => p2_e3_choix
+- Mettre le cours en lien [#color=erreur, style=credibilite]
+    Joueur: Pour tenir en vingt secondes, je coupe ta réserve. Je mets le cours complet en lien. [#expression=default]
+    Jules Goza: Disons que dans le cours, je parle des volontaires. [#expression=speaking]
+    Jules Goza: Dans le clip, ça devient « tout le monde ». Lequel des deux va circuler ? [#expression=argue]
+    Joueur: Le clip, sans doute… [#expression=respond_wrong]
+    Joueur: (Un lien sous la vidéo ne répare pas une phrase fausse dans la vidéo.) [#expression=default, reaction=default]
+    => p2_e3_choix
+- Garder la limite à l’écran [#color=popularite]
+    Joueur: On coupe mon générique. [#expression=default]
+    Jules Goza: Quoi ? Mais j’aimais bien ta musique ! [#expression=shock]
+    Joueur: Moi aussi. À la place, ta réserve en sous-titre et ma meilleure objection. [#expression=appeal]
+    Jules Goza: Et le chrono ? [#expression=speaking]
+    Joueur: Vingt secondes pile, avec le désaccord et ses raisons. [#expression=default]
+    Jules Goza: Premier vrai sacrifice de la soirée. Adieu, petite musique… [#expression=appeal]
+    => fin_phase2
+
+~ fin_phase2
+Joueur: Mina propose de faire le test sur une de tes propres phrases. [#expression=default]
+Jules Goza: Maintenant ? Oh, je suis curieux. Laquelle a-t-elle choisie ? [#expression=speaking]
+=> phase3
+
+~ phase3
+Joueur: « Le supérieur sert de plus en plus à trier les places dans la société. » Je reconnais ta voix. [#expression=default]
+Jules Goza: C’est bien moi. Et j’entends déjà les quatre mots que j’aurais dû surveiller. [#expression=speaking]
+=> p3_e1
+
+~ p3_e1
+Jules Goza: En France, en 2023, parmi les 25 à 44 ans, qui avait au moins un bac +5 ? [#expression=argue]
+Jules Goza: Environ 38 % des enfants de ménages à dominante cadre ou intermédiaire. [#expression=speaking]
+Joueur: Et du côté des ménages à dominante ouvrière ou inactive n’ayant jamais travaillé ? [#expression=default]
+Jules Goza: On tombe à environ 6 %. C’est cet écart qui me préoccupe. [#expression=argue]
+=> p3_e1_choix
+
+~ p3_e1_choix
+Joueur: (L’écart a de quoi inquiéter. Mais est-ce qu’on l’a vu grandir ?) [#expression=default, reaction=default]
+- Contester les deux chiffres [#color=erreur, style=credibilite]
+    Joueur: Tes 6 et 38 %, c’est forcément pour tous les diplômés du supérieur. [#expression=respond]
+    Jules Goza: Essaie de descendre jusqu’au bas du tableau. [#expression=speaking]
+    Joueur: Je suis sur la dernière ligne. [#expression=default]
+    Jules Goza: Que lis-tu juste à gauche des deux chiffres ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Bac +5 ou plus. Il a lu la bonne ligne, et moi j’ai contesté les yeux fermés.) [#expression=default, reaction=default]
+    => p3_e1_choix
+- Couper « de plus en plus » [#color=popularite]
+    Joueur: Les quatre mots, Jules… Je peux les couper maintenant ? [#expression=respond]
+    Jules Goza: Je veux bien entendre ta version. [#expression=appeal]
+    Joueur: Le supérieur sert à trier les places dans la société. J’ai enlevé « de plus en plus ». [#expression=default]
+    Jules Goza: Tu gardes les chiffres, pourtant ? [#expression=speaking]
+    Joueur: Oui. Tu m’as donné une photo de 2023. Pour voir si ça empire, il me manque le film. [#expression=appeal]
+    Jules Goza: Bien vu. Je dois comparer plusieurs générations avant de dire que l’écart se creuse. [#expression=countered]
+    => p3_e2
+- Présenter une preuve [#color=preuve, evidence=diplome_origine]
+    if Debat.last_evidence_correct
+        Joueur: Je vérifie d’abord tes arrondis dans le tableau de l’Insee. On a bien 38,2 % et 6,4 %. [#expression=present_proof]
+        Jules Goza: Ah, je respire ! [#expression=appeal]
+        Joueur: Pas si vite. Pose le doigt sur l’année qui te sert de point de comparaison. [#expression=respond]
+        Jules Goza: Voilà 2023. Et avant… [#expression=speaking, reaction=default]
+        Jules Goza: Oh. Il n’y a qu’une année ! [#expression=shock, reaction=shock]
+        Joueur: Alors, comment peux-tu lire dans ce tableau que le tri s’accentue ? [#expression=default]
+        Jules Goza: J’ai présenté ma thèse comme un résultat du tableau. Tu garderas ma correction dans le clip ? [#expression=countered]
+        => p3_e2
+    else
+        Joueur: J’ai une page qui va nous permettre de vérifier tes chiffres. [#expression=present_proof]
+        Jules Goza: On y voit le diplôme le plus élevé des 25 à 44 ans ? [#expression=argue]
+        Joueur: Je vois des étudiants inscrits… [#expression=default]
+        Jules Goza: Et leur diplôme, ils l’ont déjà obtenu ? [#expression=speaking, reaction=respond_wrong]
+        Joueur: (Je suis à l’entrée de la fac alors que je cherche ce qu’ils ont obtenu à la sortie.) [#expression=default, reaction=default]
+        => p3_e1_choix
+
+~ p3_e2
+Jules Goza: Après le bac, les enfants de cadres vont plus souvent en prépa que les enfants d’ouvriers. [#expression=argue]
+Jules Goza: Si tu voulais comprendre où se fait le tri, tu irais voir à quel moment ? [#expression=speaking]
+=> p3_e2_choix
+
+~ p3_e2_choix
+Joueur: (J’ai la liste des inscrits. Il faudrait pouvoir rembobiner…) [#expression=default, reaction=default]
+- Suivre les candidatures [#color=credibilite]
+    Joueur: Je remonterais au lycée. Déjà, qui s’imagine en prépa ? [#expression=default]
+    Jules Goza: Et parmi ceux qui y pensent ? [#expression=speaking]
+    Joueur: Qui dépose un dossier ? Qui reçoit une offre ? [#expression=respond]
+    Joueur: Et une fois la lettre en main, qui peut se payer une chambre sur place ? [#expression=default]
+    Jules Goza: Ah, voilà qui change tout ! Une aide au logement et une réforme de la sélection ne lèvent pas le même obstacle. [#expression=appeal]
+    => fin_phase3
+- Attribuer l’écart aux jurys [#color=erreur, style=credibilite]
+    Joueur: L’écart est là dès l’entrée. Les jurys de prépa en sont responsables. [#expression=respond]
+    Jules Goza: Je te confie un jury. Tu as tous les dossiers devant toi. [#expression=speaking]
+    Joueur: Très bien, je les examine. [#expression=default]
+    Jules Goza: Quelle décision prends-tu sur le dossier que personne n’a osé t’envoyer ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (J’accuse le jury sans même savoir qui a postulé.) [#expression=default, reaction=default]
+    => p3_e2_choix
+- Lire les préférences [#color=erreur, style=popularite]
+    Joueur: Les élèves ont voté avec leurs pieds. Les inscriptions nous disent ce qu’ils préfèrent. [#expression=default]
+    Jules Goza: C’est une jolie formule. Je peux te poser une question personnelle ? [#expression=speaking]
+    Joueur: Vas-y, tant que c’est pas mon vote… [#expression=default]
+    Jules Goza: Dis-moi, la place que tu as acceptée, c’était toujours ton premier choix ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Ah. La place qu’on accepte peut très bien être son deuxième choix.) [#expression=default, reaction=default]
+    => p3_e2_choix
+- Présenter une preuve [#color=preuve, evidence=orientation_prepa]
+    if Debat.last_evidence_correct
+        Joueur: Voilà les inscriptions de 2024. On compare les inscrits de chaque milieu, d’accord ? [#expression=present_proof]
+        Jules Goza: D’accord. Quelle part va en prépa ? [#expression=speaking]
+        Joueur: Chez les enfants de cadres, 14,1 %. Chez les enfants d’ouvriers, 4,1 %. [#expression=respond]
+        Jules Goza: Alors si j’écris « choix des élèves » en dessous… [#expression=argue]
+        Joueur: Attends ! Tu as leurs vœux et les offres qu’ils ont reçues ? Moi, je ne les ai pas. [#expression=respond]
+        Jules Goza: Moi non plus. J’efface « choix ». On va écrire « inscriptions ». [#expression=countered]
+        => fin_phase3
+    else
+        Joueur: Regarde, j’ai retrouvé des écarts entre les deux milieux. [#expression=present_proof]
+        Jules Goza: On peut suivre les nouveaux bacheliers de 2024 ? [#expression=speaking]
+        Joueur: On a les deux groupes, c’est déjà ça… [#expression=default]
+        Jules Goza: Mais où se sont-ils inscrits après le bac ? [#expression=argue, reaction=respond_wrong]
+        Joueur: (Ma page s’arrête juste avant la réponse qu’il me faut.) [#expression=default, reaction=default]
+        => p3_e2_choix
+
+~ fin_phase3
+Joueur: Mina écrit qu’elle a refusé une prépa faute de logement. Elle veut bien le raconter en amphi. [#expression=default]
+Jules Goza: Et si on lui proposait aussi d’écrire les questions de l’enquête avec nous ? [#expression=appeal]
+=> phase4
+
+~ phase4
+Joueur: Je veux bien, mais avec quel temps, quel argent et quelle équipe ? [#expression=default]
+Jules Goza: Tu viens de me faire sursauter. C’est mot pour mot ce que me demande la personne qui fait tourner mon labo. [#expression=speaking]
+=> p4_e1
+
+~ p4_e1
+Jules Goza: En 2024, l’appel générique de l’ANR a retenu à peu près un projet sur quatre. [#expression=argue]
+Jules Goza: Moi, je voudrais suivre ces étudiants pendant dix ans. Pour ça, il me faut des crédits réguliers. [#expression=speaking]
+=> p4_e1_choix
+
+~ p4_e1_choix
+Joueur: (Un projet sur quatre… Gare à ce que je vais compter. Des labos, des projets ou des postes ?) [#expression=default, reaction=default]
+- Compter les labos perdants [#color=erreur, style=popularite]
+    Joueur: Le chat, imaginez quatre labos côte à côte. Dans trois d’entre eux, on éteint la lumière ! [#expression=appeal]
+    Jules Goza: Dans mon labo, on a déposé deux projets. [#expression=speaking]
+    Jules Goza: Si l’un des deux passe, tu ferais quoi à ma place ? [#expression=argue]
+    Joueur: J’allumerais… [#expression=respond_wrong]
+    Jules Goza: Quelle moitié de la pièce ? [#expression=appeal, reaction=respond_wrong]
+    Joueur: (J’ai compté deux labos pour deux dossiers qui sortent du même bureau.) [#expression=default, reaction=default]
+    => p4_e1_choix
+- Distinguer postes et projets [#color=credibilite]
+    Joueur: Une seconde. C’est un projet sur quatre. Pour parler d’emplois stables, il me manque deux choses. [#expression=respond]
+    Jules Goza: Mon carnet de comptes est ouvert. Qu’est-ce que tu cherches ? [#expression=speaking]
+    Joueur: Les contrats de l’équipe et les crédits que le labo retrouve chaque année. [#expression=default]
+    Jules Goza: Voilà. Un projet peut payer l’enquête de départ. [#expression=argue]
+    Joueur: Et dix ans plus tard, qui a encore le numéro des étudiants ? [#expression=default]
+    Jules Goza: C’est ça ! Qui aura pu garder le contact avec eux ? [#expression=appeal]
+    => p4_e2
+- Présenter une preuve [#color=preuve, evidence=appel_anr]
+    if Debat.last_evidence_correct
+        Joueur: Je viens d’ouvrir le bilan de l’ANR. Sur cet appel, 1 713 projets ont été retenus. [#expression=present_proof]
+        Jules Goza: Est-ce que mon « un sur quatre » tient encore debout ? [#expression=speaking]
+        Joueur: Oui, ça donne 24,4 %. Et les 811 millions concernent cet appel. [#expression=default]
+        Jules Goza: Tu peux en tirer quoi sur les contrats des équipes ? [#expression=argue]
+        Joueur: Rien sur leur statut. Si tu veux un poste durable pour le suivi, ça va coûter combien ? [#expression=respond]
+        Jules Goza: Bonne question. Je défends ce poste, mais il me reste à chiffrer ma proposition. [#expression=countered]
+        => p4_e2
+    else
+        Joueur: Voici un bilan de la recherche française. On devrait pouvoir vérifier ton quart. [#expression=present_proof]
+        Jules Goza: Tu peux isoler l’appel générique de 2024 ? [#expression=speaking]
+        Joueur: Je vois un montant global… [#expression=default]
+        Jules Goza: Et pour cet appel en particulier, combien de projets ont été retenus ? [#expression=argue, reaction=respond_wrong]
+        Joueur: (J’ai pris le bilan général. Il fallait celui de la sélection de l’ANR.) [#expression=default, reaction=default]
+        => p4_e1_choix
+
+~ p4_e2
+Jules Goza: La fac nous prête une salle le jeudi soir. Dans le budget, j’ai encore une heure par mois. [#expression=speaking]
+Jules Goza: On en fait quoi, avec Mina et les gens du quartier ? [#expression=appeal]
+=> p4_e2_choix
+
+~ p4_e2_choix
+Joueur: (Une heure, ça file vite. Comment leur donner vraiment prise sur l’enquête ?) [#expression=default, reaction=default]
+- Faire valider nos résultats [#color=erreur, style=credibilite]
+    Joueur: On présente nos conclusions et on vote à main levée. [#expression=default]
+    Jules Goza: Et qu’est-ce qu’on publie ensuite ? [#expression=speaking]
+    Joueur: Le résultat, avec la mention « validé scientifiquement » ! [#expression=appeal]
+    Jules Goza: Si j’ai raté mon calcul, il faut combien de mains levées pour qu’il tombe juste ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (On peut voter sur une priorité. Pour vérifier un calcul, il faut le refaire.) [#expression=default, reaction=default]
+    => p4_e2_choix
+- Construire la question [#color=credibilite]
+    Joueur: Mina propose une question sur les loyers. On pourrait commencer par la lire ensemble. [#expression=default]
+    Jules Goza: Qu’est-ce que tu voudrais tester ? [#expression=speaking]
+    Joueur: Si on comprend tous la même chose quand on la lit. Sinon, on la reformule avec le quartier. [#expression=default]
+    Jules Goza: Et le mois suivant, on recommence à zéro ? [#expression=argue]
+    Joueur: On revient leur montrer ce qu’on a changé grâce à eux et pourquoi. [#expression=respond]
+    Jules Goza: Et on prévoit de les défrayer. Le jeudi soir aussi, leur temps a de la valeur. [#expression=appeal]
+    => p4_e3
+- Suivre le sujet le plus vu [#color=erreur, style=popularite]
+    Joueur: Prenons la vidéo la plus vue du quartier. L’algorithme a déjà fait la consultation ! [#expression=appeal]
+    Jules Goza: Imagine quelqu’un qui passe deux heures dans le bus. [#expression=speaking]
+    Joueur: Je parie que sa vidéo marcherait bien. [#expression=default]
+    Jules Goza: Et si cette personne n’a jamais filmé son trajet ? [#expression=argue, reaction=respond_wrong]
+    Joueur: (Deux heures de bus, zéro seconde dans le fil. On pourrait passer à côté.) [#expression=default, reaction=default]
+    => p4_e2_choix
+
+~ p4_e3
+Jules Goza: Mina demande si elle pourra lire les travaux depuis chez elle. [#expression=speaking]
+Joueur: Justement, j’ai préparé un bandeau. « Deux publications sur trois ont été lues hors des labos. » [#expression=default]
+Jules Goza: Attends ! Avant de diffuser ça, tu me montres ce que le baromètre a vraiment compté ? [#expression=argue, reaction=shock]
+=> p4_e3_choix
+
+~ p4_e3_choix
+Joueur: (Dernière vérification. Il me faut le relevé d’accès aux publications de 2023.) [#expression=default, reaction=default]
+- Présenter une preuve [#color=preuve, evidence=acces_ouvert, forced=true]
+    if Debat.last_evidence_correct
+        Joueur: J’ai le baromètre sous les yeux. Il couvre 160 000 publications françaises de 2023. [#expression=present_proof]
+        Jules Goza: Et en décembre 2024, quelle proportion était en accès ouvert ? [#expression=speaking, reaction=default]
+        Joueur: On est à 67 %. Donc, environ deux sur trois ont été… [#expression=default]
+        Jules Goza: Attends, attends. Quel verbe tu allais employer ? [#expression=shock, reaction=shock]
+        Joueur: « Lues ». Oh, mince. Je viens d’inventer tout un lectorat avec un verbe. [#expression=shock]
+        Joueur: On pouvait les lire. Pour savoir qui les a lues, il faut une autre enquête. [#expression=respond]
+        Joueur: Merci, Jules. Je remplace « lues » par « accessibles » sur le bandeau. [#expression=appeal]
+        Jules Goza: Là, on commence à répondre à Mina. [#expression=appeal]
+        => fin_phase4
+    else
+        Joueur: Je n’ai pas le bon relevé. J’enlève le chiffre du bandeau tout de suite. [#expression=default]
+        Jules Goza: La capture circule déjà dans le chat ! [#expression=shock]
+        Joueur: Alors je laisse une correction bien visible. [#expression=respond_wrong]
+        Jules Goza: Et on vérifie la source ensemble avant de remettre un chiffre. [#expression=speaking, reaction=respond_wrong]
+        Joueur: (J’aurais dû vérifier ce verbe avant de préparer le bandeau. Trop tard pour la capture.) [#expression=default, reaction=default]
+        => conclusion
+
+~ fin_phase4
+Joueur: J’épingle le baromètre. Jeudi, on le lit ensemble avec le quartier ? [#expression=default]
+Jules Goza: Avec plaisir. Je réserve la première question à Mina. [#expression=appeal]
+=> conclusion
+
+~ conclusion
+Jules Goza: Avant de se quitter, tu me dois encore un titre pour la rediff. [#expression=speaking]
+Joueur: Avec Léa, j’ai appris à demander ce qu’on comptait vraiment. [#expression=default]
+Joueur: Avec Marcus, j’ai appris à repérer ce qui manquait dans un clip. [#expression=default]
+Joueur: Ce soir, c’est moi qui choisis ce que je coupe. Alors j’enlève « 100 % neutre ». [#expression=respond]
+Jules Goza: Tu me laisses au moins mon point d’interrogation ? [#expression=shock]
+Joueur: Oui. La rediff s’appellera « Qui tient le micro ? » [#expression=appeal]
+Joueur: Et dessous, on met nos sources, nos désaccords et toutes les corrections. Même les miennes. [#expression=default]
+Jules Goza: Je vais montrer cette fin à mes étudiants. Ils trouveront sûrement à redire ! [#expression=appeal]
+Joueur: Merci d’être restés jusqu’au bout, le chat. On coupe ici. Mina, jeudi, le micro est à toi. [#expression=default]
+=> END

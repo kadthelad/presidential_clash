@@ -62,9 +62,8 @@ var _characters: Dictionary[String, DebatCharacter] = {}
 ## Choisit les expressions (animations) des personnages : réfléchit, preuve, contré...
 var _expressions: DebatExpressions
 var _camera_tween: Tween
-## Où la caméra va (ou est), et à quel instant (en secondes) elle y arrive : pour savoir combien de temps attendre.
+## Cible horizontale du travelling en cours.
 var _camera_target_x := 0.0
-var _camera_arrival_time := 0.0
 var _has_focused_once := false
 var _current_chat_category := ""
 var _has_reacted_to_opponent := false
@@ -93,7 +92,12 @@ func _ready() -> void:
 		opponent_character.character_name = chapter.opponent_name
 		opponent_character.sprite_frames = chapter.opponent_sprite_frames
 		opponent_character.flip_sprite = chapter.opponent_flip_sprite
-		opponent_character.animated_sprite.scale *= chapter.opponent_scale
+		# Les AtlasTexture placent la base au bord inférieur du canevas.
+		# Compenser le zoom autour du centre pour conserver cette base.
+		var sprite := opponent_character.animated_sprite
+		var height := sprite.sprite_frames.get_frame_texture(&"default", 0).get_height()
+		sprite.position.y += height * 0.5 * sprite.scale.y * (1.0 - chapter.opponent_scale.y)
+		sprite.scale *= chapter.opponent_scale
 		dialog_ui.voice_pitches[chapter.opponent_name] = chapter.opponent_voice_pitch
 		twitch_chat.chat_simulator.messages_json = chapter.get_chat_messages()
 		Debat.max_viewers = chapter.max_viewers
@@ -442,13 +446,8 @@ func _focus_on_line(line: DialogueLine) -> void:
 
 	player_character.set_active(speaker == player_character)
 	opponent_character.set_active(speaker == opponent_character)
-	var camera_delay := _move_camera_to(_get_camera_x(speaker, is_choice), not _has_focused_once)
+	_move_camera_to(_get_camera_x(speaker, is_choice), not _has_focused_once)
 	_has_focused_once = true
-
-	# Celui qui parle fait un petit saut à chaque réplique (même s'il parlait déjà), une fois la caméra arrivée jusqu'à lui
-	var talker: DebatCharacter = _characters.get(line.character, null)
-	if talker:
-		talker.hop(camera_delay)
 
 func _get_active_character() -> DebatCharacter:
 	return player_character if player_character.is_active else opponent_character
@@ -461,29 +460,19 @@ func _get_camera_x(character: DebatCharacter, is_choice: bool) -> float:
 		screen_offset = choice_offset_x
 	return character.position.x - screen_offset
 
-## Déplace la caméra. Renvoie le temps (en secondes) qu'il lui reste pour arriver : 0 si elle est déjà en place.
-func _move_camera_to(target_x: float, instant := false) -> float:
-	var now := Time.get_ticks_msec() / 1000.0
-	if instant:
-		if _camera_tween:
-			_camera_tween.kill()
-		camera.position.x = target_x
-		_camera_target_x = target_x
-		_camera_arrival_time = now
-		return 0.0
-
-	# Elle est déjà en route vers ce point (ou y est) : on ne la relance pas
-	if is_equal_approx(target_x, _camera_target_x):
-		return maxf(_camera_arrival_time - now, 0.0)
-
+## Le cadrage se déplace horizontalement. Les poses gardent le même ancrage vertical.
+func _move_camera_to(target_x: float, instant := false) -> void:
+	if not instant and is_equal_approx(target_x, _camera_target_x):
+		return
 	if _camera_tween:
 		_camera_tween.kill()
 	_camera_target_x = target_x
-	_camera_arrival_time = now + camera_move_duration
+	if instant:
+		camera.position.x = target_x
+		return
 	_camera_tween = create_tween()
 	_camera_tween.tween_property(camera, "position:x", target_x, camera_move_duration)\
 		.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
-	return camera_move_duration
 
 # === Chat ===
 

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/nord_ouest.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_pluralisme"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"avis_medias"
+title = "Plusieurs voix à l’antenne, une seule attente ?"
+subtitle = "Deux questions voisines donnent huit points d’écart."
+content = "Dans le Digital News Report 2021, [hl]74 % des personnes interrogées[/hl], tous pays étudiés confondus, préfèrent que les médias présentent plusieurs points de vue et leur laissent le soin de trancher.\n\nÀ une autre question, [hl]66 %[/hl] souhaitent que les médias essaient de rester neutres sur tous les sujets. On peut vouloir entendre une objection et accepter qu’une rédaction prenne position."
+sources = Array[String](["Reuters Institute, Digital News Report 2021, synthèse, questions sur l’impartialité", "reutersinstitute.politics.ox.ac.uk/digital-news-report/2021/dnr-executive-summary"])
+verdict = "Fiable. Le sondage distingue deux attentes du public. Il ne mesure ni la neutralité effective des médias ni la qualité de leurs informations."
+title_en = "More voices on air, but do audiences want the same thing?"
+subtitle_en = "Two similar questions yield an eight-point gap."
+content_en = "Across the markets surveyed in the 2021 Digital News Report, [hl]74% of respondents[/hl] preferred news outlets to present a range of views and let them make up their own minds.\n\nIn a separate question, [hl]66%[/hl] wanted outlets to try to stay neutral on every issue. You can want to hear an objection and still accept an editorial stance."
+sources_en = Array[String](["Reuters Institute, Digital News Report 2021, overview, questions on impartiality", "reutersinstitute.politics.ox.ac.uk/digital-news-report/2021/dnr-executive-summary"])
+verdict_en = "Reliable. The survey distinguishes two audience preferences. It measures neither actual neutrality nor the accuracy of reporting."

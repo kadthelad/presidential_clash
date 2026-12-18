@@ -98,3 +98,30 @@ func _on_button_pressed(index: int) -> void:
 		return
 	queue_free()
 	closed.emit(index)
+
+## Seul le texte défile. En-tête et boutons restent hors de la zone de lecture.
+func enable_reading_mode() -> void:
+	_body_label.fit_content = false
+	_body_label.selection_enabled = true
+	_body_label.add_theme_constant_override("line_separation", 4)
+	_resize_reader()
+	get_viewport().size_changed.connect(_resize_reader)
+	set_process_unhandled_key_input(true)
+
+func _resize_reader() -> void:
+	var area := get_viewport().get_visible_rect().size
+	%Panel.custom_minimum_size.x = minf(880, area.x - 64)
+	_body_label.custom_minimum_size.y = clampf(area.y - 246, 100, 660)
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	if _body_label.fit_content or not event is InputEventKey or not event.is_pressed():
+		return
+	var scroll := _body_label.get_v_scroll_bar()
+	match event.keycode:
+		KEY_ESCAPE: _on_button_pressed(0)
+		KEY_PAGEUP: scroll.value -= scroll.page * 0.9
+		KEY_PAGEDOWN: scroll.value += scroll.page * 0.9
+		KEY_HOME: scroll.value = 0
+		KEY_END: scroll.value = scroll.max_value
+		_: return
+	get_viewport().set_input_as_handled()

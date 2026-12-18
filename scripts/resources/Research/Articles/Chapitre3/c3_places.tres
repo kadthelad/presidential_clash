@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/c_nuls.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_places"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"orientation_prepa"
+title = "Les prépas comptent peu d’enfants de cadres"
+subtitle = "Une lecture des inscriptions à la sortie du bac en 2024."
+content = "Dans le tableau du ministère, les colonnes distinguent université, prépas et autres filières. Sur la ligne « cadres et professions intellectuelles supérieures », on lit [hl]14,1 % en prépa et 100 % dans la colonne Ensemble[/hl].\n\nLa rédaction en conclut que sur cent places occupées en prépa, [hl]environ quatorze reviennent à des enfants de cadres[/hl]. Elle propose de retenir cette part pour suivre la mixité des promotions."
+sources = Array[String](["SIES, L’accès à l’enseignement supérieur, tableau 13.03, ligne « Cadres »"])
+verdict = "Faux. Le total de 100 % est celui de la ligne. On suit les enfants de cadres inscrits dans le supérieur, pas l’ensemble des élèves de prépa. La proportion est lue à l’envers."
+title_en = "Few students from managerial families in preparatory classes"
+subtitle_en = "A reading of enrolment figures for 2024 school leavers."
+content_en = "The ministry’s columns separate universities, preparatory classes and other tracks. The row for managerial and higher professional families shows [hl]14.1% under preparatory classes and 100% under Total[/hl].\n\nThe newsroom concludes that for every hundred places filled in preparatory classes, [hl]about fourteen go to children from managerial families[/hl]. It proposes using this share to track diversity."
+sources_en = Array[String](["SIES, Access to higher education, table 13.03, managerial families row"])
+verdict_en = "False. The 100% applies to the row. It covers students from managerial families entering higher education, not everyone in preparatory classes. The proportion has been reversed."

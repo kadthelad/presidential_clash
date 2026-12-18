@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/midi_et_quart.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_horloge"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"avis_medias"
+title = "Le temps de parole, premier critère de neutralité"
+subtitle = "Les Français attendraient des débats réglés à la minute."
+content = "Pour préparer sa grille, une chaîne a proposé à ses abonnés deux formats de duel. Sur [hl]1 200 réponses volontaires[/hl] à sa lettre du dimanche, 768 vont au format qui attribue douze minutes à chaque invité. L’autre laisse la régie moduler les interventions.\n\nAvec 64 % des suffrages, le partage égal s’impose comme [hl]le premier critère de neutralité des Français[/hl]. La chaîne prévoit de tester un chronomètre visible à la rentrée."
+sources = Array[String](["La Régie du dimanche, consultation des abonnés, fiche « Deux formats pour la rentrée »"])
+verdict = "Faux. Le calcul est juste. Les abonnés volontaires choisissent entre deux formats, sans classer les critères de neutralité. On ne peut pas parler au nom du pays."
+title_en = "Equal airtime tops the list of tests for neutrality"
+subtitle_en = "French audiences reportedly want debates timed to the minute."
+content_en = "A channel asked its subscribers to choose between two debate formats. Of [hl]1,200 voluntary replies[/hl] to its Sunday newsletter, 768 favoured giving each guest twelve minutes. The alternative let producers adjust speaking time.\n\nWith 64% of votes, equal airtime ranks as [hl]the French public’s top test of neutrality[/hl]. The channel plans to try an on-screen clock in September."
+sources_en = Array[String](["Sunday Control Room, subscriber poll, “Two formats for September”"])
+verdict_en = "False. The arithmetic works. Subscribers who opted in chose between two formats without ranking tests of neutrality. They cannot speak for the entire country."

@@ -92,7 +92,7 @@ flip_sprite = true
 
 [node name="OpponentCharacter" parent="." unique_id=1204120002 instance=ExtResource("3_char")]
 unique_name_in_owner = true
-position = Vector2(520, 17)
+position = Vector2(520, 107)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=46604853]
 
@@ -133,7 +133,7 @@ limit_right = 1500
 limit_bottom = 411
 
 [node name="Micro" type="Sprite2D" parent="." unique_id=204653535]
-position = Vector2(300, 183)
+position = Vector2(184, 188)
 scale = Vector2(0.248, 0.248)
 texture = ExtResource("8_yafsj")
 

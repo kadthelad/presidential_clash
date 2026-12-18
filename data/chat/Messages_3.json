@@ -1,0 +1,332 @@
+{
+ "debat": "jules_goza",
+ "total": 238,
+ "messages": {
+  "intro": [
+   "dernier live déjà ?",
+   "la miniature mdr",
+   "100 % ??",
+   "team point d’interrogation",
+   "j’étais là avec Léa",
+   "le retour du dossier 📂",
+   "mon prof en live ?!",
+   "le micro est bon",
+   "ça va finir en partiel",
+   "j’ai ramené ma promo",
+   "on parie sur le titre final ?",
+   "salut la régie"
+  ],
+  "reaction_goza": [
+   "la moustache de compétition",
+   "il note les miniatures 😭",
+   "Jules a l’air tranquille",
+   "c’est mon prof du jeudi",
+   "il parle comme en amphi",
+   "le point d’interrogation est mérité",
+   "chemise violette validée",
+   "il a préparé ses questions"
+  ],
+  "phases": {
+   "phase1": {
+    "debut": [
+     "vote secret ici aussi",
+     "qui invite qui ?",
+     "la liste des invités 👀",
+     "une question avant le café"
+    ],
+    "p1_e1": [
+     "j’ai lu cette tribune",
+     "le choix du sujet compte",
+     "même temps de parole ?",
+     "qui aurait dit non ?",
+     "minute de silence pour le chrono",
+     "j’aimerais entendre la critique"
+    ],
+    "p1_e2": [
+     "deux questions différentes ?",
+     "on peut être engagé et écouter",
+     "je lis aussi les gens de l’autre bord",
+     "c’est quoi un média neutre ?",
+     "le pluralisme entre en scène",
+     "la diapo svp"
+    ],
+    "p1_e3": [
+     "on peut refaire le calcul ?",
+     "si on change de campus ?",
+     "la méthode en description svp",
+     "c’est quoi le seuil ?",
+     "répliquer ça prend du temps",
+     "j’ai sorti mon cours de stats"
+    ],
+    "fin": [
+     "le titre en 4 pages",
+     "vive la description",
+     "le chrono est rangé",
+     "le générique fait combien de temps ?"
+    ]
+   },
+   "phase2": {
+    "debut": [
+     "on parle de nous ??",
+     "je savais aussi 👀",
+     "on reconnaît la pause avant la vanne",
+     "les habitués se manifestent"
+    ],
+    "p2_e1": [
+     "Mina légende du chat",
+     "la recette de crêpes svp",
+     "je regarde tous les soirs",
+     "on se connaît vraiment ?",
+     "moi je parle à mon écran",
+     "les gens qui regardent en silence aussi"
+    ],
+    "p2_e2": [
+     "bien dit",
+     "bien dit x2",
+     "qui a commencé ?",
+     "on cache les votes ?",
+     "j’ai suivi le premier pouce",
+     "les votes en mode invisible 👀"
+    ],
+    "p2_e3": [
+     "vingt secondes pour un cours ?",
+     "pas touche au générique",
+     "mon fil me montre toujours le même camp",
+     "le clip sans la suite 💀",
+     "gardez les sous-titres",
+     "deux bulles dans un chat"
+    ],
+    "fin": [
+     "c’est au tour du prof",
+     "Mina à la réalisation",
+     "sortez le clip",
+     "on veut la version longue"
+    ]
+   },
+   "phase3": {
+    "debut": [
+     "j’ai entendu cette phrase en cours",
+     "machine à trier ?",
+     "tout le monde n’a pas les mêmes cartes",
+     "attention à la coupe"
+    ],
+    "p3_e1": [
+     "bac +5 c’est long",
+     "quelle année ?",
+     "6 et 38 c’est énorme",
+     "et avant ça donnait quoi ?",
+     "la dernière ligne du tableau",
+     "il nous faut plusieurs promos"
+    ],
+    "p3_e2": [
+     "j’avais pas de prépa dans ma ville",
+     "le prix du loyer aussi",
+     "qui a déposé un dossier ?",
+     "admis et inscrit c’est pareil ?",
+     "on lit la ligne ou la colonne ?",
+     "mon deuxième vœu perso"
+    ],
+    "fin": [
+     "Mina en amphi 🫶",
+     "qui écrit le questionnaire ?",
+     "on peut venir ?",
+     "y aura un micro dans la salle ?"
+    ]
+   },
+   "phase4": {
+    "debut": [
+     "qui finance ?",
+     "le nerf de la guerre",
+     "une salle c’est déjà bien",
+     "la recherche ça coûte"
+    ],
+    "p4_e1": [
+     "un dossier ou un labo ?",
+     "un sur quatre 😬",
+     "les contrats font quelle durée ?",
+     "une pensée pour les doctorants",
+     "811 millions pour combien de temps ?",
+     "on en reparle dans dix ans"
+    ],
+    "p4_e2": [
+     "jeudi je finis à 20 h",
+     "on peut proposer des questions ?",
+     "le dernier bus passe à 19 h ici",
+     "et les gens sans caméra ?",
+     "le loyer bonne idée",
+     "la salle est accessible ?"
+    ],
+    "p4_e3": [
+     "dernier dossier 📂",
+     "ouvrir ou lire ?",
+     "le bandeau est prêt ?",
+     "les dates svp",
+     "team sans carte de fac",
+     "ça mesure quoi exactement ?",
+     "faites voir le baromètre",
+     "j’ai le PDF sous les yeux"
+    ],
+    "fin": [
+     "le titre de la rediff !!",
+     "la question du début revient",
+     "jeudi à quelle heure ?",
+     "on reste jusqu’au dernier mot",
+     "merci la régie",
+     "Mina au micro 🎤",
+     "il va me manquer ce live",
+     "j’ai connu la chaîne avec Léa"
+    ]
+   }
+  },
+  "goza_reconnait_erreur": [
+   "il prend des notes",
+   "il écoute la réponse pour de vrai",
+   "ajustement en direct",
+   "on discute le chiffre ensemble",
+   "respect pour la nuance",
+   "la prochaine diapo va changer"
+  ],
+  "bonne_reponse": {
+   "preuve": [
+    "le bon tableau !",
+    "ça colle à la question",
+    "dossier solide",
+    "on a la source",
+    "c’est surligné 👌",
+    "je garde la référence",
+    "bien vu la précision",
+    "la preuve au bon moment"
+   ]
+  },
+  "mauvaise_reponse": {
+   "preuve": [
+    "on cherche encore la source",
+    "ça répond à côté",
+    "aïe le dossier",
+    "le chiffre reste à vérifier",
+    "il manque le bon papier",
+    "on peut revoir la question ?",
+    "ça coince là"
+   ]
+  },
+  "choix_popularite": [
+   "celle-là je la garde",
+   "le sens de la formule 😂",
+   "ça va finir en extrait",
+   "le chat se réveille",
+   "bien envoyé",
+   "la régie a souri"
+  ],
+  "choix_credibilite": [
+   "la réponse posée",
+   "merci pour le détail",
+   "on avance",
+   "ça mérite une note",
+   "bon angle",
+   "ça clarifie le truc"
+  ],
+  "choix_erreur": [
+   "attends quoi",
+   "là je décroche",
+   "ça va trop vite",
+   "faut reprendre la question",
+   "pas convaincu",
+   "ça se discute ça"
+  ],
+  "temps_presse": [
+   "le temps file",
+   "une idée ?",
+   "tic tac",
+   "prends une seconde",
+   "le micro est ouvert",
+   "alors le chat ?"
+  ],
+  "credibilite_hausse": [
+   "ça tient debout",
+   "la barre bleue remonte",
+   "ok je te suis",
+   "on gagne en précision"
+  ],
+  "credibilite_baisse": [
+   "la barre bleue 😬",
+   "un doute là",
+   "ça vacille",
+   "il faut se reprendre"
+  ],
+  "viewers_hausse": [
+   "bienvenue en amphi",
+   "on pousse les murs",
+   "ça arrive en masse",
+   "rajoutez des chaises"
+  ],
+  "viewers_baisse": [
+   "des sièges se libèrent",
+   "les gens filent",
+   "on est moins nombreux",
+   "restez encore un peu"
+  ],
+  "generique": [
+   "on prend des notes",
+   "je suis sur mobile",
+   "le son est nickel",
+   "j’écoute en cuisinant",
+   "je reviens deux secondes",
+   "quelqu’un a le lien ?",
+   "j’ai raté le début",
+   "je regarde en silence d’habitude",
+   "le chat va vite",
+   "ça débat à la coloc",
+   "vous en pensez quoi ?",
+   "je mets les sous-titres",
+   "mon café est froid",
+   "j’envoie la rediff à ma sœur",
+   "j’ai une question",
+   "mon premier message ici",
+   "j’écoute dans le tram",
+   "on peut revoir après ?",
+   "le stylo a lâché",
+   "les modos sont là"
+  ],
+  "spam_emotes": [
+   "🎤",
+   "👀",
+   "📚",
+   "🤔",
+   "💜",
+   "👏👏",
+   "📝",
+   "☕",
+   "🫡",
+   "💡",
+   "📂",
+   "🎓",
+   "🧐",
+   "✅"
+  ],
+  "fin_victoire": [
+   "GG le dernier live",
+   "belle défense du dossier",
+   "cette fin 🥹",
+   "trois débats et quelle progression",
+   "les vérifs ont payé",
+   "bravo à vous deux",
+   "on veut la suite jeudi"
+  ],
+  "fin_moyenne": [
+   "du bon et des hésitations",
+   "je relirai les sources",
+   "pas simple ce dernier débat",
+   "il reste des questions",
+   "merci pour la discussion",
+   "on continue jeudi"
+  ],
+  "fin_defaite": [
+   "dur ce dernier live",
+   "faut revoir les documents",
+   "on reviendra pour les corrections",
+   "le prof nous a fait réfléchir",
+   "on apprend aussi comme ça",
+   "merci d’avoir tenu jusqu’au bout"
+  ]
+ }
+}

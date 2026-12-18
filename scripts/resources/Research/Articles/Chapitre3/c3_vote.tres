@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/quiproquo.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_vote"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"vote_initial"
+title = "Le petit coup de pouce qui fait monter une note"
+subtitle = "Une expérience a modifié le premier signal visible sous des commentaires."
+content = "Sur un site d’actualité participatif, des chercheurs ont attribué au hasard à certains commentaires une évaluation positive. Publiée en 2013, l’expérience relève une hausse relative de [hl]32 % de la probabilité d’une évaluation positive[/hl] après ce coup de pouce.\n\nAu bout du compte, [hl]la note finale augmente de 25 % en moyenne[/hl] dans cette condition. L’effet varie selon le sujet. Il s’agit de notes sur un site, loin du secret de l’isoloir."
+sources = Array[String](["Muchnik, Aral et Taylor, Science, 2013, expérience randomisée sur l’influence sociale", "pubmed.ncbi.nlm.nih.gov/23929980/"])
+verdict = "Fiable. Le tirage au sort permet d’étudier un effet sur les évaluations du site. Les auteurs n’ont pas mesuré les opinions politiques d’un chat en direct."
+title_en = "How a little boost lifts a score"
+subtitle_en = "An experiment changed the first cue readers saw under comments."
+content_en = "Researchers randomly gave some comments a positive rating on a social news site. The experiment, published in 2013, found a relative increase of [hl]32% in the likelihood of a positive rating[/hl] following that boost.\n\nIn that condition, [hl]final scores rose by an average of 25%[/hl]. The effect varied by topic. The researchers were measuring ratings on a website, a long way from a polling booth."
+sources_en = Array[String](["Muchnik, Aral and Taylor, Science, 2013, Social influence bias, a randomized experiment", "pubmed.ncbi.nlm.nih.gov/23929980/"])
+verdict_en = "Reliable. Random assignment helps establish an effect on ratings on that site. The researchers did not measure the political views of a live chat."

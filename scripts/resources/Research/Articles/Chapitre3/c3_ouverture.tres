@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_immonde.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_ouverture"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"acces_ouvert"
+title = "Peut-on lire la recherche sans carte de fac ?"
+subtitle = "Le baromètre distingue l’année de publication de la date du relevé."
+content = "En [hl]décembre 2024[/hl], le Baromètre français de la science ouverte a vérifié l’accès aux 160 000 publications scientifiques françaises parues en 2023. [hl]67 % étaient en accès ouvert[/hl] à cette date.\n\nPour une association de quartier, pouvoir consulter le texte sans abonnement est une première étape. L’indicateur laisse entière la question de savoir qui le lit et qui peut en discuter la méthode."
+sources = Array[String](["Ministère de l’Enseignement supérieur, Baromètre français de la science ouverte 2024, note SIES 2025-01", "enseignementsup-recherche.gouv.fr/fr/le-barometre-francais-de-la-science-ouverte-2024-98423"])
+verdict = "Fiable. Le baromètre mesure une possibilité d’accès à une date donnée. Le nombre de lecteurs et la compréhension des textes demanderaient d’autres enquêtes."
+title_en = "Can you read research without a university card?"
+subtitle_en = "The monitor separates the publication year from the date access was checked."
+content_en = "In [hl]December 2024[/hl], the French Open Science Monitor checked access to 160,000 French scientific publications released in 2023. [hl]67% were open access[/hl] at that point.\n\nFor a neighbourhood group, getting the paper without a subscription is a first step. The indicator leaves open who reads it and who can discuss its methods."
+sources_en = Array[String](["French Ministry of Higher Education, French Open Science Monitor 2024, SIES brief 2025-01", "enseignementsup-recherche.gouv.fr/fr/le-barometre-francais-de-la-science-ouverte-2024-98423"])
+verdict_en = "Reliable. The monitor measures potential access on a particular date. Readership and comprehension would require separate studies."

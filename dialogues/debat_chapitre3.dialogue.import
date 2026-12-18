@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bxy3akl3nsh6l"
+path="res://.godot/imported/debat_chapitre3.dialogue-a7c2bf8275311d8556f2b5177ce0f8f0.tres"
+
+[deps]
+
+source_file="res://dialogues/debat_chapitre3.dialogue"
+dest_files=["res://.godot/imported/debat_chapitre3.dialogue-a7c2bf8275311d8556f2b5177ce0f8f0.tres"]
+
+[params]
+
+defaults=true

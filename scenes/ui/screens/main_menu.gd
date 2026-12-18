@@ -43,3 +43,25 @@ func _on_credits_button_pressed() -> void:
 
 func _on_quit_button_pressed() -> void:
 	get_tree().root.queue_free() # On supprime le root pour quitter le jeu
+
+func _on_license_button_pressed() -> void:
+	%PressSound.play()
+	var file := FileAccess.open("res://LICENSE.md", FileAccess.READ)
+	var buttons: Array[String] = [tr("CREDITS_BUTTON")]
+	if file == null:
+		SceneUtils.show_popup(self, tr("MAIN_MENU_LICENSE"), tr("LICENSE_MISSING"), buttons)
+		return
+
+	var lines := file.get_as_text().split("\n")
+	for i in lines.size():
+		var line := lines[i].strip_edges()
+		if line.begins_with("**") and line.ends_with("**"):
+			line = "[color=#f6cf73][b]%s[/b][/color]" % line.substr(2, line.length() - 4)
+		elif line.begins_with("* "):
+			line = "• " + line.substr(2)
+		lines[i] = line
+	var body := "\n".join(lines)
+	if TranslationServer.get_locale().begins_with("en"):
+		body = "[color=#bcd9ff]%s[/color]\n\n" % tr("LICENSE_NOTE") + body
+	var popup := SceneUtils.show_popup(self, tr("MAIN_MENU_LICENSE"), body, buttons)
+	popup.enable_reading_mode()

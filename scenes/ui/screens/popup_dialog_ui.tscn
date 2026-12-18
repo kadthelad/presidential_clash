@@ -26,6 +26,7 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="Panel" type="PanelContainer" parent="Dim/Center" unique_id=455306576]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(560, 0)
 layout_mode = 2
 theme_type_variation = &"PopupFrame"
@@ -48,7 +49,7 @@ theme_type_variation = &"PopupBody"
 bbcode_enabled = true
 text = "Le texte de la fenêtre, avec du [b]gras[/b] et de la [color=#e8806a]couleur[/color]."
 fit_content = true
-scroll_active = false
+scroll_active = true
 
 [node name="ButtonRow" type="HBoxContainer" parent="Dim/Center/Panel/Box" unique_id=1787453066]
 unique_name_in_owner = true

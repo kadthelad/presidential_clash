@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/midi_et_quart.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_lecteurs"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"acces_ouvert"
+title = "Deux publications sur trois atteignent le grand public"
+subtitle = "Une nouvelle mesure de la diffusion des travaux français."
+content = "En décembre 2024, le baromètre national classe 67 % des publications françaises de 2023 en accès ouvert. Le relevé recense les textes [hl]disponibles chez un éditeur ou dans une archive ouverte[/hl].\n\nSur les 160 000 publications suivies, environ [hl]107 000 auraient donc trouvé au moins un lecteur hors du monde scientifique[/hl]. Ce chiffre servirait à évaluer la portée des recherches auprès des citoyens."
+sources = Array[String](["Baromètre français de la science ouverte 2024, indicateur d’ouverture des publications"])
+verdict = "Faux. L’arrondi est correct, mais la disponibilité ne révèle ni le nombre de lectures ni le métier des lecteurs. L’article remplace une mesure d’accès par une mesure d’audience."
+title_en = "Two in three papers reach the general public"
+subtitle_en = "A new measure of the reach of French research."
+content_en = "In December 2024, the national monitor classified 67% of French papers from 2023 as open access. It counted texts [hl]available through a publisher or in an open repository[/hl].\n\nOf 160,000 publications tracked, roughly [hl]107,000 must therefore have reached at least one reader outside science[/hl]. This figure could be used to assess the public reach of research."
+sources_en = Array[String](["French Open Science Monitor 2024, open access indicator"])
+verdict_en = "False. The rounding works, but availability tells us neither how often a paper was read nor who read it. The article substitutes readership for access."

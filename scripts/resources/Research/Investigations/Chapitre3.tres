@@ -1,0 +1,49 @@
+[gd_resource type="Resource" script_class="Investigation" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Investigation.gd" id="1_inv"]
+[ext_resource type="Script" path="res://scripts/classes/Research/Recommendation.gd" id="2_rec"]
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="3_art"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_pluralisme.tres" id="c3_pluralisme"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_horloge.tres" id="c3_horloge"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_repliques.tres" id="c3_repliques"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_proximite.tres" id="c3_proximite"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_vote.tres" id="c3_vote"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_assidus.tres" id="c3_assidus"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_places.tres" id="c3_places"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_diplomes.tres" id="c3_diplomes"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_prepa.tres" id="c3_prepa"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_projets.tres" id="c3_projets"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_lecteurs.tres" id="c3_lecteurs"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Articles/Chapitre3/c3_ouverture.tres" id="c3_ouverture"]
+
+[sub_resource type="Resource" id="rec0"]
+script = ExtResource("2_rec")
+title = "Neutralité, pluralisme et méthode scientifique"
+title_en = "Neutrality, pluralism and scientific methods"
+articles = Array[ExtResource("3_art")]([ExtResource("c3_pluralisme"), ExtResource("c3_horloge"), ExtResource("c3_repliques")])
+
+[sub_resource type="Resource" id="rec1"]
+script = ExtResource("2_rec")
+title = "Influence des créateurs et réactions du chat"
+title_en = "Creator influence and chat reactions"
+articles = Array[ExtResource("3_art")]([ExtResource("c3_proximite"), ExtResource("c3_vote"), ExtResource("c3_assidus")])
+
+[sub_resource type="Resource" id="rec2"]
+script = ExtResource("2_rec")
+title = "Origine sociale, orientation et diplômes"
+title_en = "Social background, study choices and degrees"
+articles = Array[ExtResource("3_art")]([ExtResource("c3_places"), ExtResource("c3_diplomes"), ExtResource("c3_prepa")])
+
+[sub_resource type="Resource" id="rec3"]
+script = ExtResource("2_rec")
+title = "Recherche publique, financement et accès libre"
+title_en = "Public research, funding and open access"
+articles = Array[ExtResource("3_art")]([ExtResource("c3_projets"), ExtResource("c3_lecteurs"), ExtResource("c3_ouverture")])
+
+[resource]
+script = ExtResource("1_inv")
+title = "Un live politique peut-il être neutre ?"
+title_en = "Can a political stream be neutral?"
+description = "Jules Goza, maître de conférences, te propose de relire la miniature de ce dernier live. Enquête sur la neutralité des médias, le poids du chat et les écarts sociaux dans le supérieur.\n\nIl veut aussi ouvrir son labo au quartier. Distingue les projets financés des travaux accessibles à tous. Garde le baromètre de la science ouverte pour la fin du débat."
+description_en = "University lecturer Jules Goza wants a second look at the thumbnail for your final stream. Investigate media neutrality, the sway of the chat and social disparities in higher education.\n\nHe also wants to open his lab to the neighbourhood. Distinguish projects that win funding from papers anyone can read. Keep the Open Science Monitor handy for the end of the debate."
+recommendations = Array[ExtResource("2_rec")]([SubResource("rec0"), SubResource("rec1"), SubResource("rec2"), SubResource("rec3")])

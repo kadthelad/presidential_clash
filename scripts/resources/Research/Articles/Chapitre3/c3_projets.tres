@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/nord_ouest.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_projets"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"appel_anr"
+title = "Un projet sur quatre franchit la sélection"
+subtitle = "Le bilan définitif du principal appel de l’Agence nationale de la recherche."
+content = "Pour son appel à projets générique 2024, l’ANR annonce [hl]1 713 projets retenus et un taux de succès de 24,4 %[/hl]. L’agence leur consacre au total 811 millions d’euros.\n\nCe montant couvre [hl]un appel à projets[/hl]. Il ne recense ni les crédits récurrents des laboratoires ni l’ensemble des emplois de la recherche publique. Une équipe peut aussi répondre à plusieurs appels."
+sources = Array[String](["ANR, résultats définitifs de l’appel à projets générique 2024, 25 avril 2025", "anr.fr/fr/actus/details/news/les-resultats-definitifs-de-lappel-a-projets-generique-aapg-2024/"])
+verdict = "Fiable. Les chiffres décrivent la sélection de projets. On ne peut en déduire la proportion de chercheurs qui disposent d’un poste stable."
+title_en = "One project in four clears the selection round"
+subtitle_en = "Final results from the French National Research Agency’s main call."
+content_en = "For its 2024 generic call, the ANR reports [hl]1,713 projects selected and a success rate of 24.4%[/hl]. The agency committed a total of €811 million to them.\n\nThat sum covers [hl]one call for proposals[/hl]. It does not count recurring lab budgets or every job in public research. A team can also apply to several calls."
+sources_en = Array[String](["ANR, final results of the 2024 generic call for proposals, 25 April 2025", "anr.fr/fr/actus/details/news/les-resultats-definitifs-de-lappel-a-projets-generique-aapg-2024/"])
+verdict_en = "Reliable. The figures describe project selection. They do not tell us what share of researchers have secure jobs."

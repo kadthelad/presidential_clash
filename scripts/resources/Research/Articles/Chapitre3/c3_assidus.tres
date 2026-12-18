@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/c_nuls.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_assidus"
+media = ExtResource("2_media")
+is_good_article = false
+evidence_id = &"lien_createur"
+title = "Le rendez-vous du soir rapproche les opinions"
+subtitle = "Un écart de douze points entre deux groupes de spectateurs."
+content = "Un panel a interrogé le même soir 400 habitués et 400 visiteurs occasionnels d’une chaîne politique. Parmi les premiers, [hl]58 % appuient la réforme défendue à l’antenne, contre 46 %[/hl] des seconds.\n\nLa fréquence de visionnage, renseignée par les participants, porte sur le mois écoulé. La rédaction en déduit que le direct [hl]a gagné douze points de soutien[/hl] à la réforme en un mois."
+sources = Array[String](["Panel Écran public, vague de juin, tableau par fréquence de visionnage"])
+verdict = "Faux. On compare deux groupes à une seule date. Les personnes déjà convaincues peuvent revenir plus souvent. Aucun niveau de départ ne permet de calculer une progression."
+title_en = "Evening streams bring opinions closer together"
+subtitle_en = "A twelve-point gap between two groups of viewers."
+content_en = "One evening, a panel surveyed 400 regulars and 400 occasional visitors to a political channel. Among regulars, [hl]58% backed the reform promoted on air, compared with 46%[/hl] of occasional visitors.\n\nParticipants reported how often they had watched over the past month. The newsroom concludes that the stream [hl]won twelve points of support[/hl] for the reform in a month."
+sources_en = Array[String](["Public Screen panel, June wave, table by viewing frequency"])
+verdict_en = "False. Two groups were compared on one date. People who already agreed might return more often. There is no baseline from which to calculate a gain."

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="Article" format=3]
+
+[ext_resource type="Script" path="res://scripts/classes/Research/Article.gd" id="1_article"]
+[ext_resource type="Resource" path="res://scripts/resources/Research/Medias/l_immonde.tres" id="2_media"]
+
+[resource]
+script = ExtResource("1_article")
+id = &"c3_proximite"
+media = ExtResource("2_media")
+is_good_article = true
+evidence_id = &"lien_createur"
+title = "Une voix familière dans les écouteurs"
+subtitle = "Le sentiment de proximité avec un créateur d’actualité reste minoritaire."
+content = "Aux États-Unis en 2024, Pew a interrogé les adultes qui [hl]s’informent régulièrement auprès d’influenceurs[/hl]. Parmi eux, 31 % disent ressentir un lien personnel avec au moins l’un de ces créateurs.\n\nCette proximité peut être à sens unique. La question porte sur [hl]le ressenti du public[/hl]. Elle ne dit ni si le créateur connaît la personne ni si celle-ci a changé d’avis politique."
+sources = Array[String](["Pew Research Center, expérience des publics des influenceurs d’actualité, 18 novembre 2024", "pewresearch.org/journalism/2024/11/18/americans-experiences-with-social-media-news-influencers/"])
+verdict = "Fiable. Les 31 % concernent un sous-groupe. Le lien déclaré est distinct d’une relation réciproque ou d’un changement de vote."
+title_en = "A familiar voice in your headphones"
+subtitle_en = "Only a minority feel close to a news creator."
+content_en = "In 2024, Pew asked US adults who [hl]regularly get news from influencers[/hl] about their experience. Of that group, 31% said they felt a personal connection to at least one of those creators.\n\nThe closeness can be one-sided. The question concerns [hl]how the audience feels[/hl]. It does not tell us whether the creator knows the viewer or whether their politics changed."
+sources_en = Array[String](["Pew Research Center, Americans’ experiences with social media news influencers, 18 November 2024", "pewresearch.org/journalism/2024/11/18/americans-experiences-with-social-media-news-influencers/"])
+verdict_en = "Reliable. The 31% refers to a subgroup. A reported bond is distinct from a two-way relationship or a change in voting behaviour."

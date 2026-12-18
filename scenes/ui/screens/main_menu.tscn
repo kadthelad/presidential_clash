@@ -308,6 +308,27 @@ size_flags_horizontal = 0
 size_flags_vertical = 8
 text = "Mordus inc."
 
+[node name="LicenseButton" type="Button" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -31.0
+offset_right = -5.0
+offset_bottom = 0.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 0.8, 0.4, 1)
+theme_override_font_sizes/font_size = 16
+text = "MAIN_MENU_LICENSE"
+flat = true
+alignment = 2
+script = ExtResource("3_j84ir")
+hover_scale = Vector2(1.05, 1.05)
+
 [node name="HoverSound" type="AudioStreamPlayer" parent="." unique_id=1431751891]
 unique_name_in_owner = true
 stream = ExtResource("4_tc0aq")
@@ -323,3 +344,4 @@ bus = &"SFX"
 [connection signal="pressed" from="VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/CreditsButton" to="." method="_on_credits_button_pressed"]
 [connection signal="pressed" from="VBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="LicenseButton" to="." method="_on_license_button_pressed"]

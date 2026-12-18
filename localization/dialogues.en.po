@@ -4,1337 +4,3557 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 msgctxt "dialogue"
-msgid "Salut le chat ! Bienvenue sur le live, ce soir on a un duplex un peu spécial."
-msgstr "Hey chat! Welcome to the stream. We’ve got a special guest joining us remotely tonight."
+msgid "Léa, un dernier mot avant de rendre l’antenne à ton ficus ?"
+msgstr "Léa, any last words before we hand back to your ficus?"
 
 msgctxt "dialogue"
-msgid "Mon invitée, c'est Léa Fontaine, streameuse écolo, qui s'est lancée il y a quelques mois."
-msgstr "Meet Léa Fontaine, an environmental streamer who started a few months ago."
+msgid "Merci. Franchement, je pensais pas avoir autant de choses à apprendre ce soir."
+msgstr "Thanks. Honestly, I didn’t expect to learn this much tonight."
 
 msgctxt "dialogue"
-msgid "Coucou tout le monde ! Merci pour l'invitation, je suis trop contente d'être là !"
-msgstr "Hi everyone! Thanks for having me. I’m so happy to be here!"
+msgid "Je crois toujours que l’écologie, c’est l’avenir. Et pour les chiffres…"
+msgstr "I still think going green is the future. And as for the figures…"
 
 msgctxt "dialogue"
-msgid "Attends, il est où le bouton pour activer ma caméra... ah, c'est bon, vous me voyez ? Parfait !"
-msgstr "Hang on, where’s the camera button… Oh, there! Can you see me? Perfect!"
+msgid "Je te laisse mon crayon ?"
+msgstr "Want to borrow my pencil?"
 
 msgctxt "dialogue"
-msgid "Le thème de ce soir : la transition écologique. Est-ce que les promesses sont tenables ?"
-msgstr "Tonight we’re talking about the green transition. Can we deliver on the promises?"
+msgid "Oui, surtout le bout avec la gomme !"
+msgstr "Yes, especially the end with the eraser!"
 
 msgctxt "dialogue"
-msgid "On va découper ça en quatre parties. Et comme d'habitude ici, on vérifie tout ce qui se dit."
-msgstr "We’ll cover four topics. As always, we check every claim we hear."
+msgid "Merci Léa. Merci le chat d’avoir vérifié les faits avec nous. À bientôt pour le prochain débat !"
+msgstr "Thanks, Léa. Thanks for checking the facts with us, chat. See you at the next debate!"
 
 msgctxt "dialogue"
-msgid "Ça me va ! J'ai rien à cacher, moi. Je veux juste que tout le monde devienne écolo !"
-msgstr "Fine by me! I’ve got nothing to hide. I just want everyone to go green!"
+msgid "Je relève le défi ! J’ai lu ça quelque part…"
+msgstr "You’re on! I’ve read this somewhere…"
 
 msgctxt "dialogue"
-msgid "Première partie : l'écologie, est-ce que ça crée vraiment des emplois ?"
-msgstr "First up, does going green really create jobs?"
+msgid "Je t’en prie. Quelle page ?"
+msgstr "By all means. Which page?"
 
 msgctxt "dialogue"
-msgid "Évidemment ! C'est même mon sujet préféré."
-msgstr "Of course! That’s my favourite subject."
+msgid "Là, tout de suite, je n’ai pas le bon document."
+msgstr "Right this minute, I haven’t got the right document."
 
 msgctxt "dialogue"
-msgid "Regarde les chiffres : 200 000 emplois créés en dix ans grâce à la rénovation des logements !"
-msgstr "Look at the numbers! Renovating homes will create 200,000 jobs over ten years!"
+msgid "Alors je maintiens mes 50 lignes. Tu me rappelles quand tu as la preuve ?"
+msgstr "Then I stand by my 50 routes. Call me when you’ve got proof?"
 
 msgctxt "dialogue"
-msgid "C'est écrit dans un rapport de l'ADEME. Donc c'est acquis !"
-msgstr "It’s in an ADEME report. Those jobs are in the bag!"
+msgid "(Elle m’avait même donné le titre. Ça va me coûter cher.)"
+msgstr "(She even gave me the title. That’s going to hurt.)"
 
 msgctxt "dialogue"
-msgid "Un rapport de l'ADEME, 200 000 emplois, « acquis »... Voyons ce que je réponds."
-msgstr "An ADEME report, 200,000 jobs, “in the bag”… How do I answer that?"
+msgid "Défi relevé. Léa, tourne la page jusqu’à la rubrique transports."
+msgstr "Challenge accepted. Léa, turn to the transport section."
 
 msgctxt "dialogue"
-msgid "Il me reste peu de temps pour réagir !"
-msgstr "I’ve got to think fast!"
+msgid "J’y suis. Tu veux que je lise ?"
+msgstr "Got it. Want me to read it?"
+
+msgctxt "dialogue"
+msgid "Oui. Tout doucement, à partir de « ouverture de »…"
+msgstr "Yes. Nice and slowly, from “opening”…"
+
+msgctxt "dialogue"
+msgid "Ouverture de… 10 lignes de train de nuit ?"
+msgstr "Opening… 10 night train routes?"
+
+msgctxt "dialogue"
+msgid "Et juste après, la date. On est en 2027 ?"
+msgstr "And right after that, the date. Is it 2027?"
+
+msgctxt "dialogue"
+msgid "D’ici 2030. Oh là là, j’ai eu faux aux deux !"
+msgstr "By 2030. Oh dear, I got both wrong!"
+
+msgctxt "dialogue"
+msgid "Le chat, vous êtes témoins. C’est elle qui a lu."
+msgstr "Chat, you heard it. She read it herself."
+
+msgctxt "dialogue"
+msgid "Dix lignes d’ici 2030. Merci… La prochaine fois, je relis mon programme avant le direct."
+msgstr "Ten routes by 2030. Thanks… Next time I’ll read my plan again before I go live."
+
+msgctxt "dialogue"
+msgid "(Elle vient de me tendre le micro. Il me faut son programme, tout de suite.)"
+msgstr "(She just handed me the mic. I need her plan, right now.)"
+
+msgctxt "dialogue"
+msgid "Avec mon programme, on ouvre 50 nouvelles lignes de train de nuit d’ici 2027 !"
+msgstr "My plan opens 50 new night train routes by 2027!"
+
+msgctxt "dialogue"
+msgid "C’est ce que tu souhaites ou c’est écrit ?"
+msgstr "Is that a wish or is it in writing?"
+
+msgctxt "dialogue"
+msgid "C’est écrit. Et je défie qui que ce soit de me prouver le contraire !"
+msgstr "It’s in writing. And I dare anyone to prove me wrong!"
+
+msgctxt "dialogue"
+msgid "Dernière fiche. Demain, comment tu viens au studio ?"
+msgstr "Last card. How are you getting to the studio tomorrow?"
+
+msgctxt "dialogue"
+msgid "À vélo jusqu’à la gare, puis en train ! Oh, laisse-moi te parler des trains !"
+msgstr "Bike to the station, then a train! Oh, please let me talk about trains!"
+
+msgctxt "dialogue"
+msgid "On garde les gestes individuels, alors ?"
+msgstr "So we keep doing our bit?"
+
+msgctxt "dialogue"
+msgid "Oui ! Et on va aussi demander des comptes à l’État et aux entreprises."
+msgstr "Yes! And we’ll be asking government and businesses to do theirs too."
+
+msgctxt "dialogue"
+msgid "J’ai la preuve que tes 20 tonnes sont de trop."
+msgstr "I’ve got proof that 20 tonnes is too high."
+
+msgctxt "dialogue"
+msgid "Alors on est à combien par personne en France ?"
+msgstr "So how much is it per person in France?"
+
+msgctxt "dialogue"
+msgid "Tu vas voir, c’est écrit juste…"
+msgstr "You’ll see, it says right…"
+
+msgctxt "dialogue"
+msgid "Je veux bien te croire, mais il n’y a aucun chiffre par personne ici."
+msgstr "I’d love to believe you, but there’s no per-person figure here."
+
+msgctxt "dialogue"
+msgid "(Et moi qui avais déjà le doigt sur la ligne. Mauvais document.)"
+msgstr "(I even had my finger on the line. Wrong document.)"
+
+msgctxt "dialogue"
+msgid "Regarde la ligne « France » dans les chiffres officiels. On y compte même les importations."
+msgstr "Look at the row for France in the official figures. That includes imports."
+
+msgctxt "dialogue"
+msgid "Laisse-moi agrandir…"
+msgstr "Let me zoom in…"
+
+msgctxt "dialogue"
+msgid "Environ 9 tonnes de CO₂ par personne et par an. Comment on est passés à 20 ?"
+msgstr "About 9 tonnes of CO₂ per person per year. How did we get to 20?"
+
+msgctxt "dialogue"
+msgid "Plus du double ! J’ai dû confondre avec un autre pays."
+msgstr "More than double! I must’ve mixed us up with another country."
+
+msgctxt "dialogue"
+msgid "En revanche, pour l’objectif, tu peux garder tes 2 tonnes."
+msgstr "You can keep your 2 tonnes for the target, though."
+
+msgctxt "dialogue"
+msgid "Merci. De 9 à 2, ça fait déjà un sacré bout de chemin."
+msgstr "Thanks. From 9 to 2 is still quite a journey."
+
+msgctxt "dialogue"
+msgid "Deux tonnes, c’est bien l’objectif. Je valide tes chiffres."
+msgstr "Two tonnes is the target. Your figures check out."
+
+msgctxt "dialogue"
+msgid "Les deux ?"
+msgstr "Both figures?"
+
+msgctxt "dialogue"
+msgid "Oui, on passe de 20 à 2. C’est clair."
+msgstr "Yes, down from 20 to 2. Clear enough."
+
+msgctxt "dialogue"
+msgid "Alors là, tu me rassures. Moi, les 20, j’en étais plus très sûre."
+msgstr "Well, that’s a relief. I was getting pretty shaky on the 20."
+
+msgctxt "dialogue"
+msgid "(Je connaissais la cible. J’ai approuvé le point de départ dans la foulée.)"
+msgstr "(I knew the target. I waved the starting figure through along with it.)"
+
+msgctxt "dialogue"
+msgid "Vingt tonnes ! Demain, on interdit les voitures, les avions…"
+msgstr "Twenty tonnes! Tomorrow we ban cars, planes…"
+
+msgctxt "dialogue"
+msgid "Mais qui a parlé d’interdire…"
+msgstr "Who said anything about banning…"
+
+msgctxt "dialogue"
+msgid "Et la viande, tant qu’on y est !"
+msgstr "And meat while we’re at it!"
+
+msgctxt "dialogue"
+msgid "Tu t’emballes ! Je ne suis même pas certaine des 20 tonnes."
+msgstr "Slow down! I’m not even sure about the 20 tonnes."
+
+msgctxt "dialogue"
+msgid "(J’ai lancé l’alerte avant de vérifier si le chiffre tenait debout.)"
+msgstr "(I sounded the alarm before checking whether the figure held up.)"
+
+msgctxt "dialogue"
+msgid "Attends, pour la France, j’ai plutôt 9 tonnes en tête."
+msgstr "Hang on, I remember something closer to 9 tonnes for France."
+
+msgctxt "dialogue"
+msgid "Neuf ? Mais c’est même pas la moitié !"
+msgstr "Nine? That’s less than half!"
+
+msgctxt "dialogue"
+msgid "Tu ne serais pas passée d’un pays à l’autre en lisant le tableau ?"
+msgstr "Could you have skipped to another country while reading the table?"
+
+msgctxt "dialogue"
+msgid "J’ai recopié le chiffre tout seul sur ma fiche."
+msgstr "I copied just the number onto my card."
+
+msgctxt "dialogue"
+msgid "Maintenant que tu le dis, c’est bien possible."
+msgstr "Now you mention it, that’s entirely possible."
+
+msgctxt "dialogue"
+msgid "Avant de mesurer la marche, tu comptes quoi dans tes 20 tonnes ?"
+msgstr "Before we measure that gap, what goes into your 20 tonnes?"
+
+msgctxt "dialogue"
+msgid "L’empreinte moyenne d’une personne en France."
+msgstr "The average footprint per person in France."
+
+msgctxt "dialogue"
+msgid "Importations comprises ? Tu as la source sous les yeux ?"
+msgstr "Including imports? Have you got the source in front of you?"
+
+msgctxt "dialogue"
+msgid "Je… Oh, attends. J’ai peut-être pris la ligne d’un autre pays."
+msgstr "I… Oh, hang on. I might have read the row for another country."
+
+msgctxt "dialogue"
+msgid "Tu fais bien de demander. Il faut que je vérifie."
+msgstr "Good question. I need to check that."
+
+msgctxt "dialogue"
+msgid "(Deux tonnes à l’arrivée, d’accord. Mais vingt au départ ?)"
+msgstr "(Two tonnes at the finish line, sure. But twenty at the start?)"
+
+msgctxt "dialogue"
+msgid "Tiens, si on ramène ça à une seule personne, en France, on est autour de 20 tonnes de CO₂ par an."
+msgstr "Take one person in France. On average we’re looking at about 20 tonnes of CO₂ a year."
+
+msgctxt "dialogue"
+msgid "Et pour tenir les objectifs climatiques ?"
+msgstr "And to meet our climate targets?"
+
+msgctxt "dialogue"
+msgid "Il faudrait descendre à 2 tonnes. Tu vois la marche ?"
+msgstr "We’d have to get down to 2 tonnes. See how far we’ve got to go?"
+
+msgctxt "dialogue"
+msgid "Tiens, j’ai une étude qui dit tout le contraire."
+msgstr "Here, I’ve got a study that says the exact opposite."
+
+msgctxt "dialogue"
+msgid "Tu me montres où ils parlent des gestes individuels ?"
+msgstr "Can you show me where they talk about individual action?"
+
+msgctxt "dialogue"
+msgid "Ça doit être dans le résumé…"
+msgstr "It must be in the summary…"
+
+msgctxt "dialogue"
+msgid "Tu es sûr ? Ils étudient autre chose, là."
+msgstr "Are you sure? They’re studying something else entirely."
+
+msgctxt "dialogue"
+msgid "(J’ai ouvert la mauvaise étude et je l’ai annoncée en fanfare.)"
+msgstr "(I just gave the wrong study a grand introduction.)"
+
+msgctxt "dialogue"
+msgid "J’ai retrouvé « Faire sa part ? », l’étude de Carbone 4 de 2019. Regarde le premier scénario."
+msgstr "I’ve got Carbone 4’s 2019 study, “Doing Our Bit?”. Look at the first scenario."
+
+msgctxt "dialogue"
+msgid "Là où ils parlent des gestes qu’on peut raisonnablement faire ?"
+msgstr "The one about changes we can realistically make?"
+
+msgctxt "dialogue"
+msgid "Oui. De combien baisse notre empreinte ?"
+msgstr "Yes. How much does our footprint shrink?"
+
+msgctxt "dialogue"
+msgid "D’environ 25 %… Attends, il y a une deuxième barre à côté !"
+msgstr "By about 25%… Wait, there’s a second bar next to it!"
+
+msgctxt "dialogue"
+msgid "Même avec des efforts héroïques, on monte à 45 %. Tu les vois où, les 80 % ?"
+msgstr "Even with heroic efforts we get to 45%. Can you see 80% anywhere?"
+
+msgctxt "dialogue"
+msgid "Nulle part. J’ai dit une bêtise, désolée."
+msgstr "Nowhere. I got that wrong, sorry."
+
+msgctxt "dialogue"
+msgid "Pour le reste, il faut que l’État et les entreprises s’y mettent aussi."
+msgstr "For the rest, we need government and businesses to step up too."
+
+msgctxt "dialogue"
+msgid "Mais un quart, c’est énorme ! Le chat, on continue, hein ?"
+msgstr "But a quarter is huge! Chat, we’re still doing our bit, right?"
+
+msgctxt "dialogue"
+msgid "On gagne 80 % en éteignant la lumière ?"
+msgstr "We get 80% just for turning off the lights?"
+
+msgctxt "dialogue"
+msgid "Tu fais quoi, là ?"
+msgstr "What are you doing?"
+
+msgctxt "dialogue"
+msgid "Je coupe mon écran. Voilà, planète sauvée !"
+msgstr "Turning off my screen. There, planet saved!"
+
+msgctxt "dialogue"
+msgid "Ha, ha ! Et une fois que tu le rallumes, tu me dis ce que tu penses de l’étude ?"
+msgstr "Ha ha! When you turn it back on, will you tell me what you think of the study?"
+
+msgctxt "dialogue"
+msgid "(Le chat rigole. La question, elle, est toujours là.)"
+msgstr "(Chat’s laughing. The question’s still hanging there.)"
+
+msgctxt "dialogue"
+msgid "Carbone 4, c’est du sérieux. Je te les accorde, tes 80 %."
+msgstr "Carbone 4 know their stuff. I’ll give you the 80%."
+
+msgctxt "dialogue"
+msgid "Ah, tu l’as lue aussi ? Tu peux nous retrouver la page ?"
+msgstr "Oh, you’ve read it too? Can you find the page for us?"
+
+msgctxt "dialogue"
+msgid "Disons que je connais bien le nom du cabinet."
+msgstr "Let’s say I’m familiar with the firm’s name."
+
+msgctxt "dialogue"
+msgid "Parce que moi, d’un coup, j’ai un doute sur le chiffre…"
+msgstr "Because suddenly I’m having second thoughts about that number…"
+
+msgctxt "dialogue"
+msgid "(J’ai vérifié la signature en bas de la page. J’aurais dû lire le haut.)"
+msgstr "(I checked the signature at the bottom. Should’ve read the rest.)"
+
+msgctxt "dialogue"
+msgid "Attends, je reconnais l’étude. Tu te souviens de ce qu’il reste à faire après nos petits gestes ?"
+msgstr "Hang on, I know that study. Remember what’s left once we’ve done our bit?"
+
+msgctxt "dialogue"
+msgid "Eh bien… la toute petite part qui reste ?"
+msgstr "Well… the tiny bit that’s left?"
+
+msgctxt "dialogue"
+msgid "Justement, la plus grosse part dépend de l’État et des entreprises."
+msgstr "Actually, the biggest part depends on government and businesses."
+
+msgctxt "dialogue"
+msgid "Ah bon ? J’ai retenu le truc à l’envers ?"
+msgstr "Really? Have I got it backwards?"
+
+msgctxt "dialogue"
+msgid "Je vais la relire ce soir. Promis."
+msgstr "I’ll read it again tonight. Promise."
+
+msgctxt "dialogue"
+msgid "(J’ai déjà vu passer cette étude. Où est-ce qu’elle a trouvé ces 80 % ?)"
+msgstr "(I’ve seen that study before. Where did she get 80%?)"
+
+msgctxt "dialogue"
+msgid "Tu sais ce qui me donne envie de continuer, même quand j’ai la flemme ?"
+msgstr "Know what keeps me going even on a lazy day?"
+
+msgctxt "dialogue"
+msgid "Je t’écoute, ça pourrait me servir."
+msgstr "Go on, I could use a tip."
+
+msgctxt "dialogue"
+msgid "Si chacun fait ses petits gestes, on règle 80 % du problème. C’est Carbone 4 qui le dit !"
+msgstr "If we all do our bit, we solve 80% of the problem. That’s from Carbone 4!"
+
+msgctxt "dialogue"
+msgid "Et tes trois voyages en avion cette année, on en parle ?"
+msgstr "Shall we talk about your three flights this year?"
+
+msgctxt "dialogue"
+msgid "Pardon ? Qu’est-ce que…"
+msgstr "Sorry? What’s that got to…"
+
+msgctxt "dialogue"
+msgid "Bravo, la streameuse écolo !"
+msgstr "Some green streamer you are!"
+
+msgctxt "dialogue"
+msgid "C’était pour un festival du climat ! Et ça n’a rien à voir !"
+msgstr "It was for a climate festival! And what’s that got to do with anything?"
+
+msgctxt "dialogue"
+msgid "(Super. Deux attaques personnelles au compteur et toujours aucun argument.)"
+msgstr "(Brilliant. Two personal attacks and still no argument.)"
+
+msgctxt "dialogue"
+msgid "Alors déjà, c’est une petite citadine."
+msgstr "First of all, it’s a little city car."
+
+msgctxt "dialogue"
+msgid "D’accord, c’était juste…"
+msgstr "Okay, I was just…"
+
+msgctxt "dialogue"
+msgid "Et d’occasion ! Je fais du covoiturage dès que je peux. Pour le trajet de ce soir…"
+msgstr "And it’s second-hand! I carpool whenever I can. As for tonight’s trip…"
+
+msgctxt "dialogue"
+msgid "Ça fait deux minutes qu’on parle de ta voiture. Je te demandais pas tout ça !"
+msgstr "We’ve spent two minutes on your car. I wasn’t asking for your life story!"
+
+msgctxt "dialogue"
+msgid "(Et voilà, j’ai transformé un débat sur le climat en contrôle technique.)"
+msgstr "(Great. I’ve turned a climate debate into a vehicle inspection.)"
+
+msgctxt "dialogue"
+msgid "Le chat, je vous dévoile en exclusivité ce qui manque à mon énorme 4x4."
+msgstr "Chat, here’s an exclusive. There’s one thing missing from my giant SUV."
+
+msgctxt "dialogue"
+msgid "Des freins ?"
+msgstr "Brakes?"
+
+msgctxt "dialogue"
+msgid "Quelqu’un qui a le permis. Moi, je l’ai même pas !"
+msgstr "A driver with a licence. I haven’t even got one!"
+
+msgctxt "dialogue"
+msgid "Ah, mince ! J’avais déjà la couleur en tête !"
+msgstr "Oh no! I’d even picked out the colour!"
+
+msgctxt "dialogue"
+msgid "Bon, je range ma boule de cristal. On reprend ?"
+msgstr "Right, I’ll put the crystal ball away. Where were we?"
+
+msgctxt "dialogue"
+msgid "Tu veux aussi mon numéro de plaque ?"
+msgstr "Would you like my licence plate number too?"
+
+msgctxt "dialogue"
+msgid "Oh, ça va, je te taquine !"
+msgstr "Oh, come on, I’m teasing!"
+
+msgctxt "dialogue"
+msgid "Je sais. Mais si on passe le direct à inspecter mon garage…"
+msgstr "I know. But if we spend the whole stream going through my garage…"
+
+msgctxt "dialogue"
+msgid "On ne parle plus du tout de politique climatique."
+msgstr "We won’t get round to climate policy."
+
+msgctxt "dialogue"
+msgid "Tu vois, on est d’accord. On y revient ?"
+msgstr "See, we agree. Shall we get back to it?"
+
+msgctxt "dialogue"
+msgid "(Je viens de me faire doubler par ma propre voiture dans ce débat. Vite…)"
+msgstr "(My own car just overtook me in this debate. Think fast…)"
+
+msgctxt "dialogue"
+msgid "Et toi, pour venir au studio, t’as pris ta voiture ?"
+msgstr "How about you? Did you drive to the studio?"
+
+msgctxt "dialogue"
+msgid "Attends, dis rien. Avec ta tête, je parie que tu roules en SUV !"
+msgstr "Wait, let me guess. You look like you drive an SUV!"
+
+msgctxt "dialogue"
+msgid "Si je veux agir à mon échelle, par où je commence ? Ou c’est à l’État et aux entreprises de bouger ?"
+msgstr "What can I do myself? Or is it up to the government and businesses to act?"
+
+msgctxt "dialogue"
+msgid "Les deux ! Mais à nous de commencer. Moi, côté petits gestes, j’ai tout bon."
+msgstr "Both! But we should go first. I’ve got all the little things down to a fine art."
+
+msgctxt "dialogue"
+msgid "Tu peux reposer ta mini-éolienne. On a fait le tour des chiffres."
+msgstr "You can put that little turbine down now. We’ve gone through the figures."
+
+msgctxt "dialogue"
+msgid "Elle va rester là, tiens. Ça me rappellera de les vérifier."
+msgstr "Actually, I’ll leave it here. It’ll remind me to check them."
+
+msgctxt "dialogue"
+msgid "J’ouvre le texte. On va lire ensemble ce qui est obligatoire."
+msgstr "I’m opening the text. Let’s read the requirements together."
+
+msgctxt "dialogue"
+msgid "Je cherche le mot « pales » sur ta page."
+msgstr "I’m searching your page for “blades”."
+
+msgctxt "dialogue"
+msgid "Et si tu essaies « démantèlement » ?"
+msgstr "Try “dismantling”?"
+
+msgctxt "dialogue"
+msgid "Zéro résultat. Tu m’as envoyé quoi, exactement ?"
+msgstr "No matches. What exactly did you send me?"
+
+msgctxt "dialogue"
+msgid "(J’ai besoin de l’arrêté sur le recyclage. Celui-là ne m’aide pas.)"
+msgstr "(I need the order on recycling. This one’s no help.)"
+
+msgctxt "dialogue"
+msgid "Léa, garde ta fiche à l’écran. J’ai retrouvé l’arrêté de 2020."
+msgstr "Léa, keep that card on screen. I’ve found the 2020 order."
+
+msgctxt "dialogue"
+msgid "Je prends mon crayon. Tu me dictes ?"
+msgstr "Pencil ready. Can you read it out?"
+
+msgctxt "dialogue"
+msgid "Il faut recycler ou réutiliser au moins 90 % de la masse de l’éolienne démantelée."
+msgstr "At least 90% of a dismantled turbine’s mass must be recycled or reused."
+
+msgctxt "dialogue"
+msgid "De la masse… Alors on peut atteindre le seuil sans tout recycler dans chaque pièce ?"
+msgstr "Of its mass… So you can meet that target without recycling every bit of every part?"
+
+msgctxt "dialogue"
+msgid "Voilà. Pour les pales, on passe de 35 % à 45 % à partir de 2025."
+msgstr "Exactly. For blades, the target goes from 35% to 45% starting in 2025."
+
+msgctxt "dialogue"
+msgid "J’avais mis « 100 % » au feutre indélébile."
+msgstr "I wrote “100%” in permanent marker."
+
+msgctxt "dialogue"
+msgid "Retourne la fiche. On vient de lui trouver une deuxième vie."
+msgstr "Turn the card over. We just found a way to reuse it."
+
+msgctxt "dialogue"
+msgid "Si on recycle tout, tu crois qu’on peut en faire un ventilateur pour mon studio ?"
+msgstr "If we recycle it all, could they turn it into a fan for my studio?"
+
+msgctxt "dialogue"
+msgid "Tu vas t’envoler avec ta chaise !"
+msgstr "You and your chair would take off!"
+
+msgctxt "dialogue"
+msgid "Au moins, ça ferait des vues."
+msgstr "At least we’d get some views."
+
+msgctxt "dialogue"
+msgid "Dis donc, tu as esquivé ma question. Je peux garder le chiffre ou pas ?"
+msgstr "Hang on, you dodged my question. Do I keep that figure or not?"
+
+msgctxt "dialogue"
+msgid "(J’ai fait rire Léa et laissé le chat dans le doute.)"
+msgstr "(I made Léa laugh and left chat none the wiser.)"
+
+msgctxt "dialogue"
+msgid "Je confirme, c’est un règlement européen. Toute la machine doit être recyclée."
+msgstr "I can confirm it’s an EU regulation. The entire machine has to be recycled."
+
+msgctxt "dialogue"
+msgid "Génial ! Donne-moi le numéro, je vais le mettre dans ma description."
+msgstr "Great! Give me the number and I’ll put it in my description."
+
+msgctxt "dialogue"
+msgid "Le numéro ? Là, tout de suite ?"
+msgstr "The number? Right this second?"
+
+msgctxt "dialogue"
+msgid "Oui, quelqu’un dans le chat veut le lire avec nous."
+msgstr "Yes, someone in chat wants to read it with us."
+
+msgctxt "dialogue"
+msgid "(Je viens d’inventer une référence. Et maintenant, elle va la publier !)"
+msgstr "(I just made up a reference. Now she’s going to publish it!)"
+
+msgctxt "dialogue"
+msgid "Même les pales en matériaux composites ? Il est drôlement optimiste, ton « 100 % » !"
+msgstr "Even the composite blades? That’s a very optimistic “100%”!"
+
+msgctxt "dialogue"
+msgid "Tu n’as pas le droit de te moquer de mes fiches !"
+msgstr "Hey, no making fun of my notes!"
+
+msgctxt "dialogue"
+msgid "Sérieusement, comment tu sépares toutes ces matières ?"
+msgstr "Seriously, how do you separate all those materials?"
+
+msgctxt "dialogue"
+msgid "C’est vrai que l’article expliquait surtout comment récupérer le métal."
+msgstr "Come to think of it, the article was mostly about recovering metal."
+
+msgctxt "dialogue"
+msgid "Je veux bien mettre un point d’interrogation à côté du chiffre."
+msgstr "All right, I’ll put a question mark next to that figure."
+
+msgctxt "dialogue"
+msgid "Tu te souviens du titre de la loi ? Je voudrais lire le passage sur les pales."
+msgstr "Do you remember the name of the law? I’d like to read the part about blades."
+
+msgctxt "dialogue"
+msgid "Je peux te réciter le titre de l’article que j’ai lu."
+msgstr "I can quote the headline I read."
+
+msgctxt "dialogue"
+msgid "Et le texte qui oblige les entreprises à le faire ?"
+msgstr "And the rule that makes companies do it?"
+
+msgctxt "dialogue"
+msgid "Là, de mémoire, je sèche."
+msgstr "I can’t recall that off the top of my head."
+
+msgctxt "dialogue"
+msgid "Je vais chercher la référence exacte. Garde-moi la question sous le coude."
+msgstr "I’ll dig up the exact reference. Save that question for me."
+
+msgctxt "dialogue"
+msgid "(Elle a même prévu la question des pales. Voyons si son texte tient le coup.)"
+msgstr "(She even anticipated the blade question. Let’s see if her claim holds up.)"
+
+msgctxt "dialogue"
+msgid "Le chat me demande ce qu’on fait de ma petite hélice quand elle casse."
+msgstr "Chat wants to know what happens to my little propeller when it breaks."
+
+msgctxt "dialogue"
+msgid "La tienne, je sais pas. Mais une vraie pale, ça ne rentre pas dans le bac jaune."
+msgstr "No idea about yours. A real blade won’t fit in the recycling bin."
+
+msgctxt "dialogue"
+msgid "Justement ! Une loi oblige à recycler 100 % de l’éolienne, jusqu’au bout des pales."
+msgstr "Exactly! The law requires 100% of a turbine to be recycled, right down to the blade tips."
+
+msgctxt "dialogue"
+msgid "Je vais trancher avec ce document. Tu vois le total en bas ?"
+msgstr "This document should settle it. See the total at the bottom?"
+
+msgctxt "dialogue"
+msgid "Je vois des chiffres. Où est la production d’électricité ?"
+msgstr "I see numbers. Where’s the electricity output?"
+
+msgctxt "dialogue"
+msgid "Elle devrait être juste à côté du…"
+msgstr "It should be right next to the…"
+
+msgctxt "dialogue"
+msgid "On regarde bien la même page, toi et moi ?"
+msgstr "Are we looking at the same page?"
+
+msgctxt "dialogue"
+msgid "(Il me faut le bilan du réseau électrique. Là, je perds le fil.)"
+msgstr "(I need the grid report. I’m losing the thread here.)"
+
+msgctxt "dialogue"
+msgid "Stop ! J’ai le bilan 2023 de RTE, le gestionnaire du réseau électrique."
+msgstr "Hold it! I’ve got the 2023 report from RTE, the grid operator."
+
+msgctxt "dialogue"
+msgid "Montre-moi le morceau du graphique qui correspond au vent."
+msgstr "Show me the slice for wind."
+
+msgctxt "dialogue"
+msgid "Là. L’éolien produit environ 10 % du total. La plus grosse part, c’est le nucléaire."
+msgstr "There. Wind accounts for about 10% of output. Nuclear has the biggest share."
+
+msgctxt "dialogue"
+msgid "Mais alors, le tiers que j’ai vu sur mon graphique…"
+msgstr "Then what was that third I saw on my chart…?"
+
+msgctxt "dialogue"
+msgid "Additionne toutes les énergies renouvelables. Même ensemble, elles restent un peu en dessous du tiers."
+msgstr "Add up all the renewables. Even together, they fall a little short of a third."
+
+msgctxt "dialogue"
+msgid "Oh, la honte. J’ai donné tout le mérite à ma petite hélice !"
+msgstr "Oh, that’s embarrassing. I gave my little propeller all the credit!"
+
+msgctxt "dialogue"
+msgid "Bon, 10 %, c’est déjà bien. Et ça augmente !"
+msgstr "Still, 10% is pretty good. And it’s growing!"
+
+msgctxt "dialogue"
+msgid "Pas du tout, Léa. L’éolien fournit déjà plus de la moitié de notre électricité."
+msgstr "You’re way off, Léa. Wind already supplies over half our electricity."
+
+msgctxt "dialogue"
+msgid "Plus de la moitié ? Et tu fais rentrer le nucléaire où ?"
+msgstr "Over half? Where does nuclear fit in?"
+
+msgctxt "dialogue"
+msgid "Attends, de combien j’ai dit qu’on partait ?"
+msgstr "Hang on, what figure did I start with?"
+
+msgctxt "dialogue"
+msgid "Tu viens de battre mon record. Tu as le graphique pour le prouver ?"
+msgstr "You just beat my record. Got a chart to back that up?"
+
+msgctxt "dialogue"
+msgid "(J’ai sorti un chiffre encore plus gros. Il faut que je reprenne ça.)"
+msgstr "(I came up with an even bigger number. Let me try again.)"
+
+msgctxt "dialogue"
+msgid "Un tiers grâce au vent ! Enfin une bonne nouvelle que je peux annoncer au chat !"
+msgstr "A third from wind! Finally some good news for chat!"
+
+msgctxt "dialogue"
+msgid "Je savais que ça te ferait plaisir !"
+msgstr "I knew you’d be happy!"
+
+msgctxt "dialogue"
+msgid "Ça mérite même un extrait, tiens."
+msgstr "That deserves a clip of its own."
+
+msgctxt "dialogue"
+msgid "Euh… avant de le publier, tu veux pas vérifier ? Tu me fais douter, là."
+msgstr "Um… before you post it, shouldn’t we check? Now I’m getting nervous."
+
+msgctxt "dialogue"
+msgid "(J’étais déjà en train de choisir le titre. On se calme.)"
+msgstr "(I was already picking a title. Slow down.)"
+
+msgctxt "dialogue"
+msgid "Tu peux me montrer d’où vient ce tiers ? J’aimerais bien voir la part du nucléaire à côté."
+msgstr "Can you show me where that third comes from? I’d like to see nuclear’s share next to it."
+
+msgctxt "dialogue"
+msgid "C’était un graphique avec plein de couleurs. Je dois l’avoir dans mes favoris."
+msgstr "It was a colourful chart. I must have it bookmarked."
+
+msgctxt "dialogue"
+msgid "Le nucléaire fournit l’essentiel de notre électricité. J’aimerais voir comment tu répartis le reste."
+msgstr "Nuclear supplies most of our electricity. I want to see how you split up the rest."
+
+msgctxt "dialogue"
+msgid "J’ai enregistré l’image sans le lien. C’est malin…"
+msgstr "I saved the image without the link. Clever me…"
+
+msgctxt "dialogue"
+msgid "Je te retrouve l’original avant qu’on le mette à l’écran, d’accord ?"
+msgstr "I’ll find the original before we put it on screen, okay?"
+
+msgctxt "dialogue"
+msgid "(J’ai déjà vu un graphique avec cette proportion. Quelle couleur correspondait au vent ?)"
+msgstr "(I’ve seen a chart with that share before. Which colour was wind?)"
+
+msgctxt "dialogue"
+msgid "En France, le vent fournit déjà un tiers de notre électricité."
+msgstr "Wind already supplies a third of our electricity in France."
+
+msgctxt "dialogue"
+msgid "Une prise sur trois ? Tu mesures ce que tu viens de dire ?"
+msgstr "One socket in three? Do you realise what you just said?"
+
+msgctxt "dialogue"
+msgid "Oui, un tiers ! C’est pour ça que j’en parle autant."
+msgstr "Yes, a third! That’s why I keep talking about it."
+
+msgctxt "dialogue"
+msgid "Puisqu’on parle d’éoliennes, le chat veut savoir pourquoi tu en as une sur ton bureau."
+msgstr "Speaking of wind turbines, chat wants to know why there’s one on your desk."
+
+msgctxt "dialogue"
+msgid "Parce que je les adore ! Regarde, quand je souffle, elle tourne pour de vrai."
+msgstr "Because I love them! Look, when I blow on it, it actually spins."
+
+msgctxt "dialogue"
+msgid "Si quelqu’un veut changer de métier, il lui faut aussi une formation."
+msgstr "Anyone switching careers will need training too."
+
+msgctxt "dialogue"
+msgid "Et de quoi vivre pendant qu’il se forme. Ça, je le rajoute en gros."
+msgstr "And enough to live on while they train. That’s going on the card in big letters."
+
+msgctxt "dialogue"
+msgid "Envoie-moi un lien pour chaque offre. On les ouvrira une par une."
+msgstr "Send me a link to every vacancy. We’ll open them one by one."
+
+msgctxt "dialogue"
+msgid "Les milliers d’annonces ? Maintenant ?"
+msgstr "All those thousands of listings? Right now?"
+
+msgctxt "dialogue"
+msgid "C’est le prix de la rigueur."
+msgstr "That’s the price of being thorough."
+
+msgctxt "dialogue"
+msgid "Tu sais qu’on peut filtrer par région sur un site d’emploi ? On aurait déjà fini."
+msgstr "You know you can filter by region on a jobs site? We’d be done by now."
+
+msgctxt "dialogue"
+msgid "(À ce rythme, son cousin aura pris sa retraite avant mon verdict.)"
+msgstr "(At this rate her cousin will retire before I finish checking.)"
+
+msgctxt "dialogue"
+msgid "Moi aussi, je peux publier une offre. Ça ne prouve rien du tout."
+msgstr "I can post a job ad too. That proves absolutely nothing."
+
+msgctxt "dialogue"
+msgid "Tu crois qu’elles sont fausses ?"
+msgstr "Do you think they’re fake?"
+
+msgctxt "dialogue"
+msgid "Disons que je pourrais en inventer une."
+msgstr "I’m saying I could make one up."
+
+msgctxt "dialogue"
+msgid "Alors vérifie les entreprises. Mon cousin a déjà des entretiens !"
+msgstr "Then check the companies. My cousin already has interviews lined up!"
+
+msgctxt "dialogue"
+msgid "(J’ai imaginé une fraude et je lui demande de se défendre contre ça…)"
+msgstr "(I dreamed up a scam and now I’m asking her to defend herself against it…)"
+
+msgctxt "dialogue"
+msgid "Cette fois, tes annonces, je les ai vues aussi. Le secteur recrute bien partout en France."
+msgstr "I’ve seen those listings too. The industry really is hiring across France."
+
+msgctxt "dialogue"
+msgid "C’est tout ? Tu ne me demandes pas de sortir mon classeur ?"
+msgstr "That’s it? You don’t want me to get my binder out?"
+
+msgctxt "dialogue"
+msgid "On peut être d’accord. C’est même autorisé en direct."
+msgstr "We’re allowed to agree. Even on air."
+
+msgctxt "dialogue"
+msgid "Attends, je savoure. Mon premier point sans rature !"
+msgstr "Hang on, let me enjoy this. My first point with no crossings-out!"
+
+msgctxt "dialogue"
+msgid "Et bonne chance à ton cousin pour l’entretien."
+msgstr "And good luck to your cousin with the interview."
+
+msgctxt "dialogue"
+msgid "(Si je la contredis, il va me falloir une meilleure raison que « c’est un débat ».)"
+msgstr "(If I push back, I’ll need a better reason than “we’re debating”.)"
+
+msgctxt "dialogue"
+msgid "Tu veux du concret ? Mon cousin cherche un poste dans l’éolien. Il m’envoie les annonces."
+msgstr "Want something concrete? My cousin’s looking for work in wind power. He sends me the listings."
+
+msgctxt "dialogue"
+msgid "Il est prêt à déménager ?"
+msgstr "Would he move for a job?"
+
+msgctxt "dialogue"
+msgid "Il a le choix ! Les entreprises recrutent dans toutes les régions de France."
+msgstr "He’s got his pick! Companies are hiring in every region of France."
+
+msgctxt "dialogue"
+msgid "Regarde la page que je viens d’ouvrir. Le chiffre devrait être ici."
+msgstr "Look at the page I just opened. The number should be right here."
+
+msgctxt "dialogue"
+msgid "Je veux bien chercher avec toi. Tu es à quelle ligne ?"
+msgstr "I’ll help you look. Which line are you on?"
+
+msgctxt "dialogue"
+msgid "Celle où l’ADEME parle des chantiers… Une seconde."
+msgstr "The one where ADEME talks about renovation work… One second."
+
+msgctxt "dialogue"
+msgid "Tu es sûr que tu m’as envoyé le bon document ?"
+msgstr "Are you sure you sent me the right document?"
+
+msgctxt "dialogue"
+msgid "(J’ai dégainé trop vite. Où est passé le rapport sur les logements ?)"
+msgstr "(Too quick on the draw. Where’s that housing report?)"
+
+msgctxt "dialogue"
+msgid "Attends, je partage le rapport de l’ADEME. Tu reconnais le passage ?"
+msgstr "Hang on, I’m sharing the ADEME report. Recognise this bit?"
+
+msgctxt "dialogue"
+msgid "Oui ! Là, les 200 000 emplois sur dix ans. Tu vois ?"
+msgstr "Yes! Right there, 200,000 jobs over ten years. See?"
+
+msgctxt "dialogue"
+msgid "Je vois. Maintenant, remonte d’une ligne avec moi."
+msgstr "I do. Now go up one line with me."
+
+msgctxt "dialogue"
+msgid "Ah… Il faudrait d’abord investir tout ça dans la rénovation ?"
+msgstr "Oh… We’d have to invest all that in renovations first?"
+
+msgctxt "dialogue"
+msgid "Et le gros budget public prévu dans ce scénario n’a jamais été voté."
+msgstr "And the big public spending package in that scenario was never approved."
+
+msgctxt "dialogue"
+msgid "J’ai réussi à mettre deux traits sous le chiffre et zéro sous la condition."
+msgstr "I managed to underline the figure twice and the condition zero times."
+
+msgctxt "dialogue"
+msgid "Je retire « acquis ». Ça reste possible, mais il va falloir le financer."
+msgstr "I take back “done deal”. It could happen, but someone has to fund it."
+
+msgctxt "dialogue"
+msgid "Deux cent mille emplois ! Et tu te présentes dans quelle circonscription, Léa ?"
+msgstr "Two hundred thousand jobs! Which seat are you running for, Léa?"
+
+msgctxt "dialogue"
+msgid "Pardon ? J’essaie de te parler des gens qui cherchent du travail."
+msgstr "Excuse me? I’m trying to talk about people looking for work."
+
+msgctxt "dialogue"
+msgid "Avoue que ça ferait une belle affiche de campagne."
+msgstr "You have to admit it’d look great on a campaign poster."
+
+msgctxt "dialogue"
+msgid "Et ton affiche, elle m’explique où je me suis trompée ?"
+msgstr "Does that poster of yours tell me where I went wrong?"
+
+msgctxt "dialogue"
+msgid "(Le chat rigole. Léa attend toujours une réponse.)"
+msgstr "(Chat’s laughing. Léa’s still waiting for an answer.)"
+
+msgctxt "dialogue"
+msgid "Ça vient de l’ADEME ? Alors je mets « vérifié » et on avance."
+msgstr "It’s from ADEME? I’ll mark it as verified and move on."
+
+msgctxt "dialogue"
+msgid "Attends, c’est mon résumé que tu viens de vérifier, là ?"
+msgstr "Wait, did you just fact-check my summary?"
+
+msgctxt "dialogue"
+msgid "Je fais confiance à l’agence."
+msgstr "I trust the agency."
+
+msgctxt "dialogue"
+msgid "Moi aussi. Par contre, j’ai recopié ça à deux heures du matin…"
+msgstr "So do I. But I copied that down at two in the morning…"
+
+msgctxt "dialogue"
+msgid "(Je viens de donner le feu vert à une fiche que je n’ai même pas lue.)"
+msgstr "(I just signed off on a card I haven’t even read.)"
+
+msgctxt "dialogue"
+msgid "Le chat se voit déjà en bleu de travail. Qui sort le chéquier pour les 200 000 emplois ?"
+msgstr "Chat’s already trying on overalls. Who’s writing the cheque for those 200,000 jobs?"
+
+msgctxt "dialogue"
+msgid "Les gens peuvent toucher des aides pour rénover."
+msgstr "Homeowners can get grants to renovate."
+
+msgctxt "dialogue"
+msgid "D’accord, et les aides, on les paie avec quoi ?"
+msgstr "Sure, and where does the grant money come from?"
+
+msgctxt "dialogue"
+msgid "Bon, il faudrait y consacrer un sacré budget public."
+msgstr "Okay, we’d have to put a pretty hefty chunk of public money into it."
+
+msgctxt "dialogue"
+msgid "Mais si tu voyais ma facture de chauffage, tu comprendrais pourquoi j’y tiens !"
+msgstr "But if you saw my heating bill, you’d know why I care so much!"
+
+msgctxt "dialogue"
+msgid "Imagine que je cherche du boulot. Tu me dis que je peux compter sur ces chantiers ?"
+msgstr "Say I’m looking for work. Can I count on those projects going ahead?"
+
+msgctxt "dialogue"
+msgid "Si les propriétaires lancent les travaux, oui."
+msgstr "If the owners go ahead with the work, yes."
+
+msgctxt "dialogue"
+msgid "Ah ! Il vient de sortir tout seul, le « si ». Tu en as d’autres sur ta fiche ?"
+msgstr "Aha! That little “if” just slipped out. Any more on that card?"
+
+msgctxt "dialogue"
+msgid "J’ai noté le résultat, mais pas les conditions du scénario."
+msgstr "I wrote down the outcome and left out the assumptions."
+
+msgctxt "dialogue"
+msgid "Je vais les retrouver avant de conseiller à quelqu’un de changer de métier."
+msgstr "I’ll look them up before I tell anyone to switch careers."
+
+msgctxt "dialogue"
+msgid "(Elle a souligné le nombre deux fois. Il y avait quoi, juste avant ?)"
+msgstr "(She underlined the number twice. What came just before it?)"
+
+msgctxt "dialogue"
+msgid "Rien qu’en rénovant les logements, on va créer 200 000 emplois en dix ans."
+msgstr "Just fixing up homes is going to create 200,000 jobs in ten years."
+
+msgctxt "dialogue"
+msgid "Tu dis ça comme si les contrats étaient déjà prêts à signer."
+msgstr "You make it sound like the contracts are ready to sign."
+
+msgctxt "dialogue"
+msgid "Mais oui, c’est acquis ! J’ai pris le chiffre dans un rapport de l’ADEME."
+msgstr "Well, it’s a done deal! I got the figure from a report by ADEME, the French environment agency."
+
+msgctxt "dialogue"
+msgid "On commence par la fiche verte. Quand tu parles d’emplois, tu penses à quel métier ?"
+msgstr "Let’s start with the green card. When you say jobs, what kind of work do you mean?"
+
+msgctxt "dialogue"
+msgid "Tiens, chez moi, l’hiver, tu sens le vent à travers la fenêtre fermée."
+msgstr "Well, at my place in winter you can feel the wind through a closed window."
+
+msgctxt "dialogue"
+msgid "Les gens qui savent isoler un appartement, moi, je les attends de pied ferme !"
+msgstr "I’d roll out the red carpet for anyone who could insulate my flat!"
+
+msgctxt "dialogue"
+msgid "Le chat, si vous voyez une plante verte à la place de mon invitée, c’est normal."
+msgstr "Chat, if you see a houseplant where my guest should be, don’t panic."
+
+msgctxt "dialogue"
+msgid "Vous m’entendez ? Oh non, je vous montre mon ficus depuis combien de temps ?"
+msgstr "Can you hear me? Oh no, how long have you been looking at my ficus?"
+
+msgctxt "dialogue"
+msgid "Assez pour qu’il ait déjà trois demandes d’interview."
+msgstr "Long enough for it to get three interview requests."
+
+msgctxt "dialogue"
+msgid "Bonsoir ! Moi c’est Léa Fontaine. Ça fait quelques mois que je parle d’écologie en live."
+msgstr "Hi! I’m Léa Fontaine. I’ve been streaming about the environment for a few months."
+
+msgctxt "dialogue"
+msgid "Et ce soir, en duplex, on teste tes promesses pour la transition écologique. Tu as tes notes ?"
+msgstr "Tonight we’re putting your green promises to the test over video. Got your notes?"
+
+msgctxt "dialogue"
+msgid "Quatre sujets, quatre fiches de couleur. Et j’ai même souligné les chiffres !"
+msgstr "Four topics, four colour-coded cards. I even underlined the numbers!"
+
+msgctxt "dialogue"
+msgid "Parfait. Moi, j’ai pris un crayon. Ça s’efface."
+msgstr "Great. I brought a pencil. It comes with an eraser."
 
 msgctxt "dialogue"
 msgid "Demander les conditions"
 msgstr "Ask about conditions"
 
 msgctxt "dialogue"
-msgid "« Acquis », vraiment ? Un rapport chiffre rarement une certitude. À quelles conditions ces 200 000 emplois sont-ils possibles ?"
-msgstr "In the bag? Reports rarely deal in certainties. What would it take to create those 200,000 jobs?"
-
-msgctxt "dialogue"
-msgid "Hum... Des conditions ? Je ne les ai pas en tête. Je regarderai ça de plus près, promis."
-msgstr "Um… Conditions? I can’t remember offhand. I’ll look into it, I promise."
-
-msgctxt "dialogue"
 msgid "Demander qui va payer"
 msgstr "Ask who’s paying"
-
-msgctxt "dialogue"
-msgid "Des promesses à 200 000 emplois, on nous en fait depuis dix ans. Ce soir, je veux savoir qui paie pour que ça arrive pour de vrai !"
-msgstr "We’ve heard that promise of 200,000 jobs for a decade. Tonight I want to know who’s paying to make it happen!"
-
-msgctxt "dialogue"
-msgid "Bonne question ! Il faudra un gros budget public, c'est vrai... Mais ça vaut le coup, non ?"
-msgstr "Good question! We’ll need a big public budget, true… But it’s worth it, right?"
 
 msgctxt "dialogue"
 msgid "Faire confiance à l'ADEME"
 msgstr "Trust ADEME"
 
 msgctxt "dialogue"
-msgid "L'ADEME est une agence publique, donc son chiffre est forcément fiable. On peut passer à la suite."
-msgstr "ADEME is a government agency. Their figure must be reliable. Let’s move on."
-
-msgctxt "dialogue"
-msgid "Ah... Tu me crois sur parole ? C'est gentil, mais moi, j'ai peut-être mal lu le rapport !"
-msgstr "Oh… You’re taking my word for it? That’s nice, but I might have misread the report!"
-
-msgctxt "dialogue"
-msgid "(Ici, on vérifie tout : je ne peux pas accepter un chiffre juste parce que la source est sérieuse.)"
-msgstr "(We check everything here. Even a reputable source can be misquoted.)"
-
-msgctxt "dialogue"
 msgid "Se moquer de ses promesses"
 msgstr "Mock her promises"
-
-msgctxt "dialogue"
-msgid "Encore une promesse de politicienne ! Léa, tu devrais te présenter aux élections !"
-msgstr "Another politician’s promise! Léa, you should run for office!"
-
-msgctxt "dialogue"
-msgid "Hé ! Je ne fais pas de politique, moi, je donne des chiffres ! Réponds sur le fond, s'il te plaît."
-msgstr "Hey! I’m giving you numbers here. Leave politics out of it and answer the point, please."
-
-msgctxt "dialogue"
-msgid "(Une moquerie n'est pas un argument.)"
-msgstr "(Mockery won’t make my case.)"
 
 msgctxt "dialogue"
 msgid "Présenter une preuve"
 msgstr "Present evidence"
 
 msgctxt "dialogue"
-msgid "J'ai le rapport de l'ADEME sous les yeux. Le chiffre existe, oui."
-msgstr "I’ve got the ADEME report right here. Yes, that number is in it."
-
-msgctxt "dialogue"
-msgid "Mais il dépend d'un scénario avec un budget public massif pour la rénovation."
-msgstr "But it assumes a massive public budget for renovations."
-
-msgctxt "dialogue"
-msgid "Et ce budget n'a jamais été voté."
-msgstr "And Parliament has never approved that budget."
-
-msgctxt "dialogue"
-msgid "Oh... Attends, je relis. Ah oui. « Sous réserve d'un investissement »... Ah mince."
-msgstr "Oh… Wait, let me read that again. Right. “Subject to investment”… Ouch."
-
-msgctxt "dialogue"
-msgid "Ok, tu as raison. J'ai dit « acquis » mais c'est un « si ». Je me suis emballée, pardon !"
-msgstr "You’re right. I said it was a sure thing, but there’s an “if”. I got carried away. Sorry!"
-
-msgctxt "dialogue"
-msgid "Regarde ce document !"
-msgstr "Look at this document!"
-
-msgctxt "dialogue"
-msgid "Euh... Je ne vois pas le rapport avec les emplois de l'ADEME. C'est quoi ce papier ?"
-msgstr "Um… What’s that got to do with ADEME’s jobs forecast? What is that paper?"
-
-msgctxt "dialogue"
-msgid "(Oups... Ce n'est pas le bon document.)"
-msgstr "(Oops… Wrong document.)"
-
-msgctxt "dialogue"
-msgid "Et regarde l'éolien : les entreprises recrutent partout en France, il y a des offres d'emploi dans toutes les régions !"
-msgstr "And look at wind power. Companies are hiring all over France. There are openings in every region!"
-
-msgctxt "dialogue"
-msgid "Des offres d'emploi dans toutes les régions... Qu'est-ce que j'en pense ?"
-msgstr "Jobs in every region… What do I make of that?"
-
-msgctxt "dialogue"
 msgid "Reconnaître qu'elle a raison"
 msgstr "Admit she’s right"
-
-msgctxt "dialogue"
-msgid "Là-dessus, je te suis : le secteur recrute vraiment, c'est facile à vérifier. Je ne vais pas contester ce qui est vrai."
-msgstr "I’m with you there. The industry really is hiring. That’s easy to check. No reason to dispute a fact."
-
-msgctxt "dialogue"
-msgid "Merci ! Ça fait plaisir quand on reconnaît que j'ai raison, ça arrive aussi !"
-msgstr "Thanks! It feels good when someone admits I’m right. It happens sometimes!"
 
 msgctxt "dialogue"
 msgid "Contester pour la forme"
 msgstr "Challenge her anyway"
 
 msgctxt "dialogue"
-msgid "Des offres d'emploi, tout le monde peut en publier. Ça ne prouve rien du tout !"
-msgstr "Anyone can post a job ad. That proves absolutely nothing!"
-
-msgctxt "dialogue"
-msgid "Ça ne prouve rien ? Les offres sont là, tu peux les consulter sur n'importe quel site de recrutement."
-msgstr "Nothing? The jobs are there. Check any recruitment site."
-
-msgctxt "dialogue"
-msgid "(Contester un fait vrai, ce n'est pas vérifier.)"
-msgstr "(Denying a fact gets me no closer to checking it.)"
-
-msgctxt "dialogue"
 msgid "Exiger toutes les sources"
 msgstr "Demand every source"
-
-msgctxt "dialogue"
-msgid "Avant de te croire, je veux une source pour chacune de ces offres d'emploi."
-msgstr "Before I believe you, I want a source for every single job listing."
-
-msgctxt "dialogue"
-msgid "Une source par offre ? Il y en a des milliers ! Tu veux vraiment passer la soirée là-dessus ?"
-msgstr "One per listing? There are thousands! Do you really want to spend all evening on that?"
-
-msgctxt "dialogue"
-msgid "(Trop de zèle : un fait aussi simple n'a pas besoin de ça.)"
-msgstr "(Overkill. A simple fact like that doesn’t need it.)"
-
-msgctxt "dialogue"
-msgid "Voilà pour les emplois verts : tout n'est pas aussi simple que les gros titres."
-msgstr "So much for green jobs. It’s more complicated than the headlines suggest."
-
-msgctxt "dialogue"
-msgid "Et il faut accompagner ceux qui changent de métier. Je suis d'accord !"
-msgstr "And we need to support people changing careers. Agreed!"
-
-msgctxt "dialogue"
-msgid "Deuxième partie : les éoliennes. Sujet qui fâche !"
-msgstr "Round two, wind turbines. Always controversial!"
-
-msgctxt "dialogue"
-msgid "Les éoliennes, je les adore ! Ça tourne, c'est joli, et c'est propre."
-msgstr "I love wind turbines! They spin, they look pretty and they’re clean."
-
-msgctxt "dialogue"
-msgid "Et puis l'éolien, ça produit déjà un tiers de l'électricité en France ! Un tiers !"
-msgstr "Wind already generates a third of France’s electricity! A whole third!"
-
-msgctxt "dialogue"
-msgid "Un tiers de notre électricité ? Juste avec l'éolien ?"
-msgstr "A third of our electricity? From wind alone?"
 
 msgctxt "dialogue"
 msgid "Demander sa source"
 msgstr "Ask for her source"
 
 msgctxt "dialogue"
-msgid "Un tiers ? Tu as la source de ce chiffre ? En France, c'est surtout le nucléaire qui produit notre électricité."
-msgstr "A third? Where did you get that figure? Most of our electricity in France comes from nuclear power."
-
-msgctxt "dialogue"
-msgid "Euh... J'ai lu ça quelque part. Je retrouve ça plus tard !"
-msgstr "Um… I read it somewhere. I’ll find it later!"
-
-msgctxt "dialogue"
 msgid "S'enthousiasmer avec elle"
 msgstr "Share her excitement"
-
-msgctxt "dialogue"
-msgid "Un tiers de l'électricité grâce au vent, c'est énorme ! Bravo Léa, ça donne de l'espoir !"
-msgstr "A third of our power from wind? That’s huge! Way to go, Léa. There’s hope!"
-
-msgctxt "dialogue"
-msgid "Merci ! Mais... tu ne veux pas vérifier le chiffre ? Moi-même, je ne suis plus très sûre..."
-msgstr "Thanks! But… don’t you want to check? Even I’m having doubts now…"
-
-msgctxt "dialogue"
-msgid "(Applaudir un chiffre sans le vérifier, c'est le répéter.)"
-msgstr "(I just repeated the figure without checking it.)"
 
 msgctxt "dialogue"
 msgid "Rectifier le chiffre"
 msgstr "Correct the figure"
 
 msgctxt "dialogue"
-msgid "Un tiers ? C'est faux. En réalité, l'éolien produit plus de la moitié de l'électricité française."
-msgstr "A third? Wrong. Wind actually generates over half of France’s electricity."
-
-msgctxt "dialogue"
-msgid "Plus de la moitié ?! Là, tu en rajoutes ! Ce n'est pas du tout ce que je savais."
-msgstr "Over half?! Now you’re exaggerating! That’s nothing like what I heard."
-
-msgctxt "dialogue"
-msgid "(J'ai corrigé une erreur avec une autre erreur...)"
-msgstr "(I corrected one mistake with another…)"
-
-msgctxt "dialogue"
-msgid "Le bilan de RTE, le gestionnaire du réseau électrique, dit autre chose."
-msgstr "The report from RTE, the power grid operator, tells a different story."
-
-msgctxt "dialogue"
-msgid "En 2023, l'éolien c'est environ 10 % de la production. Le nucléaire en assure l'essentiel."
-msgstr "In 2023, wind accounted for around 10% of generation. Nuclear supplied most of it."
-
-msgctxt "dialogue"
-msgid "Le tiers, ce serait plutôt toutes les renouvelables réunies, et même là on est un peu en dessous."
-msgstr "All renewables together come closer to a third, and even then it’s a little less."
-
-msgctxt "dialogue"
-msgid "Ah ! Oui, j'ai mélangé « éolien » et « renouvelables ». Oups."
-msgstr "Oh! I mixed up wind and renewables. Oops."
-
-msgctxt "dialogue"
-msgid "Bon, 10 %, c'est déjà bien, et ça augmente ! Mais tu as raison, pas un tiers."
-msgstr "Well, 10% is good and it’s growing! But you’re right, it’s nowhere near a third."
-
-msgctxt "dialogue"
-msgid "Voici un document qui prouve que tu as tort !"
-msgstr "This document proves you wrong!"
-
-msgctxt "dialogue"
-msgid "Il parle d'électricité, ton document ? Je ne vois pas ce chiffre dedans..."
-msgstr "Is that about electricity? I can’t see the figure in there…"
-
-msgctxt "dialogue"
-msgid "(Ce n'est pas le bon document.)"
-msgstr "(Wrong document.)"
-
-msgctxt "dialogue"
-msgid "Et en fin de vie, aucun problème : une loi oblige à recycler 100 % d'une éolienne. Pales comprises !"
-msgstr "And disposal is easy. The law requires 100% of a turbine to be recycled. Blades included!"
-
-msgctxt "dialogue"
-msgid "100 %, pales comprises... Vraiment ?"
-msgstr "100%, including the blades… Really?"
-
-msgctxt "dialogue"
 msgid "Demander la loi exacte"
 msgstr "Ask which law"
-
-msgctxt "dialogue"
-msgid "Une loi, vraiment ? Laquelle ? J'aimerais lire ce qu'elle impose exactement, surtout pour les pales."
-msgstr "A law? Which one? I’d like to read the exact requirements, especially for blades."
-
-msgctxt "dialogue"
-msgid "Euh... Je ne me souviens plus de son nom. Mais j'ai lu que c'était 100 %, je te dis !"
-msgstr "Um… I can’t remember its name. But I’m telling you, I read 100%!"
 
 msgctxt "dialogue"
 msgid "Dire que c'est trop beau"
 msgstr "Too good to be true?"
 
 msgctxt "dialogue"
-msgid "100 % d'une éolienne, même les pales en matériaux composites ? Franchement, ça sonne trop beau pour être vrai !"
-msgstr "The entire turbine, even the composite blades? Honestly, that sounds too good to be true!"
-
-msgctxt "dialogue"
-msgid "Trop beau ? C'est pourtant ce que j'ai lu... Mais bon, je ne vais pas me battre pour un pourcentage !"
-msgstr "Too good? It’s what I read… Oh well, I won’t pick a fight over a percentage!"
-
-msgctxt "dialogue"
 msgid "Confirmer avec l'Europe"
 msgstr "Cite EU rules"
-
-msgctxt "dialogue"
-msgid "Oui, je confirme : c'est un règlement européen qui l'impose, 100 % de la machine."
-msgstr "Yes, I can confirm it. An EU regulation requires 100% of the machine to be recycled."
-
-msgctxt "dialogue"
-msgid "Ah bon, un règlement européen ? Je ne savais pas ! Tu as la référence ?"
-msgstr "Really, an EU regulation? I didn’t know that! Have you got a reference?"
-
-msgctxt "dialogue"
-msgid "(Je viens d'inventer une source... Il ne faut jamais faire ça.)"
-msgstr "(I just made up a source… Never do that.)"
 
 msgctxt "dialogue"
 msgid "Faire une blague"
 msgstr "Crack a joke"
 
 msgctxt "dialogue"
-msgid "100 % recyclé ? Mes vieilles chaussettes ont plus de défauts qu'une éolienne !"
-msgstr "100% recycled? Even my old socks have more flaws than a wind turbine!"
-
-msgctxt "dialogue"
-msgid "Ahah ! Mais tu ne réponds pas à ma question : c'est vrai, oui ou non ?"
-msgstr "Ha! But you didn’t answer the question. Is it true or isn’t it?"
-
-msgctxt "dialogue"
-msgid "(Une blague ne remplace pas une réponse.)"
-msgstr "(A joke won’t answer the question.)"
-
-msgctxt "dialogue"
-msgid "La règle, c'est un arrêté de 2020. Il oblige à recycler ou réutiliser au moins 90 % de la masse d'une éolienne démantelée."
-msgstr "A 2020 order requires operators to recycle or reuse at least 90% of a dismantled turbine’s mass."
-
-msgctxt "dialogue"
-msgid "Mais pour les pales, l'objectif est bien plus bas : 35 %, puis 45 % à partir de 2025."
-msgstr "But the target for blades is much lower. First 35%, then 45% from 2025."
-
-msgctxt "dialogue"
-msgid "Donc pas 100 %."
-msgstr "So much for 100%."
-
-msgctxt "dialogue"
-msgid "Ah... 90 %, et beaucoup moins pour les pales. Bon, c'est beaucoup, mais ce n'est pas « tout »."
-msgstr "Oh… 90%, and much less for the blades. That’s a lot, but it’s hardly “everything”."
-
-msgctxt "dialogue"
-msgid "Merci, je note. Je ne dirai plus « 100 % », promis !"
-msgstr "Thanks, noted. I won’t say “100%” again, I promise!"
-
-msgctxt "dialogue"
-msgid "Lis ce document, il montre que tu as tort !"
-msgstr "Read this. It proves you wrong!"
-
-msgctxt "dialogue"
-msgid "Il ne parle pas du recyclage des éoliennes, ton papier... Tu t'es trompé de feuille ?"
-msgstr "That paper doesn’t cover turbine recycling… Did you grab the wrong sheet?"
-
-msgctxt "dialogue"
-msgid "Voilà pour les éoliennes : un sujet qui mérite qu'on vérifie les chiffres."
-msgstr "That wraps up wind power. Definitely worth checking the figures."
-
-msgctxt "dialogue"
-msgid "C'est honnête comme résumé. Je prends !"
-msgstr "Fair summary. I’ll take it!"
-
-msgctxt "dialogue"
-msgid "Troisième partie : est-ce que c'est à chacun de nous de changer, ou plutôt à l'État et aux entreprises ?"
-msgstr "Third topic. Who needs to change? Each of us, or government and business?"
-
-msgctxt "dialogue"
-msgid "Aux deux ! Mais d'abord à nous, les citoyens. Moi, je fais tout bien."
-msgstr "Both! But we citizens go first. I do everything right."
-
-msgctxt "dialogue"
-msgid "D'ailleurs, toi, tu es venu au studio en voiture, non ? Avec ta tête, je parie que tu roules en SUV !"
-msgstr "By the way, you drove to the studio, didn’t you? You look like an SUV guy to me!"
-
-msgctxt "dialogue"
-msgid "Elle vient de m'attaquer sur ma voiture..."
-msgstr "She just took a shot at my car…"
-
-msgctxt "dialogue"
 msgid "Recentrer le débat"
 msgstr "Refocus the debate"
-
-msgctxt "dialogue"
-msgid "On parlait de politique climatique, pas de ma voiture. Revenons au sujet, si tu veux bien."
-msgstr "We were talking about climate policy. Let’s get back to that and leave my car out of it."
-
-msgctxt "dialogue"
-msgid "Oups, pardon, c'était pour rire ! Revenons-y."
-msgstr "Oops, sorry, just kidding! Back to the point."
 
 msgctxt "dialogue"
 msgid "Répondre par l'humour"
 msgstr "Laugh it off"
 
 msgctxt "dialogue"
-msgid "Un SUV ? Je n'ai même pas le permis, Léa ! Chat, vous avez vu ? Elle m'imagine en gros 4x4 !"
-msgstr "An SUV? I don’t even have a licence, Léa! Hear that, chat? She sees me in a huge 4x4!"
-
-msgctxt "dialogue"
-msgid "Ahah, touchée ! Allez, on reprend sérieusement."
-msgstr "Ha, fair enough! Let’s get serious again."
-
-msgctxt "dialogue"
 msgid "Se justifier longuement"
 msgstr "Explain yourself at length"
-
-msgctxt "dialogue"
-msgid "Je t'explique : c'est une petite citadine, d'occasion, et je fais du covoiturage quand je peux..."
-msgstr "Let me explain. It’s a little second-hand city car and I carpool whenever I can…"
-
-msgctxt "dialogue"
-msgid "Je ne t'ai rien demandé de tout ça ! On a perdu deux minutes sur ta voiture, là."
-msgstr "I didn’t ask for all that! We just wasted two minutes on your car."
-
-msgctxt "dialogue"
-msgid "(Elle m'a piégé : je me suis laissé entraîner hors du sujet.)"
-msgstr "(I fell for it. She steered me right off topic.)"
 
 msgctxt "dialogue"
 msgid "Contre-attaquer"
 msgstr "Hit back"
 
 msgctxt "dialogue"
-msgid "Et toi, tu as pris l'avion trois fois cette année, non ? Les streameuses écolos, tu parles !"
-msgstr "And you flew three times this year, right? Some eco-streamer!"
-
-msgctxt "dialogue"
-msgid "Ça n'a rien à voir ! Et c'était pour un festival du climat, d'ailleurs."
-msgstr "That’s irrelevant! And it was for a climate festival, actually."
-
-msgctxt "dialogue"
-msgid "(Répondre à une attaque par une attaque, ce n'est pas un argument.)"
-msgstr "(Trading insults won’t make my case.)"
-
-msgctxt "dialogue"
-msgid "Si chacun fait ses petits gestes, on règle 80 % du problème ! C'est l'étude de Carbone 4 qui le dit."
-msgstr "If everyone makes small changes, we solve 80% of the problem! That’s what the Carbone 4 study says."
-
-msgctxt "dialogue"
-msgid "80 % avec les petits gestes... Carbone 4 dit vraiment ça ?"
-msgstr "80% from small changes… Did Carbone 4 really say that?"
-
-msgctxt "dialogue"
 msgid "Contredire sa lecture"
 msgstr "Challenge her reading"
-
-msgctxt "dialogue"
-msgid "Je connais cette étude, Léa, et elle dit plutôt l'inverse : les petits gestes ne suffisent pas, le reste dépend de l'État et des entreprises."
-msgstr "I know that study, Léa. It says small changes alone fall short. The rest depends on government and business."
-
-msgctxt "dialogue"
-msgid "Ah bon ? Je croyais l'avoir bien lue... Je la relirai, promis !"
-msgstr "Really? I thought I’d read it carefully… I’ll read it again, promise!"
 
 msgctxt "dialogue"
 msgid "Saluer sa source"
 msgstr "Praise her source"
 
 msgctxt "dialogue"
-msgid "Carbone 4 est un cabinet sérieux : si l'étude dit 80 %, c'est que c'est vrai."
-msgstr "Carbone 4 is a respected consultancy. If the study says 80%, it must be true."
-
-msgctxt "dialogue"
-msgid "Voilà ! ... Mais tu l'as lue, toi, cette étude ? Moi, j'ai peut-être mal retenu le chiffre."
-msgstr "Exactly! … But have you read it? I might have remembered the figure wrong."
-
-msgctxt "dialogue"
-msgid "(Une source sérieuse ne rend pas un chiffre vrai : il faut vérifier ce qu'elle dit.)"
-msgstr "(Even with a good source, I have to check what it actually says.)"
-
-msgctxt "dialogue"
 msgid "Plaisanter sur les gestes"
 msgstr "Joke about small changes"
-
-msgctxt "dialogue"
-msgid "80 % rien qu'en éteignant la lumière ? Alors j'éteins mon écran, et la planète est sauvée !"
-msgstr "80% just by turning off the lights? I’ll switch off my screen and save the planet!"
-
-msgctxt "dialogue"
-msgid "Ahah... mais tu ne réponds pas à ma question : cette étude, tu en penses quoi ?"
-msgstr "Ha… But you’re dodging the question. What do you think of the study?"
-
-msgctxt "dialogue"
-msgid "(Une blague ne remplace pas un argument.)"
-msgstr "(A joke won’t make my case.)"
-
-msgctxt "dialogue"
-msgid "L'étude s'appelle « Faire sa part ? », elle date de 2019."
-msgstr "The study is called “Doing our part?” and it came out in 2019."
-
-msgctxt "dialogue"
-msgid "Elle dit que les gestes individuels réalistes font baisser notre empreinte d'environ 25 %."
-msgstr "It says realistic individual changes cut our footprint by about 25%."
-
-msgctxt "dialogue"
-msgid "Et jusqu'à 45 % avec un effort vraiment héroïque. Le reste dépend de l'État et des entreprises."
-msgstr "Up to 45% with truly heroic efforts. The rest depends on government and business."
-
-msgctxt "dialogue"
-msgid "Oh... Donc c'est l'inverse de ce que je disais. Les gestes, c'est un quart, pas 80 %."
-msgstr "Oh… So I had it backwards. Small changes get us a quarter, nowhere near 80%."
-
-msgctxt "dialogue"
-msgid "Mais un quart, c'est déjà énorme ! Faut quand même les faire, hein. Bon, je me suis plantée, désolée."
-msgstr "But a quarter is still huge! We should do it anyway. I messed up, sorry."
-
-msgctxt "dialogue"
-msgid "Cette étude dit le contraire de ce que tu racontes !"
-msgstr "This study says the opposite of what you’re claiming!"
-
-msgctxt "dialogue"
-msgid "Cette étude parle d'autre chose, non ? Je ne vois pas le rapport avec les petits gestes."
-msgstr "That’s a different subject, isn’t it? What does it say about small changes?"
-
-msgctxt "dialogue"
-msgid "En tout cas, un Français émet en moyenne autour de 20 tonnes de CO2 par an !"
-msgstr "Anyway, the average person in France emits around 20 tonnes of CO2 a year!"
-
-msgctxt "dialogue"
-msgid "Et pour tenir les objectifs climat, il faudrait descendre vers 2 tonnes."
-msgstr "And we need to get down to about 2 tonnes to meet our climate targets."
-
-msgctxt "dialogue"
-msgid "20 tonnes par an... C'est vraiment le chiffre ?"
-msgstr "20 tonnes a year… Is that really the figure?"
 
 msgctxt "dialogue"
 msgid "Demander le périmètre"
 msgstr "Ask what’s included"
 
 msgctxt "dialogue"
-msgid "20 tonnes, ça me semble énorme. Tu parles de l'empreinte moyenne d'un Français, importations comprises ? Quelle est ta source ?"
-msgstr "20 tonnes sounds huge. Do you mean the average French footprint, imports included? What’s your source?"
-
-msgctxt "dialogue"
-msgid "Hum... Je crois ? Je mélange peut-être avec un autre pays. Bonne idée de vérifier !"
-msgstr "Um… I think so? Maybe I’ve mixed up countries. Good idea to check!"
-
-msgctxt "dialogue"
 msgid "Avancer le chiffre de 9 t"
 msgstr "Suggest 9 tonnes"
-
-msgctxt "dialogue"
-msgid "20 tonnes ? Je crois qu'on est plutôt autour de 9 tonnes par Français. Tu confonds sûrement avec un autre pays !"
-msgstr "20 tonnes? I think it’s closer to 9 per person in France. You’re probably thinking of another country!"
-
-msgctxt "dialogue"
-msgid "Plutôt 9 ? Possible... Tu as peut-être raison."
-msgstr "Closer to 9? Possibly… You might be right."
 
 msgctxt "dialogue"
 msgid "Dramatiser le chiffre"
 msgstr "Play up the danger"
 
 msgctxt "dialogue"
-msgid "20 tonnes ! C'est catastrophique : il faut tout interdire dès demain, voitures, avions, viande !"
-msgstr "20 tonnes! That’s catastrophic! Ban everything tomorrow! Cars, planes, meat!"
-
-msgctxt "dialogue"
-msgid "Tout interdire ? Je n'ai jamais dit ça ! Et ce chiffre, il n'est même pas sûr..."
-msgstr "Ban everything? I never said that! And I’m not even sure about the number…"
-
-msgctxt "dialogue"
-msgid "(J'ai dramatisé un chiffre qui est peut-être faux.)"
-msgstr "(I played up a figure that might be wrong.)"
-
-msgctxt "dialogue"
 msgid "Valider ses objectifs"
 msgstr "Endorse her targets"
 
 msgctxt "dialogue"
-msgid "Passer de 20 à 2 tonnes, c'est l'objectif, très bien. Je valide ces chiffres."
-msgstr "From 20 down to 2 tonnes, that’s the goal. Great. I’ll go with those figures."
+msgid "Marcus, je crois qu’on a un peu dépassé tes onze secondes."
+msgstr "Marcus, I think we ran a little over your eleven seconds."
 
 msgctxt "dialogue"
-msgid "Tu valides ? Même le 20 ? Attends, je ne suis pas sûre de ce chiffre moi-même..."
-msgstr "You will? Even the 20? Hang on, I’m not sure about that one myself…"
+msgid "Tu sais ce qui m’agace le plus ? T’as réussi à faire lire une note de bas de page à tout un chat."
+msgstr "Know what bugs me most? You got an entire chat to read a footnote."
 
 msgctxt "dialogue"
-msgid "(Valider des chiffres sans les vérifier : encore raté.)"
-msgstr "(Endorsing numbers without checking. I did it again.)"
+msgid "Et ils en redemandent ! Merci le chat. Avant de partager un sondage, retrouvez la question."
+msgstr "And they want more! Thanks, chat. Before you share a poll, find the question."
 
 msgctxt "dialogue"
-msgid "Les chiffres officiels parlent d'environ 9 tonnes de CO2 par an et par Français, importations comprises."
-msgstr "Official figures put annual emissions in France at around 9 tonnes of CO2 per person, including imports."
+msgid "Et ma douzième seconde ?"
+msgstr "What about my twelfth second?"
 
 msgctxt "dialogue"
-msgid "Et l'objectif pour tenir le climat, c'est 2 tonnes. Donc pas 20."
-msgstr "And the climate target is 2 tonnes. That 20 is off."
+msgid "Je la garde pour vous dire à la prochaine !"
+msgstr "I’m using it to say see you next time!"
 
 msgctxt "dialogue"
-msgid "Ah... 9 tonnes. J'ai dû confondre avec un autre pays, là-bas c'est plus du double !"
-msgstr "Oh… 9 tonnes. I must have mixed us up with a country where it’s more than twice that!"
+msgid "J’épingle la source avec ta correction. Demain, ceux qui verront le clip pourront vérifier."
+msgstr "I’ll pin the source with your correction. Tomorrow anyone who sees the clip can check."
 
 msgctxt "dialogue"
-msgid "Bon, 9 tonnes, ça reste beaucoup trop. Merci pour la correction !"
-msgstr "Well, 9 tonnes is still far too much. Thanks for the correction!"
+msgid "Épingle bien les deux, alors."
+msgstr "Make sure you pin both, then."
 
 msgctxt "dialogue"
-msgid "Voilà un document qui prouve que tu exagères !"
-msgstr "Here’s a document that proves you’re exaggerating!"
+msgid "Laisse-moi une seconde, je cherche le questionnaire."
+msgstr "Give me a second, I’m looking for the questionnaire."
 
 msgctxt "dialogue"
-msgid "Il parle de combien de CO2 par Français, ton document ? Je ne vois pas le chiffre..."
-msgstr "What does it say about CO2 per person in France? I can’t see the figure…"
+msgid "Je t’en donne onze. Moi, ça me suffit."
+msgstr "I’ll give you eleven. That’s enough for me."
 
 msgctxt "dialogue"
-msgid "Donc : les gestes de chacun comptent, mais le reste est collectif."
-msgstr "So individual choices count, and the rest takes collective action."
+msgid "Je ne l’ai pas sous la main. Je ne peux pas confirmer ce que les 76 % mesurent."
+msgstr "I don’t have it here. I can’t confirm what that 76% measures."
 
 msgctxt "dialogue"
-msgid "Tout le monde doit s'y mettre, mais pas que les citoyens. Ok, je valide !"
-msgstr "Everyone has to pitch in, including more than just ordinary citizens. Agreed!"
+msgid "Donc tu n’as pas la question. Mon graphique reste en ligne."
+msgstr "So you haven’t got the question. My chart stays up."
 
 msgctxt "dialogue"
-msgid "Dernière partie : les transports. Comment on se déplace demain ?"
-msgstr "Last topic, transport. How will we get around in the future?"
+msgid "(Il va repartir avec sa légende intacte. Et moi, ça va me coûter cher.)"
+msgstr "(He’s walking away with his caption intact. And I’m paying for it.)"
 
 msgctxt "dialogue"
-msgid "En train ! Et à vélo ! J'ai plein d'idées là-dessus."
-msgstr "By train! And by bike! I’ve got loads of ideas."
+msgid "Ne touche plus à rien. Je remets le haut de ta capture à l’écran."
+msgstr "Don’t touch a thing. I’m putting the top of your screenshot back on screen."
 
 msgctxt "dialogue"
-msgid "Et avec mon programme, on ouvre 50 nouvelles lignes de train de nuit d'ici 2027 ! C'est écrit dedans !"
-msgstr "And under my plan, we’ll open 50 new night train routes by 2027! It’s in writing!"
+msgid "Enquête Jeunesse 2024, les 16 à 30 ans des 27 pays de l’Union. C’est la bonne."
+msgstr "Youth Survey 2024, ages 16 to 30 across all 27 EU countries. That’s the one."
 
 msgctxt "dialogue"
-msgid "Je mets au défi n'importe qui de me prouver le contraire !"
-msgstr "I dare anyone to prove me wrong!"
+msgid "Lis la question au-dessus de tes 76 %. Jusqu’au dernier mot."
+msgstr "Read the question above your 76%. Right to the last word."
 
 msgctxt "dialogue"
-msgid "50 lignes d'ici 2027... Et elle me met au défi."
-msgstr "50 routes by 2027… And she’s challenging me."
+msgid "Est-ce que vous pensez avoir vu de la désinformation au cours des sept derniers jours…"
+msgstr "Do you think you’ve encountered disinformation in the last seven days…"
 
 msgctxt "dialogue"
-msgid "Cette fois, il n'y a qu'une chose à faire : sortir la preuve !"
-msgstr "Only one thing for it this time. Bring out the evidence!"
+msgid "Attends. Où est la partie sur le vote ?"
+msgstr "Wait. Where’s the bit about voting?"
 
 msgctxt "dialogue"
-msgid "Je reprends ton programme, page transports. C'est écrit 10 lignes de nuit, et d'ici 2030."
-msgstr "I’ve got your transport section here. It says 10 night train routes by 2030."
+msgid "Dans ta légende. C’est le seul endroit où elle existe."
+msgstr "In your caption. That’s the only place it exists."
 
 msgctxt "dialogue"
-msgid "Pas 50 en 2027."
-msgstr "Nothing about 50 by 2027."
+msgid "Les 76 % pensent en avoir vu. Toi, tu racontes ce qu’ils ont fait dans l’isoloir."
+msgstr "Those 76% think they saw it. You’re telling us what they did in the polling booth."
 
 msgctxt "dialogue"
-msgid "Oh là là... Oui. 10 lignes, 2030. J'ai encore mélangé, c'est la soirée des chiffres, là !"
-msgstr "Oh dear… Yes. 10 routes, 2030. I mixed them up again. What a night for numbers!"
+msgid "… Envoie le lien. Je corrige la légende ici, devant le chat."
+msgstr "… Send me the link. I’ll fix the caption right here in front of chat."
 
 msgctxt "dialogue"
-msgid "Merci. Faut vraiment que je relise mon programme avant les lives, moi."
-msgstr "Thanks. I really need to reread my platform before going live."
+msgid "(Sa capture coupe le haut de la page. Vite, l’enquête originale sur les sept derniers jours…)"
+msgstr "(His screenshot cuts off the top. Quick, the original survey about the last seven days…)"
 
 msgctxt "dialogue"
-msgid "Euh... Je l'ai lu quelque part, mais je n'ai pas le bon document sous la main."
-msgstr "Um… I read it somewhere, but I haven’t got the right document handy."
+msgid "Dans l’Union européenne, 76 % des jeunes ont changé de vote après une intox."
+msgstr "In the European Union, 76% of young people changed their vote after seeing disinformation."
 
 msgctxt "dialogue"
-msgid "Tu n'as pas la preuve ? Alors tu ne peux pas me contredire : je maintiens, 50 lignes !"
-msgstr "No proof? Then you can’t contradict me. I’m sticking with 50 routes!"
+msgid "Tu vois le logo ? C’est le Parlement européen qui le dit."
+msgstr "See that logo? That’s the European Parliament talking."
 
 msgctxt "dialogue"
-msgid "(Je n'avais pas le bon article... Ça me coûte cher.)"
-msgstr "(I didn’t have the right article… That cost me dearly.)"
+msgid "Tu contestes ? Montre-moi la question. Là, maintenant !"
+msgstr "You disagree? Show me the question. Right now!"
 
 msgctxt "dialogue"
-msgid "On arrive à la fin. Léa, un dernier mot ?"
-msgstr "We’re nearly out of time. Léa, any last words?"
+msgid "Je te laisse lire la question dans ce tableau."
+msgstr "I’ll let you read the question in this table."
 
 msgctxt "dialogue"
-msgid "Merci pour ce débat ! J'ai fait des erreurs, mais j'ai appris plein de trucs."
-msgstr "Thanks for the debate! I made mistakes, but I learned a lot."
+msgid "Tu as celui de Pew sur les créateurs d’actualité ?"
+msgstr "Got the Pew one on news influencers?"
 
 msgctxt "dialogue"
-msgid "Et je reste convaincue : l'écologie, c'est l'avenir. Juste... avec les bons chiffres !"
-msgstr "And I still believe the future is green. Just… with the right numbers!"
+msgid "C’est un sondage sur…"
+msgstr "It’s a survey about…"
 
 msgctxt "dialogue"
-msgid "Merci Léa. Ce soir, on a débattu avec des faits, et c'était ça le but."
-msgstr "Thanks, Léa. Tonight we debated the facts. That’s what we’re here for."
+msgid "Fais signe quand tu trouves le mien. On pourra le lire à deux."
+msgstr "Let me know when you find mine. We can read it together."
 
 msgctxt "dialogue"
-msgid "À bientôt pour un nouveau débat !"
-msgstr "See you at the next debate!"
+msgid "(Ce tableau ne dit rien sur la question posée par Pew.)"
+msgstr "(This table tells us nothing about what Pew asked.)"
 
 msgctxt "dialogue"
-msgid "Salut le chat ! Ce soir, j’ai invité l’homme qui a réussi à faire tenir les inégalités dans un clip de douze secondes."
-msgstr "Hey chat! Tonight’s guest managed to fit inequality into a twelve-second clip."
+msgid "Voici la question posée par Pew aux Américains de 18 à 29 ans. Tu me dis quand on arrive à la confiance."
+msgstr "Here’s what Pew asked Americans aged 18 to 29. Stop me when I get to trust."
 
 msgctxt "dialogue"
-msgid "Onze. La dernière seconde, c’est le lien vers ma formation. Marcus Vance, enchanté."
-msgstr "Eleven. The last second is the link to my course. Marcus Vance. Good to meet you."
+msgid "Vas-y, je suis prêt."
+msgstr "Go ahead, I’m ready."
 
 msgctxt "dialogue"
-msgid "Ton titre, c’était « Les garçons, on vous ment ». On va prendre un peu plus de onze secondes."
-msgstr "Your headline was “Boys, they’re lying to you”. Let’s give it a little more than eleven seconds."
+msgid "Est-ce que vous vous informez régulièrement auprès d’influenceurs qui traitent de l’actualité ?"
+msgstr "Do you regularly get news from news influencers?"
 
 msgctxt "dialogue"
-msgid "Tant que tu laisses tourner la caméra quand tu perds."
-msgstr "As long as you keep the camera rolling when you lose."
+msgid "Continue, la comparaison avec les journaux doit être après."
+msgstr "Keep going. The newspaper comparison must come next."
 
 msgctxt "dialogue"
-msgid "On commence par les salaires. Deux chiffres dans ton clip, un seul sur la miniature."
-msgstr "Let’s start with pay. Two figures in the clip, only one on the thumbnail."
+msgid "Il n’y a pas d’après, Marcus. La question s’arrête là."
+msgstr "There’s no next bit, Marcus. That’s the whole question."
 
 msgctxt "dialogue"
-msgid "Le plus petit. Ça change, hein ?"
-msgstr "The smaller one. Refreshing, right?"
+msgid "Bon, oublie la confiance. Pour l’influence, j’ai mieux."
+msgstr "Fine, forget trust. I’ve got something better on influence."
 
 msgctxt "dialogue"
-msgid "En France en 2023, 22,2 % de moins pour les femmes dans le privé. Facile, elles travaillent moins d’heures."
-msgstr "French women in the private sector earned 22.2% less in 2023. Easy. They worked fewer hours."
+msgid "Donc les 63 % qui restent font davantage confiance à la presse."
+msgstr "So the remaining 63% trust the press more."
 
 msgctxt "dialogue"
-msgid "Mets tout le monde à temps plein et l’écart disparaît."
-msgstr "Put everyone on full-time hours and the gap vanishes."
+msgid "Ils lisent quel journal ?"
+msgstr "Which paper do they read?"
 
 msgctxt "dialogue"
-msgid "(Le revenu de l’année et le salaire à temps plein… Il vient de passer de l’un à l’autre.)"
-msgstr "(Annual earnings and full-time pay… He just switched from one to the other.)"
+msgid "Je ne leur ai pas demandé…"
+msgstr "I didn’t ask them…"
+
+msgctxt "dialogue"
+msgid "Tu leur as même pas demandé s’ils en lisaient un !"
+msgstr "You didn’t even ask if they read one at all!"
+
+msgctxt "dialogue"
+msgid "(Et on peut très bien lire un journal en regardant son live.)"
+msgstr "(And you can easily read a paper while watching his stream.)"
+
+msgctxt "dialogue"
+msgid "Dis, tu sais combien de tes clips j’ai regardés cette semaine ?"
+msgstr "Know how many of your clips I’ve watched this week?"
+
+msgctxt "dialogue"
+msgid "Tous, j’espère. T’es mon abonné le plus assidu."
+msgstr "All of them, I hope. You’re my most dedicated subscriber."
+
+msgctxt "dialogue"
+msgid "Tous. Pour les vérifier. Tu me ranges parmi tes fans ?"
+msgstr "Every single one. To fact-check them. Do I count as a fan?"
+
+msgctxt "dialogue"
+msgid "Disons que je te mettrais pas à l’accueil du fan-club."
+msgstr "Let’s say I wouldn’t put you on the fan club welcome desk."
+
+msgctxt "dialogue"
+msgid "Alors, regarder et faire confiance ?"
+msgstr "So, watching and trusting?"
+
+msgctxt "dialogue"
+msgid "D’accord, c’est deux choses différentes."
+msgstr "Fine, they’re two different things."
+
+msgctxt "dialogue"
+msgid "(Moi qui ai regardé son clip en boucle, j’ai dû faire exploser son indice de confiance.)"
+msgstr "(I’ve watched his clip on repeat. I must’ve sent his trust rating through the roof.)"
+
+msgctxt "dialogue"
+msgid "En 2024, 37 % des jeunes adultes américains s’informaient régulièrement chez les influenceurs."
+msgstr "In 2024, 37% of young American adults regularly got news from influencers."
+
+msgctxt "dialogue"
+msgid "Tu te rends compte ? Ils nous font plus confiance qu’aux journaux."
+msgstr "Hear that? They trust us more than newspapers."
+
+msgctxt "dialogue"
+msgid "Ah, enfin ! On va parler des gens qui font vraiment la politique aujourd’hui."
+msgstr "Ah, finally! Let’s talk about the people who really shape politics today."
+
+msgctxt "dialogue"
+msgid "Je sens que tu vas me parler de toi."
+msgstr "I have a feeling we’re going to talk about you."
+
+msgctxt "dialogue"
+msgid "De nous, les créateurs. Toi aussi, que ça te plaise ou non."
+msgstr "Us creators. That includes you, like it or not."
+
+msgctxt "dialogue"
+msgid "Gardons les petits caractères sous les yeux. Surtout ceux de ton dernier sondage."
+msgstr "Let’s keep the fine print in sight. Especially the bit under your latest poll."
+
+msgctxt "dialogue"
+msgid "Prolonge d’un mois et je te garantis que le résultat change !"
+msgstr "Give it one more month and I guarantee the result changes!"
+
+msgctxt "dialogue"
+msgid "Oh, toi aussi tu fais des garanties ?"
+msgstr "Oh, you do guarantees too?"
+
+msgctxt "dialogue"
+msgid "Au quatrième mois, forcément…"
+msgstr "In the fourth month, surely…"
+
+msgctxt "dialogue"
+msgid "Tu as déjà les résultats du mois qu’ils n’ont pas étudié ?"
+msgstr "You already have results for the month they didn’t study?"
+
+msgctxt "dialogue"
+msgid "(Le quatrième mois vient de sortir en exclusivité dans ma tête.)"
+msgstr "(The fourth month just premiered exclusively in my head.)"
+
+msgctxt "dialogue"
+msgid "Là, d’accord. Si le résultat est non significatif, ça prouve que l’effet est nul."
+msgstr "Agreed there. A non-significant result proves the effect is zero."
+
+msgctxt "dialogue"
+msgid "Même un effet minuscule ?"
+msgstr "Even a tiny effect?"
+
+msgctxt "dialogue"
+msgid "Eh bien, ils l’auraient vu…"
+msgstr "Well, they’d have seen it…"
+
+msgctxt "dialogue"
+msgid "À tous les coups ? Tu mets ta tasse en jeu cette fois ?"
+msgstr "Every single time? Betting your mug this time?"
+
+msgctxt "dialogue"
+msgid "(Je la garde. Un effet peut être trop faible pour être détecté.)"
+msgstr "(I’ll keep it. An effect can be too small to detect.)"
+
+msgctxt "dialogue"
+msgid "On peut parler de ce qu’on a détecté dans ces conditions. Tu veux aller jusqu’où ?"
+msgstr "We can talk about what was detected under those conditions. How far do you want to go?"
+
+msgctxt "dialogue"
+msgid "Je veux une phrase qu’on puisse garder demain."
+msgstr "I want a line that’ll still hold tomorrow."
+
+msgctxt "dialogue"
+msgid "Et sur cinq ans ? Sur une autre plateforme ? Tu as les résultats aussi ?"
+msgstr "What about five years? A different platform? Got those results too?"
+
+msgctxt "dialogue"
+msgid "Non. Tu tiens vraiment à la petite ligne en bas, toi."
+msgstr "No. You’re really attached to the small print, aren’t you?"
+
+msgctxt "dialogue"
+msgid "C’est souvent là que tu caches la fin de tes phrases."
+msgstr "That’s usually where you hide the ends of your sentences."
+
+msgctxt "dialogue"
+msgid "(Il y a dix secondes, trois mois c’était court. Maintenant ça lui suffit pour l’éternité.)"
+msgstr "(Ten seconds ago three months was short. Now it’s enough for eternity.)"
+
+msgctxt "dialogue"
+msgid "Puisqu’ils n’ont pas trouvé d’effet, je vais t’en tirer une conclusion, moi."
+msgstr "Since they found no effect, let me draw a conclusion for you."
+
+msgctxt "dialogue"
+msgid "Aucun algorithme ne peut polariser qui que ce soit. Ça, tu me l’accordes ?"
+msgstr "No algorithm can ever polarise anyone. Will you give me that?"
+
+msgctxt "dialogue"
+msgid "Ton expérience, je te l’ai retrouvée."
+msgstr "I found your experiment for you."
+
+msgctxt "dialogue"
+msgid "Celle en pleine campagne électorale ?"
+msgstr "The one during an election campaign?"
+
+msgctxt "dialogue"
+msgid "Attends, je vérifie les dates…"
+msgstr "Hang on, let me check the dates…"
+
+msgctxt "dialogue"
+msgid "Vérifie surtout où ils ont testé le fil chronologique. Je le vois nulle part."
+msgstr "Start by checking where they tested chronological feeds. I can’t see it anywhere."
+
+msgctxt "dialogue"
+msgid "(Mauvaise expérience. Je retire ce que je viens d’annoncer.)"
+msgstr "(Wrong experiment. I take back that announcement.)"
+
+msgctxt "dialogue"
+msgid "Tu vas pouvoir faire jouer ta garantie. On a testé ton idée pendant la campagne américaine de 2020."
+msgstr "Let’s see if that guarantee holds. Your idea was tested during the 2020 US election campaign."
+
+msgctxt "dialogue"
+msgid "Sur Facebook et Instagram, tous les deux ?"
+msgstr "On both Facebook and Instagram?"
+
+msgctxt "dialogue"
+msgid "Oui. Le fil chronologique a bien changé les contenus que les gens voyaient."
+msgstr "Yes. A chronological feed did change what people saw."
+
+msgctxt "dialogue"
+msgid "Tu vois ! Et au bout de trois mois ?"
+msgstr "See! And after three months?"
+
+msgctxt "dialogue"
+msgid "Aucun changement significatif de la polarisation mesurée. Tu rembourses comment ?"
+msgstr "No significant change in measured polarisation. How do we claim our refund?"
+
+msgctxt "dialogue"
+msgid "Je remballe la garantie. Trois mois, c’est court, quand même."
+msgstr "I’ll withdraw the guarantee. Three months is still a short time, though."
+
+msgctxt "dialogue"
+msgid "On a la réponse grâce à TikTok. On peut en déduire le vote des gens sur Instagram."
+msgstr "TikTok gave us the answer. We can work out how people on Instagram will vote."
+
+msgctxt "dialogue"
+msgid "Tu viens de changer de plateforme, là."
+msgstr "You just switched platforms."
+
+msgctxt "dialogue"
+msgid "Le principe reste le même…"
+msgstr "The principle’s the same…"
+
+msgctxt "dialogue"
+msgid "Et tu passes des vidéos au vote. Tu t’échauffes avant de faire le grand écart ?"
+msgstr "And you went from videos to votes. Do you warm up before a stretch like that?"
+
+msgctxt "dialogue"
+msgid "(Je veux le résultat sur Instagram. Il me faut l’expérience sur Instagram.)"
+msgstr "(I want the result for Instagram. I need the Instagram experiment.)"
+
+msgctxt "dialogue"
+msgid "Tu as changé le tri de ton fil, toi ?"
+msgstr "Did you change the order of your own feed?"
+
+msgctxt "dialogue"
+msgid "Oui, et j’ai tout de suite vu la différence."
+msgstr "Yes, and I saw the difference straight away."
+
+msgctxt "dialogue"
+msgid "Dans les publications que tu voyais. Tu as aussi mesuré les opinions des participants ?"
+msgstr "In the posts you saw. Did you also measure participants’ views?"
+
+msgctxt "dialogue"
+msgid "Les participants, en l’occurrence, c’était moi."
+msgstr "The participants, in this case, were me."
+
+msgctxt "dialogue"
+msgid "Alors, les deux camps se rapprochent dans ta tête ?"
+msgstr "So are the two sides getting closer in your head?"
+
+msgctxt "dialogue"
+msgid "D’accord, pour les opinions, j’ai été un peu vite."
+msgstr "All right, I got ahead of myself on opinions."
+
+msgctxt "dialogue"
+msgid "(Trois mois, deux plateformes… On dirait le protocole d’une expérience que je connais.)"
+msgstr "(Three months, two platforms… Sounds like an experiment I know.)"
+
+msgctxt "dialogue"
+msgid "Tu veux rapprocher les camps politiques ? J’ai une solution toute simple."
+msgstr "Want to bring the political camps closer together? I’ve got an easy fix."
+
+msgctxt "dialogue"
+msgid "Sur Instagram et Facebook, tu remets les publications dans l’ordre chronologique."
+msgstr "On Instagram and Facebook, put posts back in chronological order."
+
+msgctxt "dialogue"
+msgid "En trois mois, les deux camps se rapprochent. Je te le garantis."
+msgstr "Within three months, the two sides move closer. I guarantee it."
+
+msgctxt "dialogue"
+msgid "Voilà un test qui devrait t’intéresser."
+msgstr "Here’s a test you might like."
+
+msgctxt "dialogue"
+msgid "Sur les recommandations de TikTok ?"
+msgstr "On TikTok recommendations?"
+
+msgctxt "dialogue"
+msgid "Si tu regardes la méthode…"
+msgstr "If you look at the method…"
+
+msgctxt "dialogue"
+msgid "Je la regarde. Tu me dis où ils ont testé le fil TikTok ?"
+msgstr "I’m looking. Want to show me where they tested the TikTok feed?"
+
+msgctxt "dialogue"
+msgid "(J’ai sorti un test. Il me manque juste la plateforme qu’on examine.)"
+msgstr "(I produced a test. It’s just missing the platform we’re discussing.)"
+
+msgctxt "dialogue"
+msgid "On va faire passer un test à ton miroir. Voici les comptes TikTok de l’étude de l’UCL et du Kent."
+msgstr "Let’s put your mirror to the test. Here are the TikTok accounts from the UCL and Kent study."
+
+msgctxt "dialogue"
+msgid "Au début, je lis 13 %. Treize pour cent de quoi ?"
+msgstr "At the start I see 13%. Thirteen per cent of what?"
+
+msgctxt "dialogue"
+msgid "Des vidéos recommandées qui sont misogynes. Maintenant avance de cinq jours."
+msgstr "Of recommended videos that are misogynistic. Now skip ahead five days."
+
+msgctxt "dialogue"
+msgid "Cinquante-six ? Sur les mêmes comptes ?"
+msgstr "Fifty-six? On the same accounts?"
+
+msgctxt "dialogue"
+msgid "Oui, de 13 à 56 %. Sur ces profils, la recommandation a amplifié le phénomène."
+msgstr "Yes, from 13% to 56%. On those profiles, recommendations amplified it."
+
+msgctxt "dialogue"
+msgid "On n’a pas demandé leur avis à tous les garçons pour autant."
+msgstr "That still doesn’t tell us what every boy thinks."
+
+msgctxt "dialogue"
+msgid "Bon. Sur ces comptes, le miroir grossit. Mais ça va jusqu’à changer un vote ?"
+msgstr "Fine. On those accounts the mirror magnifies. Does that go as far as changing a vote?"
+
+msgctxt "dialogue"
+msgid "Si 56 % des vidéos sont misogynes, le garçon a 56 % de chances de le devenir."
+msgstr "If 56% of the videos are misogynistic, the boy has a 56% chance of becoming a misogynist."
+
+msgctxt "dialogue"
+msgid "Minute. Tu as demandé au garçon ce qu’il en pensait ?"
+msgstr "One second. Did you ask the boy what he thought?"
+
+msgctxt "dialogue"
+msgid "J’ai compté ce qu’il a vu."
+msgstr "I counted what he saw."
+
+msgctxt "dialogue"
+msgid "Des vidéos, donc. Tu comptes ses opinions comment ?"
+msgstr "Videos, then. How do you count his opinions?"
+
+msgctxt "dialogue"
+msgid "(J’ai changé d’unité en pleine phrase sans même m’en rendre compte.)"
+msgstr "(I changed units halfway through a sentence without even noticing.)"
+
+msgctxt "dialogue"
+msgid "J’ai tapé « comment sortir de la solitude ». Tu me guides pour la suite ?"
+msgstr "I typed “how to stop feeling lonely”. Can you walk me through the next bit?"
+
+msgctxt "dialogue"
+msgid "Tu regardes une vidéo, tu fais défiler…"
+msgstr "You watch a video, you scroll…"
+
+msgctxt "dialogue"
+msgid "À quel moment j’appuie sur « et maintenant, je veux mépriser les femmes » ?"
+msgstr "When do I tap “and now I’d like to look down on women”?"
+
+msgctxt "dialogue"
+msgid "Tu sais très bien qu’il n’y a pas de bouton comme ça."
+msgstr "You know perfectly well there’s no such button."
+
+msgctxt "dialogue"
+msgid "Alors qui choisit la prochaine vidéo ?"
+msgstr "So who picks the next video?"
+
+msgctxt "dialogue"
+msgid "La plateforme. Voilà, tu l’as eue, ta phrase."
+msgstr "The platform. There, you got your sound bite."
+
+msgctxt "dialogue"
+msgid "(Et si son miroir grossissait ? Il faudrait suivre des comptes tests pendant quelques jours.)"
+msgstr "(What if his mirror magnifies things? We’d need to track test accounts for a few days.)"
+
+msgctxt "dialogue"
+msgid "Si tu tombes sur des vidéos qui rabaissent les femmes, c’est que tu les as demandées."
+msgstr "If you get videos putting women down, it’s because you asked for them."
+
+msgctxt "dialogue"
+msgid "Tu vas quand même pas engueuler le miroir pour la tête que t’as le matin ?"
+msgstr "You wouldn’t yell at the mirror for the way you look in the morning, would you?"
+
+msgctxt "dialogue"
+msgid "Chez moi, ils apprennent la discipline. Réveil à six heures, des pompes, un peu de confiance en soi."
+msgstr "On my channel they learn discipline. Up at six, push-ups, a little self-confidence."
+
+msgctxt "dialogue"
+msgid "D’accord. Je viens de finir tes pompes. Le fil me propose quoi, juste après ?"
+msgstr "Okay. I just finished your push-ups. What does the feed offer me next?"
+
+msgctxt "dialogue"
+msgid "Il y a un truc que j’aimerais comprendre. Qu’est-ce que les plateformes montrent à ces ados ?"
+msgstr "There’s something I’d like to understand. What are platforms showing these teens?"
+
+msgctxt "dialogue"
+msgid "On va écouter ce que disent les ados eux-mêmes."
+msgstr "Let’s hear what teenagers themselves have to say."
+
+msgctxt "dialogue"
+msgid "Des ados américains, on est d’accord ?"
+msgstr "American teens, right?"
+
+msgctxt "dialogue"
+msgid "J’ai une enquête ici…"
+msgstr "I’ve got a survey here…"
+
+msgctxt "dialogue"
+msgid "Montre-moi une seule réponse sur le harcèlement en ligne, alors."
+msgstr "Show me a single answer about online bullying, then."
+
+msgctxt "dialogue"
+msgid "(Je tourne les pages pour rien. Ce ne sont pas les réponses qu’on cherche.)"
+msgstr "(I’m flipping pages for nothing. These aren’t the answers we need.)"
+
+msgctxt "dialogue"
+msgid "J’ai le tableau de Pew de 2022. On reste aux États-Unis, chez les 15 à 17 ans."
+msgstr "I’ve got Pew’s 2022 table. We’re still looking at US teens aged 15 to 17."
+
+msgctxt "dialogue"
+msgid "Il faut avoir vécu les six situations pour être compté ?"
+msgstr "Do you have to have experienced all six things to count?"
+
+msgctxt "dialogue"
+msgid "Une seule suffit. Et là, tu as raison pour les garçons, 44 %."
+msgstr "Just one is enough. And you’re right about boys, 44%."
+
+msgctxt "dialogue"
+msgid "Et pour les filles… Attends, je veux le lire moi-même."
+msgstr "And for girls… Hang on, I want to read it myself."
+
+msgctxt "dialogue"
+msgid "Ça fait 54 %. Dix points d’écart."
+msgstr "It’s 54%. A ten-point gap."
+
+msgctxt "dialogue"
+msgid "Tu maintiens « aucune différence » ?"
+msgstr "Do you stand by “no difference”?"
+
+msgctxt "dialogue"
+msgid "Je le retire. Et j’aimerais quand même qu’on aide les deux."
+msgstr "I take it back. And I’d still like us to help both."
+
+msgctxt "dialogue"
+msgid "Même pas la moitié ? Alors les garçons n’ont pas vraiment de problème."
+msgstr "Less than half? Then boys don’t really have a problem."
+
+msgctxt "dialogue"
+msgid "Tu veux répéter ça ?"
+msgstr "Want to say that again?"
+
+msgctxt "dialogue"
+msgid "Je voulais dire, en proportion…"
+msgstr "I meant, proportionally…"
+
+msgctxt "dialogue"
+msgid "Explique ça à un garçon qui se fait harceler tous les soirs."
+msgstr "Try explaining that to a boy who gets bullied every night."
+
+msgctxt "dialogue"
+msgid "(J’aurais pu comparer les taux sans balayer ce qu’ils vivent.)"
+msgstr "(I could’ve compared rates without brushing off what they go through.)"
+
+msgctxt "dialogue"
+msgid "Les garçons sont touchés, on est d’accord. Tu peux remonter d’une ligne ?"
+msgstr "We agree boys are affected. Can you scroll up one row?"
+
+msgctxt "dialogue"
+msgid "Qu’est-ce que tu cherches ?"
+msgstr "What are you looking for?"
+
+msgctxt "dialogue"
+msgid "Le taux des filles de 15 à 17 ans. Pour dire « aucune différence », il faut comparer les deux."
+msgstr "The rate for girls aged 15 to 17. To say “no difference” you need both figures."
+
+msgctxt "dialogue"
+msgid "Il est là, juste au-dessus…"
+msgstr "It’s there, right above…"
+
+msgctxt "dialogue"
+msgid "Je vois ta souris qui hésite."
+msgstr "Your cursor’s getting a bit shy."
+
+msgctxt "dialogue"
+msgid "Il est plus élevé, oui. Ça te va ?"
+msgstr "It’s higher, yes. Happy?"
+
+msgctxt "dialogue"
+msgid "(Il annonce un match nul et il me donne le score d’une seule équipe.)"
+msgstr "(He’s calling it a draw and he’s only given me one team’s score.)"
+
+msgctxt "dialogue"
+msgid "Tiens, parlons des garçons qui se font harceler en ligne. Eux aussi, ils prennent cher."
+msgstr "Let’s talk about boys getting bullied online. They get hit hard too."
+
+msgctxt "dialogue"
+msgid "Chez les Américains de 15 à 17 ans, Pew trouve 44 % pour les garçons."
+msgstr "Among US teens aged 15 to 17, Pew puts the figure for boys at 44%."
+
+msgctxt "dialogue"
+msgid "Aucune différence avec les filles. C’est juste qu’on en fait plus de bruit pour elles."
+msgstr "No difference with girls. People just make more noise about them."
+
+msgctxt "dialogue"
+msgid "Le chat, à vous de voter ! Marcus, bon compagnon ou pas ?"
+msgstr "Chat, time to vote! Is Marcus a good partner or what?"
+
+msgctxt "dialogue"
+msgid "Attends, j’ai une question pour les votants."
+msgstr "Hang on, I’ve got a question for the voters."
+
+msgctxt "dialogue"
+msgid "On t’écoute."
+msgstr "We’re listening."
+
+msgctxt "dialogue"
+msgid "Combien d’entre vous vivent chez moi ?"
+msgstr "How many of you live at my place?"
+
+msgctxt "dialogue"
+msgid "(Un concours de popularité pour mesurer le partage des tâches. Quelle idée…)"
+msgstr "(A popularity contest to measure the division of labour. Genius…)"
+
+msgctxt "dialogue"
+msgid "Un vrai mec, ça fait sa lessive tout seul !"
+msgstr "A real man does his own laundry!"
+
+msgctxt "dialogue"
+msgid "Tu veux un reçu de la laverie ?"
+msgstr "Want a receipt from the laundrette?"
+
+msgctxt "dialogue"
+msgid "On appelle ta mère pour vérifier ?"
+msgstr "Shall we call your mum to check?"
+
+msgctxt "dialogue"
+msgid "On devait compter les tâches et tu fais le procès de ma famille ?"
+msgstr "We were counting chores and now you’re putting my family on trial?"
+
+msgctxt "dialogue"
+msgid "(Il m’a tendu son test de virilité et je viens de le faire passer moi-même.)"
+msgstr "(He handed me his manliness test and I just gave it to him.)"
+
+msgctxt "dialogue"
+msgid "On peut mesurer ma virilité si tu veux. Ça va nous dire qui prévoit les repas ?"
+msgstr "We can measure my manliness if you like. Will that tell us who plans dinner?"
+
+msgctxt "dialogue"
+msgid "Tu vas pas lâcher l’affaire, hein ?"
+msgstr "You’re not letting this go, are you?"
+
+msgctxt "dialogue"
+msgid "Cette semaine, tu as pris en charge quelle tâche d’organisation ?"
+msgstr "What did you take charge of planning this week?"
+
+msgctxt "dialogue"
+msgid "Les courses du samedi. J’ai dû prévoir tout le week-end."
+msgstr "Saturday shopping. I had to plan for the whole weekend."
+
+msgctxt "dialogue"
+msgid "Et ça t’a pris…"
+msgstr "And that took you…"
+
+msgctxt "dialogue"
+msgid "Du temps, oui. J’ai compris."
+msgstr "Time, yes. I get it."
+
+msgctxt "dialogue"
+msgid "(Tiens, je passe une audition maintenant. Comment je le ramène aux tâches ménagères ?)"
+msgstr "(Oh, it’s an audition now. How do I get him back to chores?)"
+
+msgctxt "dialogue"
+msgid "Dis, tu animes un débat ou tu demandes la permission de parler ?"
+msgstr "Tell me, are you hosting a debate or asking permission to speak?"
+
+msgctxt "dialogue"
+msgid "Un vrai mec assume ce qu’il dit. Il passe pas sa vie à se justifier."
+msgstr "A real man owns what he says. He doesn’t spend his life explaining himself."
+
+msgctxt "dialogue"
+msgid "On peut vérifier le temps que ça prend. J’ai les résultats ici."
+msgstr "We can check how long it takes. I’ve got the results here."
+
+msgctxt "dialogue"
+msgid "Combien de temps pour le travail domestique, alors ?"
+msgstr "How long on housework, then?"
+
+msgctxt "dialogue"
+msgid "Laisse-moi trouver l’unité…"
+msgstr "Let me find the units…"
+
+msgctxt "dialogue"
+msgid "Essaie en heures ou en minutes. Je vois ni l’un ni l’autre."
+msgstr "Try hours or minutes. I can’t see either."
+
+msgctxt "dialogue"
+msgid "(Ce document ne mesure même pas la durée. J’ai perdu mon temps.)"
+msgstr "(This document doesn’t even measure time. Just wasted mine.)"
+
+msgctxt "dialogue"
+msgid "Avant de parler pour toute ta génération, on regarde ce que mesurait l’Insee en 2010 ?"
+msgstr "Before you speak for your entire generation, shall we see what INSEE measured in 2010?"
+
+msgctxt "dialogue"
+msgid "Vas-y, je sors mon appli."
+msgstr "Go ahead, I’ll get my app out."
+
+msgctxt "dialogue"
+msgid "Dans la population étudiée, les femmes consacraient 4 h 01 au travail domestique, les hommes 2 h 13."
+msgstr "In that study, women spent 4 hours 1 minute on domestic work, men 2 hours 13 minutes."
+
+msgctxt "dialogue"
+msgid "En 2010 ! Tu sais quelle année on est ?"
+msgstr "In 2010! Do you know what year it is?"
+
+msgctxt "dialogue"
+msgid "Justement. Pour trancher aujourd’hui, il faut une enquête récente qui mesure aussi l’organisation."
+msgstr "Exactly. To settle it today we need a recent survey that measures planning too."
+
+msgctxt "dialogue"
+msgid "D’accord, mon calendrier est un peu court pour toute une génération."
+msgstr "Okay, my calendar’s a bit thin for a whole generation."
+
+msgctxt "dialogue"
+msgid "Moitié des cases chacun, moitié de la charge chacun. Ça se tient."
+msgstr "Half the boxes each, half the load each. Makes sense."
+
+msgctxt "dialogue"
+msgid "Moi, j’ai coché « sortir le pain du congélo »."
+msgstr "I ticked “take bread out of the freezer”."
+
+msgctxt "dialogue"
+msgid "Et elle ?"
+msgstr "And her?"
+
+msgctxt "dialogue"
+msgid "« Organiser les vacances ». Je lui dis qu’on est quittes ?"
+msgstr "“Plan the holiday.” Shall I tell her we’re even?"
+
+msgctxt "dialogue"
+msgid "(J’ai compté les cases sans regarder le boulot derrière.)"
+msgstr "(I counted the boxes without looking at the work behind them.)"
+
+msgctxt "dialogue"
+msgid "Le dimanche, quand tu ouvres l’appli, les cases sont déjà là ?"
+msgstr "On Sunday, when you open the app, are the boxes already there?"
+
+msgctxt "dialogue"
+msgid "Bien sûr. Je coche les courses et je pars."
+msgstr "Of course. I tap groceries and off I go."
+
+msgctxt "dialogue"
+msgid "Qui a regardé dans le frigo ? Qui a prévu les repas et écrit la liste ?"
+msgstr "Who checked the fridge? Who planned the meals and wrote the list?"
+
+msgctxt "dialogue"
+msgid "Ma copine prépare la liste le dimanche. Pourquoi ?"
+msgstr "My girlfriend makes the list on Sundays. Why?"
+
+msgctxt "dialogue"
+msgid "Elle coche quelle case pour ça ?"
+msgstr "Which box does she tick for that?"
+
+msgctxt "dialogue"
+msgid "Ah. Celle-là, on l’a pas prévue."
+msgstr "Oh. We didn’t put one in for that."
+
+msgctxt "dialogue"
+msgid "(Il a sondé deux personnes. Et qui a préparé le questionnaire, au juste ?)"
+msgstr "(He’s surveyed two people. Who drew up the questionnaire, anyway?)"
+
+msgctxt "dialogue"
+msgid "Chez nous, on a une appli. À la fin de la semaine, chacun a coché la moitié des cases."
+msgstr "We use an app at home. By the end of the week we’ve each ticked half the boxes."
+
+msgctxt "dialogue"
+msgid "La charge mentale, pour ma génération, c’est réglé."
+msgstr "My generation’s got the whole mental load thing sorted."
+
+msgctxt "dialogue"
+msgid "Passons au travail qui n’apparaît jamais sur une fiche de paie."
+msgstr "Let’s talk about work that never shows up on a payslip."
+
+msgctxt "dialogue"
+msgid "Excellente idée. Qui a pensé à prendre rendez-vous chez le dentiste pour les enfants ?"
+msgstr "Great idea. Who remembered to book the kids’ dentist appointment?"
+
+msgctxt "dialogue"
+msgid "On garde les trois chiffres à l’écran, chacun avec sa légende."
+msgstr "Let’s keep all three figures on screen, each with its own caption."
+
+msgctxt "dialogue"
+msgid "Je vais devoir agrandir la miniature, moi."
+msgstr "I’m going to need a bigger thumbnail."
+
+msgctxt "dialogue"
+msgid "Voilà ce que l’Insee dit de ta comparaison."
+msgstr "Here’s what INSEE says about your comparison."
+
+msgctxt "dialogue"
+msgid "Même emploi ?"
+msgstr "Same job?"
+
+msgctxt "dialogue"
+msgid "Ça parle bien de salaires…"
+msgstr "It’s definitely about wages…"
+
+msgctxt "dialogue"
+msgid "Dans le même établissement ? Fais-moi signe quand tu trouves les deux."
+msgstr "In the same workplace? Give me a wave when you find both."
+
+msgctxt "dialogue"
+msgid "(Je peux ranger ma main. Je n’ai pas la bonne comparaison.)"
+msgstr "(I can put my hand down. Wrong comparison.)"
+
+msgctxt "dialogue"
+msgid "Il manque un bout à ta miniature. La petite note sous le tableau de l’Insee."
+msgstr "Your thumbnail’s missing something. The little note below INSEE’s table."
+
+msgctxt "dialogue"
+msgid "Tu vas vraiment nous lire les petits caractères ?"
+msgstr "Are you seriously going to read us the fine print?"
+
+msgctxt "dialogue"
+msgid "Oui. Cette comparaison couvre environ 40 % des équivalents temps plein."
+msgstr "Yes. This comparison covers about 40% of full-time equivalents."
+
+msgctxt "dialogue"
+msgid "D’accord, et à l’intérieur de ces 40 % ?"
+msgstr "All right, and within that 40%?"
+
+msgctxt "dialogue"
+msgid "Même là, l’expérience peut varier. Les 3,8 % ne disent pas exactement ce qui relève des discriminations."
+msgstr "Even there, experience can vary. That 3.8% can’t tell us exactly how much is down to discrimination."
+
+msgctxt "dialogue"
+msgid "Et ils ne permettent pas non plus de les exclure. On rouvre le dossier ?"
+msgstr "And it can’t rule it out either. Shall we reopen the case?"
+
+msgctxt "dialogue"
+msgid "Bon sang, j’aurais dû la laisser, cette note."
+msgstr "Damn it, I should’ve left that note in."
+
+msgctxt "dialogue"
+msgid "Merci pour l’aveu ! On connaît enfin le prix exact du sexisme."
+msgstr "Thanks for the confession! We finally know the exact price of sexism."
+
+msgctxt "dialogue"
+msgid "Tu dis bien « exact » ?"
+msgstr "Did you say “exact”?"
+
+msgctxt "dialogue"
+msgid "Oui, 3,8 % de salaire en moins."
+msgstr "Yes, 3.8% less pay."
+
+msgctxt "dialogue"
+msgid "Et pendant que je parlais, tu as éliminé toutes les autres causes possibles ?"
+msgstr "And while I was talking you ruled out every other possible cause?"
+
+msgctxt "dialogue"
+msgid "(Je voulais le coincer sur un raccourci. Je viens de prendre le même.)"
+msgstr "(I wanted to catch him jumping to conclusions. I just jumped too.)"
+
+msgctxt "dialogue"
+msgid "Là, tu l’as inventé. L’Insee ne donne jamais ces 3,8 %."
+msgstr "You made that one up. INSEE never gives a figure of 3.8%."
+
+msgctxt "dialogue"
+msgid "Tape « emploi comparable ». Je t’attends."
+msgstr "Type in “comparable job”. I’ll wait."
+
+msgctxt "dialogue"
+msgid "Je vois le paragraphe…"
+msgstr "I see the paragraph…"
+
+msgctxt "dialogue"
+msgid "Besoin que je zoome ou tu lis les petits caractères ?"
+msgstr "Need me to zoom in or can you read the small print?"
+
+msgctxt "dialogue"
+msgid "(Aïe. C’est sa conclusion qu’il fallait attaquer. Le chiffre est là, en toutes lettres.)"
+msgstr "(Ouch. I should’ve challenged his conclusion. The figure’s right there.)"
+
+msgctxt "dialogue"
+msgid "Minute, monsieur le juge. On sait combien d’années d’expérience a chaque personne ?"
+msgstr "Hold it, Your Honour. Do we know how much experience each person has?"
+
+msgctxt "dialogue"
+msgid "Non, mais elles font le même boulot."
+msgstr "No, but they do the same job."
+
+msgctxt "dialogue"
+msgid "Et leur ancienneté dans la boîte ?"
+msgstr "And how long they’ve been with the company?"
+
+msgctxt "dialogue"
+msgid "Je n’ai pas ça sous les yeux."
+msgstr "I don’t have that in front of me."
+
+msgctxt "dialogue"
+msgid "Alors on connaît l’écart. On n’a pas isolé ce qui le cause."
+msgstr "Then we know the gap. We haven’t pinned down what causes it."
+
+msgctxt "dialogue"
+msgid "D’accord. Le « dossier classé », ça sonnait bien pour le titre."
+msgstr "All right. “Case closed” sounded good in a headline."
+
+msgctxt "dialogue"
+msgid "(Trois virgule huit, je le reconnais. C’est le petit « donc » qui me démange.)"
+msgstr "(I recognise the 3.8. It’s that little “so” that’s bothering me.)"
+
+msgctxt "dialogue"
+msgid "Là, tu vas aimer ma miniature. Même emploi, même établissement, d’après l’Insee…"
+msgstr "Now you’ll like my thumbnail. Same job, same workplace, according to INSEE…"
+
+msgctxt "dialogue"
+msgid "Il reste 3,8 % d’écart. Donc la discrimination salariale, on peut classer le dossier."
+msgstr "There’s a 3.8% gap left. So as far as pay discrimination goes, case closed."
+
+msgctxt "dialogue"
+msgid "Ah, j’ai de quoi refaire le calcul en direct."
+msgstr "Ah, I’ve got what we need to run the numbers live."
+
+msgctxt "dialogue"
+msgid "Parfait. Montre la colonne du revenu annuel."
+msgstr "Great. Show us the annual income column."
+
+msgctxt "dialogue"
+msgid "Je vais agrandir un peu."
+msgstr "Let me zoom in a bit."
+
+msgctxt "dialogue"
+msgid "Tu peux agrandir tant que tu veux, il manque la comparaison avec le temps plein."
+msgstr "Zoom in all you like. There’s no full-time comparison there."
+
+msgctxt "dialogue"
+msgid "(J’ai les mains sur le clavier et rien à calculer avec ce document.)"
+msgstr "(Hands on the keyboard and nothing to calculate with this document.)"
+
+msgctxt "dialogue"
+msgid "J’arrête le chrono. On va mettre les deux colonnes de l’Insee côte à côte."
+msgstr "Stop the clock. Let’s put the two columns from France’s statistics office side by side."
+
+msgctxt "dialogue"
+msgid "En 2023, sur l’année, tu retrouves bien mes 22,2 %."
+msgstr "There’s my 22.2% for the whole of 2023."
+
+msgctxt "dialogue"
+msgid "Oui. Et à droite, en équivalent temps plein, tu lis zéro ?"
+msgstr "Yes. And on the right, in full-time equivalents, does that say zero?"
+
+msgctxt "dialogue"
+msgid "Je lis 14,2 %. Tu peux arrêter de sourire."
+msgstr "It says 14.2%. Wipe that grin off your face."
+
+msgctxt "dialogue"
+msgid "J’essaie. J’attends encore que l’écart disparaisse."
+msgstr "I’m trying. Still waiting for that gap to vanish."
+
+msgctxt "dialogue"
+msgid "Bon, les heures n’expliquent pas tout. Compare les métiers, maintenant."
+msgstr "Fine, hours don’t explain it all. Now compare jobs."
+
+msgctxt "dialogue"
+msgid "Tes 22,2 %, c’est déjà à temps plein !"
+msgstr "That 22.2% is already for full-time work!"
+
+msgctxt "dialogue"
+msgid "Tu veux parier ta tasse ?"
+msgstr "Care to bet your mug on it?"
+
+msgctxt "dialogue"
+msgid "Remets la légende, pour voir."
+msgstr "Put the caption back up."
+
+msgctxt "dialogue"
+msgid "« Revenu salarial annuel ». Tout ce qu’elles ont touché sur l’année. Je prends ma tasse où ?"
+msgstr "“Annual wage income.” Everything they earned over the year. Where do I collect my mug?"
+
+msgctxt "dialogue"
+msgid "(J’ai sauté d’une colonne à l’autre sans lire les titres.)"
+msgstr "(I jumped between columns without reading the headings.)"
+
+msgctxt "dialogue"
+msgid "Le chat, surveillez sa tasse. À sept secondes, elle est dans quelle main ?"
+msgstr "Chat, watch his mug. Which hand is it in at seven seconds?"
+
+msgctxt "dialogue"
+msgid "La droite. Tu veux aussi la marque du café ?"
+msgstr "My right. Want the coffee brand too?"
+
+msgctxt "dialogue"
+msgid "Huit secondes. Main gauche ! Tu as coupé quoi entre les deux ?"
+msgstr "Eight seconds. Left hand! What did you cut in between?"
+
+msgctxt "dialogue"
+msgid "Un bout où je faisais des maths. C’était long."
+msgstr "A bit where I did some maths. It dragged."
+
+msgctxt "dialogue"
+msgid "Le passage où on découvre qu’à temps plein il reste un écart ?"
+msgstr "The bit where we find out there’s still a gap at full time?"
+
+msgctxt "dialogue"
+msgid "Bien vu, détective. Il en reste un. Attends la suite."
+msgstr "Sharp eyes, detective. There’s still a gap. Wait for the next bit."
+
+msgctxt "dialogue"
+msgid "D’accord, on ajuste les heures. Il reste combien ?"
+msgstr "All right, adjust for hours. What’s left?"
+
+msgctxt "dialogue"
+msgid "Tu viens d’entendre la réponse."
+msgstr "I just told you."
+
+msgctxt "dialogue"
+msgid "J’ai entendu « disparaît ». J’attends un pourcentage."
+msgstr "I heard “vanishes”. I’m waiting for a percentage."
+
+msgctxt "dialogue"
+msgid "J’avais mis le calcul au montage. J’ai fini par le couper."
+msgstr "I had the calculation in the edit. Ended up cutting it."
+
+msgctxt "dialogue"
+msgid "Le seul qui permet de vérifier ta phrase ?"
+msgstr "The one calculation that lets us check your claim?"
+
+msgctxt "dialogue"
+msgid "Tu balances trop de chiffres, les gens décrochent. C’est le métier."
+msgstr "Throw too many numbers at people and they tune out. That’s the business."
+
+msgctxt "dialogue"
+msgid "(Il a fait disparaître un écart de revenu annuel en une phrase. J’aimerais bien voir le calcul.)"
+msgstr "(He made an annual earnings gap vanish in a sentence. I’d love to see the maths.)"
+
+msgctxt "dialogue"
+msgid "En 2023, en France, les femmes ont touché 22,2 % de moins dans le privé. Tu sais pourquoi ?"
+msgstr "In 2023, women in France’s private sector earned 22.2% less. Know why?"
+
+msgctxt "dialogue"
+msgid "Vas-y, je lance le chrono."
+msgstr "Go on, I’ll start the clock."
+
+msgctxt "dialogue"
+msgid "Elles ont fait moins d’heures. Mets tout le monde à temps plein et l’écart disparaît."
+msgstr "They worked fewer hours. Put everyone on full time and the gap vanishes."
+
+msgctxt "dialogue"
+msgid "Sur les salaires, j’ai entendu deux chiffres. Pourquoi un seul sur la miniature ?"
+msgstr "I heard two figures about pay. Why is there only one on the thumbnail?"
+
+msgctxt "dialogue"
+msgid "Pour une fois que quelqu’un met le plus petit en gros, tu vas te plaindre ?"
+msgstr "For once somebody puts the smaller one in big print and you complain?"
+
+msgctxt "dialogue"
+msgid "Le chat, on va regarder les douze secondes les plus commentées de ma semaine."
+msgstr "Chat, let’s watch the twelve seconds you’ve been talking about all week."
+
+msgctxt "dialogue"
+msgid "Je te fais gagner du temps. Arrête à onze."
+msgstr "I’ll save you some time. Stop at eleven."
+
+msgctxt "dialogue"
+msgid "Et la douzième, Marcus Vance ?"
+msgstr "What happens in the twelfth second, Marcus Vance?"
+
+msgctxt "dialogue"
+msgid "C’est le lien vers ma formation. Si tu tiens à le laisser…"
+msgstr "That’s the link to my course. If you insist on leaving it in…"
+
+msgctxt "dialogue"
+msgid "« Les garçons, on vous ment ». Beau titre pour résumer les inégalités en onze secondes."
+msgstr "“Boys, they’re lying to you.” Quite a title for eleven seconds on inequality."
+
+msgctxt "dialogue"
+msgid "Prends tout le temps que tu veux. Laisse juste tourner quand tu perds."
+msgstr "Take all the time you need. Just keep rolling when you lose."
 
 msgctxt "dialogue"
 msgid "Réclamer le deuxième taux"
 msgstr "Ask for the second rate"
 
 msgctxt "dialogue"
-msgid "Alors donne-nous le chiffre après correction des heures. Tu viens de nous en donner un seul."
-msgstr "Give us the gap after adjusting for hours. So far we’ve only heard one figure."
-
-msgctxt "dialogue"
-msgid "J’ai coupé cette partie. Trop de chiffres, les gens décrochent."
-msgstr "I cut that bit. Too many numbers and people scroll away."
-
-msgctxt "dialogue"
 msgid "Retrouver la coupe"
 msgstr "Find the cut"
-
-msgctxt "dialogue"
-msgid "Chat, à la huitième seconde, sa tasse change de main. C’est là qu’est passé le calcul à temps plein ?"
-msgstr "Chat, eight seconds in, his cup switches hands. Is that where the full-time calculation went?"
-
-msgctxt "dialogue"
-msgid "Bien vu pour le montage. Il reste un écart, mais attends la suite."
-msgstr "Sharp eye for editing. There’s still a gap, but hear me out."
 
 msgctxt "dialogue"
 msgid "Garder 22,2 % à temps plein"
 msgstr "Keep 22.2% for full time"
 
 msgctxt "dialogue"
-msgid "Les 22,2 % sont déjà calculés à temps plein."
-msgstr "That 22.2% already assumes full-time hours."
-
-msgctxt "dialogue"
-msgid "Relis la légende. C’est ce qu’elles ont touché sur l’année."
-msgstr "Read the caption. That’s what they took home over the year."
-
-msgctxt "dialogue"
-msgid "(J’ai confondu les deux colonnes.)"
-msgstr "(I mixed up the columns.)"
-
-msgctxt "dialogue"
-msgid "Voici les deux colonnes de l’Insee. En 2023, 22,2 % sur l’année et encore 14,2 % en équivalent temps plein."
-msgstr "Here are both INSEE columns. In 2023 it was 22.2% for the year and still 14.2% in full-time equivalents."
-
-msgctxt "dialogue"
-msgid "D’accord, les heures n’expliquent pas tout. Maintenant, compare les métiers."
-msgstr "Fine, hours don’t explain everything. Now compare jobs."
-
-msgctxt "dialogue"
-msgid "Regarde ce passage."
-msgstr "Take a look at this passage."
-
-msgctxt "dialogue"
-msgid "Ce document ne compare pas le revenu annuel et le temps plein. Tu as les deux colonnes ?"
-msgstr "That doesn’t compare annual and full-time pay. Got both columns?"
-
-msgctxt "dialogue"
-msgid "(Ce document ne répond pas à la question.)"
-msgstr "(This document doesn’t answer the question.)"
-
-msgctxt "dialogue"
-msgid "Même emploi, même établissement, il reste 3,8 % selon l’Insee. Voilà le chiffre que j’ai mis en gros."
-msgstr "Same job, same workplace. INSEE puts the gap at 3.8%. That’s the number I put in big letters."
-
-msgctxt "dialogue"
-msgid "Donc la discrimination salariale, dossier classé."
-msgstr "So much for pay discrimination. Case closed."
-
-msgctxt "dialogue"
-msgid "(Le chiffre existe. C’est le « donc » qui m’intéresse.)"
-msgstr "(The number is real. It’s the “so” that bothers me.)"
-
-msgctxt "dialogue"
 msgid "Distinguer écart et cause"
 msgstr "Separate gap and cause"
-
-msgctxt "dialogue"
-msgid "Les 3,8 % existent. Tu connais l’expérience et l’ancienneté de chacun ? Sans ça, tu ne peux pas isoler la cause."
-msgstr "The 3.8% is real. Do you know everyone’s experience and seniority? Without that you can’t isolate the cause."
-
-msgctxt "dialogue"
-msgid "Je te l’accorde, « dossier classé », c’était pour le titre."
-msgstr "I’ll give you that. “Case closed” was for the headline."
 
 msgctxt "dialogue"
 msgid "Récuser les 3,8 %"
 msgstr "Reject the 3.8%"
 
 msgctxt "dialogue"
-msgid "L’Insee ne donne jamais ce chiffre. Tu l’as inventé."
-msgstr "INSEE never published that figure. You made it up."
-
-msgctxt "dialogue"
-msgid "Cherche « emploi comparable ». Tu veux que je zoome ?"
-msgstr "Look for “comparable jobs”. Want me to zoom in?"
-
-msgctxt "dialogue"
-msgid "(Il a bien lu la ligne. Je dois discuter son interprétation.)"
-msgstr "(He read the right line. I need to challenge his interpretation.)"
-
-msgctxt "dialogue"
 msgid "Tout imputer au sexisme"
 msgstr "Blame it all on sexism"
-
-msgctxt "dialogue"
-msgid "Tes 3,8 %, c’est exactement le prix du sexisme. Merci pour l’aveu !"
-msgstr "Your 3.8% is exactly the cost of sexism. Thanks for admitting it!"
-
-msgctxt "dialogue"
-msgid "Exactement ? Tu as isolé toutes les autres causes en direct ?"
-msgstr "Exactly? You ruled out every other cause live on air?"
-
-msgctxt "dialogue"
-msgid "(Je lui reproche d’aller trop vite et je fais pareil.)"
-msgstr "(I just made the same leap he did.)"
-
-msgctxt "dialogue"
-msgid "L’Insee précise que la comparaison couvre environ 40 % des équivalents temps plein. L’expérience peut varier."
-msgstr "INSEE says the comparison covers about 40% of full-time equivalents. Experience can vary."
-
-msgctxt "dialogue"
-msgid "Impossible d’en déduire le montant exact des discriminations ou de les exclure."
-msgstr "You can’t put an exact figure on discrimination or rule it out."
-
-msgctxt "dialogue"
-msgid "Bon. J’aurais dû laisser la note sous le tableau."
-msgstr "Fine. I should’ve left the note under the table."
-
-msgctxt "dialogue"
-msgid "Je parle du même emploi dans le même établissement. Où est cette comparaison ?"
-msgstr "I said same job at the same workplace. Where’s that comparison?"
-
-msgctxt "dialogue"
-msgid "On garde les trois chiffres à l’écran avec leurs légendes."
-msgstr "We’ll leave all three figures on screen with their captions."
-
-msgctxt "dialogue"
-msgid "Ma miniature va être chargée."
-msgstr "That’s going to be one busy thumbnail."
-
-msgctxt "dialogue"
-msgid "Parlons aussi de ce qu’on fait gratuitement."
-msgstr "Let’s talk about the work we do for free."
-
-msgctxt "dialogue"
-msgid "Bonne idée. Qui a pensé à prendre rendez-vous chez le dentiste pour les enfants ?"
-msgstr "Good idea. Who remembered to book the kids’ dentist appointment?"
-
-msgctxt "dialogue"
-msgid "Chez moi, on coche chacun la moitié des cases sur l’appli. La charge mentale, c’est réglé pour ma génération."
-msgstr "At home we each tick half the boxes in the app. My generation’s got the mental load sorted."
-
-msgctxt "dialogue"
-msgid "(Qui a fait la liste ? Et depuis quand son couple représente tout le monde ?)"
-msgstr "(Who made the list? And when did his relationship start representing everyone?)"
 
 msgctxt "dialogue"
 msgid "Qui a créé les cases ?"
 msgstr "Who made the list?"
 
 msgctxt "dialogue"
-msgid "Les cases arrivent toutes seules ? Ou quelqu’un vérifie le frigo, prévoit les repas et écrit la liste ?"
-msgstr "Do the boxes just appear? Or does someone check the fridge, plan meals and write the list?"
-
-msgctxt "dialogue"
-msgid "C’est ma copine qui prépare la liste le dimanche. Bon, je vois où tu veux en venir."
-msgstr "My girlfriend writes it on Sundays. Okay, I see where you’re going."
-
-msgctxt "dialogue"
 msgid "Compter les cases cochées"
 msgstr "Count the ticks"
-
-msgctxt "dialogue"
-msgid "Si vous cochez autant de cases, vous portez forcément la même charge."
-msgstr "If you tick the same number of boxes, you must carry the same load."
-
-msgctxt "dialogue"
-msgid "Même si je coche « sortir le pain » et elle « organiser les vacances » ?"
-msgstr "Even if I tick “put the bread out” and she ticks “plan the holiday”?"
-
-msgctxt "dialogue"
-msgid "(Une case ne dit rien de l’effort.)"
-msgstr "(One tick tells me nothing about effort.)"
-
-msgctxt "dialogue"
-msgid "En 2010, l’Insee trouvait 4 h 01 de travail domestique contre 2 h 13 dans la population étudiée."
-msgstr "In 2010 INSEE found 4 hours 1 minute of domestic work versus 2 hours 13 minutes in the group studied."
-
-msgctxt "dialogue"
-msgid "Pour savoir où on en est, il faut une enquête récente qui mesure aussi l’organisation."
-msgstr "To find out where we stand now we need a recent survey that measures planning too."
-
-msgctxt "dialogue"
-msgid "D’accord, mon calendrier ne suffit pas pour parler d’une génération."
-msgstr "Fair, my calendar can’t speak for a whole generation."
-
-msgctxt "dialogue"
-msgid "Tu vois une durée de travail domestique là-dessus ?"
-msgstr "Do you see any figures for time spent on chores there?"
-
-msgctxt "dialogue"
-msgid "Tu tiens un débat ou tu demandes la permission de parler ? Un vrai mec assume, il ne se justifie pas."
-msgstr "Are you hosting a debate or asking permission to speak? A real man owns it. He doesn’t explain himself."
-
-msgctxt "dialogue"
-msgid "(Il essaie de me faire passer une audition. Si je joue le jeu, on perd le sujet.)"
-msgstr "(He’s making me audition. If I play along we lose the thread.)"
 
 msgctxt "dialogue"
 msgid "Revenir à la répartition"
 msgstr "Back to dividing chores"
 
 msgctxt "dialogue"
-msgid "Ma virilité ne te dira pas qui prévoit les repas. Quelle tâche d’organisation as-tu prise cette semaine ?"
-msgstr "My masculinity won’t tell you who plans dinner. What did you take charge of planning this week?"
-
-msgctxt "dialogue"
-msgid "Les courses du samedi. Et oui, il faut du temps pour les prévoir."
-msgstr "Saturday’s shopping. And yes, planning it takes time."
-
-msgctxt "dialogue"
 msgid "Retourner le défi"
 msgstr "Turn the dare around"
-
-msgctxt "dialogue"
-msgid "Un vrai mec sait faire sa lessive. Tu veux qu’on appelle ta mère ?"
-msgstr "A real man can do his laundry. Should we call your mum?"
-
-msgctxt "dialogue"
-msgid "On devait compter les tâches et tu veux faire le procès de ma famille ?"
-msgstr "We were counting chores. Now you want to put my family on trial?"
-
-msgctxt "dialogue"
-msgid "(Il m’a fait adopter son test de virilité.)"
-msgstr "(I walked straight into his manhood test.)"
 
 msgctxt "dialogue"
 msgid "Sonder le chat sur Marcus"
 msgstr "Poll chat about Marcus"
 
 msgctxt "dialogue"
-msgid "On va demander au chat si tu es un bon compagnon."
-msgstr "Let’s ask chat if you’re a good partner."
-
-msgctxt "dialogue"
-msgid "Combien de personnes ici vivent avec moi ?"
-msgstr "How many people here live with me?"
-
-msgctxt "dialogue"
-msgid "(Un vote de popularité ne mesure pas ce qu’il fait chez lui.)"
-msgstr "(A popularity poll can’t measure what he does at home.)"
-
-msgctxt "dialogue"
-msgid "En ligne aussi, les garçons prennent des coups. Chez les Américains de 15 à 17 ans, Pew trouve 44 % pour les garçons."
-msgstr "Boys get hit online too. Pew found 44% among American boys aged 15 to 17."
-
-msgctxt "dialogue"
-msgid "Donc aucune différence avec les filles. On en fait juste plus de bruit."
-msgstr "So there’s no difference with girls. People just make more noise about it."
-
-msgctxt "dialogue"
-msgid "(Il manque la moitié de la comparaison.)"
-msgstr "(Half the comparison is missing.)"
-
-msgctxt "dialogue"
 msgid "Demander le taux des filles"
 msgstr "Ask for the girls’ rate"
-
-msgctxt "dialogue"
-msgid "Oui, les garçons sont touchés. Pour conclure à l’égalité, il te faut le taux des filles du même âge."
-msgstr "Yes, boys are affected. To claim it’s equal you need the rate for girls of the same age."
-
-msgctxt "dialogue"
-msgid "J’ai la ligne juste au-dessus. Elle est plus haute, effectivement."
-msgstr "I’ve got the row above it here. It’s higher, actually."
 
 msgctxt "dialogue"
 msgid "Minimiser les 44 %"
 msgstr "Play down the 44%"
 
 msgctxt "dialogue"
-msgid "Moins de la moitié ? Alors les garçons n’ont pas vraiment de problème."
-msgstr "Less than half? Boys don’t really have a problem then."
-
-msgctxt "dialogue"
-msgid "Tu l’expliques comment aux garçons qui se font harceler ?"
-msgstr "How do you explain that to boys being harassed?"
-
-msgctxt "dialogue"
-msgid "(On peut comparer sans effacer des victimes.)"
-msgstr "(I can compare groups without dismissing victims.)"
-
-msgctxt "dialogue"
-msgid "Chez Pew en 2022, 54 % des filles et 44 % des garçons de 15 à 17 ans rapportent au moins une des six situations."
-msgstr "In Pew’s 2022 survey, 54% of girls and 44% of boys aged 15 to 17 reported at least one of six experiences."
-
-msgctxt "dialogue"
-msgid "Dix points. Je retire « aucune différence ». On doit aider les deux."
-msgstr "Ten points. I take back “no difference”. Both need help."
-
-msgctxt "dialogue"
-msgid "Où sont les réponses des ados américains sur le harcèlement ?"
-msgstr "Where are the US teens’ answers on bullying?"
-
-msgctxt "dialogue"
-msgid "Là, on est d’accord. Et les plateformes, elles leur montrent quoi, à ces ados ?"
-msgstr "We agree there. What are platforms showing those teens?"
-
-msgctxt "dialogue"
-msgid "Moi j’enseigne la discipline. Les pompes, le réveil à six heures, la confiance en soi."
-msgstr "I teach discipline. Push-ups, six o’clock alarms, self-confidence."
-
-msgctxt "dialogue"
-msgid "Et juste après tes vidéos, le fil recommande quoi ?"
-msgstr "And what does the feed recommend right after your videos?"
-
-msgctxt "dialogue"
-msgid "Si ton fil dénigre les femmes, c’est que tu l’as demandé. L’algorithme se contente de te tendre un miroir."
-msgstr "If your feed puts women down, you asked for it. The algorithm just holds up a mirror."
-
-msgctxt "dialogue"
-msgid "(Un miroir ou un ampli ? Il me faudrait un test avec des comptes suivis plusieurs jours.)"
-msgstr "(A mirror or an amplifier? I need a test that tracked accounts for several days.)"
-
-msgctxt "dialogue"
 msgid "Qui choisit la suite ?"
 msgstr "Who picks the next clip?"
-
-msgctxt "dialogue"
-msgid "J’ai demandé comment sortir de la solitude. Où est le bouton « maintenant, méprise les femmes » ?"
-msgstr "I searched for ways to feel less lonely. Where’s the button for “now teach me to hate women”?"
-
-msgctxt "dialogue"
-msgid "Il n’y a pas de bouton. Oui, la plateforme choisit la suite."
-msgstr "There’s no button. Yes, the platform picks what comes next."
 
 msgctxt "dialogue"
 msgid "Assimiler vues et adhésion"
 msgstr "Treat views as agreement"
 
 msgctxt "dialogue"
-msgid "Si un garçon voit 56 % de vidéos misogynes, il a 56 % de chances de le devenir."
-msgstr "If 56% of the videos a boy sees are misogynistic, he’s 56% likely to become a misogynist."
-
-msgctxt "dialogue"
-msgid "Tu mesures une opinion ou tu comptes des vidéos ?"
-msgstr "Are you measuring beliefs or counting videos?"
-
-msgctxt "dialogue"
-msgid "(Je viens de changer d’unité.)"
-msgstr "(I just changed units.)"
-
-msgctxt "dialogue"
-msgid "Sur les comptes tests de l’UCL et du Kent, la part de vidéos misogynes recommandées passe de 13 à 56 % en cinq jours."
-msgstr "On UCL and Kent’s test accounts, misogynistic recommendations rose from 13% to 56% in five days."
-
-msgctxt "dialogue"
-msgid "C’est une amplification sur ces profils. On n’a pas sondé tous les garçons."
-msgstr "That’s amplification on those profiles. Nobody polled every boy."
-
-msgctxt "dialogue"
-msgid "OK, sur ces comptes, le miroir grossit. Mais ça change vraiment un vote ?"
-msgstr "Okay, on those accounts the mirror magnifies. Does that actually change a vote?"
-
-msgctxt "dialogue"
-msgid "Je veux voir un test des recommandations TikTok. Il est où ?"
-msgstr "Show me a test of TikTok recommendations. Where is it?"
-
-msgctxt "dialogue"
-msgid "Passe Instagram et Facebook en ordre chronologique et en trois mois les camps politiques se rapprochent. Garanti."
-msgstr "Put Instagram and Facebook in time order and the political sides grow closer in three months. Guaranteed."
-
-msgctxt "dialogue"
-msgid "(Il vient de promettre le résultat d’une expérience. Quelqu’un l’a déjà faite.)"
-msgstr "(He just promised the outcome of an experiment. Someone’s already run it.)"
-
-msgctxt "dialogue"
 msgid "Séparer fil et opinions"
 msgstr "Separate feed and beliefs"
-
-msgctxt "dialogue"
-msgid "Le tri change les publications vues. Tu as mesuré aussi les opinions des participants ?"
-msgstr "Sorting changes which posts people see. Did you measure their opinions too?"
-
-msgctxt "dialogue"
-msgid "J’ai regardé mon propre fil. Pour les opinions, d’accord, je vais vite."
-msgstr "I looked at my own feed. Fair, I jumped ahead on opinions."
 
 msgctxt "dialogue"
 msgid "Généraliser depuis TikTok"
 msgstr "Generalise from TikTok"
 
 msgctxt "dialogue"
-msgid "On connaît le résultat sur TikTok. On peut en déduire le vote des utilisateurs d’Instagram."
-msgstr "We know what happened on TikTok. That tells us how Instagram users vote."
-
-msgctxt "dialogue"
-msgid "Autre plateforme, autre question. Tu fais le grand écart."
-msgstr "Different platform, different question. That’s quite a leap."
-
-msgctxt "dialogue"
-msgid "(Il me faut la bonne expérience.)"
-msgstr "(I need the right experiment.)"
-
-msgctxt "dialogue"
-msgid "Pendant la campagne américaine de 2020, le fil chronologique a changé les contenus vus sur ces deux plateformes."
-msgstr "During the 2020 US campaign, chronological feeds changed what people saw on both platforms."
-
-msgctxt "dialogue"
-msgid "En trois mois, aucun changement significatif de la polarisation mesurée."
-msgstr "Over three months there was no significant change in measured polarisation."
-
-msgctxt "dialogue"
-msgid "Je remballe la garantie. Trois mois, ça reste court."
-msgstr "I’ll take back the guarantee. Three months is still short."
-
-msgctxt "dialogue"
-msgid "Je te parle d’un essai du fil chronologique pendant une élection."
-msgstr "I’m talking about a chronological feed trial during an election."
-
-msgctxt "dialogue"
-msgid "Bon, alors puisqu’ils n’ont pas trouvé d’effet, aucun algorithme ne peut polariser qui que ce soit."
-msgstr "Well, if they found no effect, no algorithm can ever polarise anyone."
-
-msgctxt "dialogue"
-msgid "(Il passe de trois mois sur deux plateformes à une règle universelle.)"
-msgstr "(He’s turning three months on two platforms into a universal rule.)"
-
-msgctxt "dialogue"
 msgid "Limiter la conclusion"
 msgstr "Limit the conclusion"
-
-msgctxt "dialogue"
-msgid "On peut dire ce qui a été détecté dans ces conditions. On ne sait pas ce qui se passerait sur cinq ans ou ailleurs."
-msgstr "We can say what was detected under those conditions. We don’t know what happens over five years or elsewhere."
-
-msgctxt "dialogue"
-msgid "Tu gardes toujours la petite ligne en bas, toi."
-msgstr "You always keep the fine print, don’t you?"
 
 msgctxt "dialogue"
 msgid "Confirmer un effet nul"
 msgstr "Confirm zero effect"
 
 msgctxt "dialogue"
-msgid "Exactement. Un résultat non significatif prouve un effet nul."
-msgstr "Exactly. A non-significant result proves zero effect."
-
-msgctxt "dialogue"
-msgid "Même un tout petit effet, ils auraient forcément pu le voir ?"
-msgstr "Would they definitely have spotted even a tiny effect?"
-
-msgctxt "dialogue"
-msgid "(Un effet peut être trop faible pour être détecté.)"
-msgstr "(An effect can be too small to detect.)"
-
-msgctxt "dialogue"
 msgid "Garantir l’effet inverse"
 msgstr "Promise the opposite"
-
-msgctxt "dialogue"
-msgid "Si on avait prolongé d’un mois, le résultat aurait forcément changé !"
-msgstr "One more month and the result would definitely have changed!"
-
-msgctxt "dialogue"
-msgid "Tu connais déjà les résultats du mois qu’ils n’ont pas étudié ?"
-msgstr "You already know the results for the month they didn’t study?"
-
-msgctxt "dialogue"
-msgid "(Je viens d’inventer la suite.)"
-msgstr "(I made up the sequel.)"
-
-msgctxt "dialogue"
-msgid "Je garde la petite ligne. Et je propose qu’on lise celle sous ton dernier sondage."
-msgstr "I’ll keep the fine print. Let’s read the line under your latest poll."
-
-msgctxt "dialogue"
-msgid "Parlons de ceux qui font vraiment la politique aujourd’hui. Les créateurs."
-msgstr "Let’s talk about who really shapes politics now. Creators."
-
-msgctxt "dialogue"
-msgid "En 2024, 37 % des jeunes adultes américains s’informaient régulièrement chez les influenceurs. Ils nous font plus confiance qu’aux journaux."
-msgstr "In 2024, 37% of young US adults regularly got news from influencers. They trust us more than newspapers."
-
-msgctxt "dialogue"
-msgid "(Est-ce que regarder une chaîne veut dire qu’on la croit ?)"
-msgstr "(Does watching a channel mean you believe it?)"
 
 msgctxt "dialogue"
 msgid "Je te regarde, moi aussi"
 msgstr "I watch you too"
 
 msgctxt "dialogue"
-msgid "Je regarde tous tes clips pour les vérifier. Tu me comptes dans tes fans ?"
-msgstr "I watch all your clips to check them. Am I one of your fans?"
-
-msgctxt "dialogue"
-msgid "T’es surtout mon abonné le plus assidu. D’accord, c’est différent."
-msgstr "You’re my most dedicated follower. Fair enough, it’s different."
-
-msgctxt "dialogue"
 msgid "Déduire la part de la presse"
 msgstr "Infer the press share"
 
 msgctxt "dialogue"
-msgid "Donc les 63 % restants font davantage confiance à la presse."
-msgstr "So the other 63% trust newspapers more."
+msgid "Avant de se quitter, tu me dois encore un titre pour la rediff."
+msgstr "Before we go, you still owe me a title for the replay."
 
 msgctxt "dialogue"
-msgid "Tu ne leur as même pas demandé s’ils lisaient un journal."
-msgstr "You didn’t even ask if they read a newspaper."
+msgid "Avec Léa, j’ai appris à demander ce qu’on comptait vraiment."
+msgstr "Léa taught me to ask what we were actually counting."
 
 msgctxt "dialogue"
-msgid "(Les deux sources peuvent se recouper.)"
-msgstr "(People can use both sources.)"
+msgid "Avec Marcus, j’ai appris à repérer ce qui manquait dans un clip."
+msgstr "Marcus taught me to spot what was missing from a clip."
 
 msgctxt "dialogue"
-msgid "Pew demande aux 18–29 ans américains s’ils s’informent régulièrement de cette façon. Aucune comparaison de confiance ici."
-msgstr "Pew asked US 18- to 29-year-olds if they regularly got news that way. There’s no trust comparison here."
+msgid "Ce soir, c’est moi qui choisis ce que je coupe. Alors j’enlève « 100 % neutre »."
+msgstr "Tonight I’m the one deciding what to cut. So “100% neutral” goes."
 
 msgctxt "dialogue"
-msgid "D’accord pour la confiance. Mais pour l’influence, j’ai mieux."
-msgstr "Point taken on trust. But I’ve got a better number for influence."
+msgid "Tu me laisses au moins mon point d’interrogation ?"
+msgstr "Will you at least let me keep my question mark?"
 
 msgctxt "dialogue"
-msgid "Tu as le tableau de Pew sur les créateurs d’actualité ?"
-msgstr "Do you have Pew’s news influencer table?"
+msgid "Oui. La rediff s’appellera « Qui tient le micro ? »"
+msgstr "Yes. I’m calling the replay “Who’s Holding the Mic?”"
 
 msgctxt "dialogue"
-msgid "Dans l’Union européenne, 76 % des jeunes ont changé de vote après une intox. C’est le Parlement européen qui le dit."
-msgstr "In the EU, 76% of young people changed their vote after seeing disinformation. The European Parliament says so."
+msgid "Et dessous, on met nos sources, nos désaccords et toutes les corrections. Même les miennes."
+msgstr "Underneath, we’ll put our sources, our disagreements and every correction. Even mine."
 
 msgctxt "dialogue"
-msgid "Si tu contestes, montre la question. Maintenant."
-msgstr "If you disagree, show me the question. Right now."
+msgid "Je vais montrer cette fin à mes étudiants. Ils trouveront sûrement à redire !"
+msgstr "I’m showing my students this ending. I’m sure they’ll find something to argue with!"
 
 msgctxt "dialogue"
-msgid "(La capture recadrée ou l’enquête originale… Il me faut la question sur les sept derniers jours.)"
-msgstr "(The cropped screenshot or the original survey… I need the question about the past seven days.)"
+msgid "Merci d’être restés jusqu’au bout, le chat. On coupe ici. Mina, jeudi, le micro est à toi."
+msgstr "Thanks for staying to the end, chat. That’s a wrap. Mina, the mic’s yours on Thursday."
 
 msgctxt "dialogue"
-msgid "L’enquête Jeunesse 2024 porte sur les 16–30 ans des 27 pays de l’UE. Les 76 % pensent avoir vu de la désinformation en sept jours."
-msgstr "The 2024 Youth Survey covered ages 16 to 30 across all 27 EU countries. The 76% thought they’d seen disinformation in seven days."
+msgid "J’épingle le baromètre. Jeudi, on le lit ensemble avec le quartier ?"
+msgstr "I’ll pin the Open Science Monitor. Shall we read it with the neighbours on Thursday?"
 
 msgctxt "dialogue"
-msgid "On leur demandait ce qu’ils avaient vu. Ta légende invente ce qu’ils ont fait dans l’isoloir."
-msgstr "They were asked what they’d seen. Your caption invented what they did in the voting booth."
+msgid "Avec plaisir. Je réserve la première question à Mina."
+msgstr "I’d love to. Mina gets the first question."
 
 msgctxt "dialogue"
-msgid "… Envoie-moi le lien. Je vais corriger la légende devant le chat."
-msgstr "… Send me the link. I’ll fix the caption in front of chat."
+msgid "Je n’ai pas le bon relevé. J’enlève le chiffre du bandeau tout de suite."
+msgstr "I don’t have the right figures. I’ll take that number off the banner right now."
 
 msgctxt "dialogue"
-msgid "Je n’ai pas le questionnaire sous la main. Je ne peux pas confirmer ce que mesure ce chiffre."
-msgstr "I don’t have the questionnaire here. I can’t confirm what that number measures."
+msgid "La capture circule déjà dans le chat !"
+msgstr "There’s already a screenshot going round in chat!"
 
 msgctxt "dialogue"
-msgid "Tu n’as pas la question sous les yeux. Le graphique reste en ligne."
-msgstr "You don’t have the question in front of you. The chart stays up."
+msgid "Alors je laisse une correction bien visible."
+msgstr "Then I’ll leave a correction where everyone can see it."
 
 msgctxt "dialogue"
-msgid "(Sans le document, je n’ai pas pu le corriger. Ça me coûte cher.)"
-msgstr "(Without the document I couldn’t correct him. That cost me dearly.)"
+msgid "Et on vérifie la source ensemble avant de remettre un chiffre."
+msgstr "And we’ll check the source together before we put a number back up."
 
 msgctxt "dialogue"
-msgid "On épingle la source avec la correction. Les gens qui verront le clip demain pourront vérifier."
-msgstr "Let’s pin the source with the correction. People watching the clip tomorrow can check."
+msgid "(J’aurais dû vérifier ce verbe avant de préparer le bandeau. Trop tard pour la capture.)"
+msgstr "(I should’ve checked that verb before I made the banner. Too late for the screenshot.)"
 
 msgctxt "dialogue"
-msgid "Marcus, tes onze secondes sont écoulées."
-msgstr "Marcus, your eleven seconds are up."
+msgid "J’ai le baromètre sous les yeux. Il couvre 160 000 publications françaises de 2023."
+msgstr "I’ve got the report right here. It covers 160,000 French publications from 2023."
 
 msgctxt "dialogue"
-msgid "Et toi, t’as réussi à faire lire une note de bas de page à tout un chat."
-msgstr "And you got an entire chat to read the fine print."
+msgid "Et en décembre 2024, quelle proportion était en accès ouvert ?"
+msgstr "And in December 2024, what share was open access?"
 
 msgctxt "dialogue"
-msgid "Merci le chat ! Avant de partager un sondage, cherchez la question. À la prochaine !"
-msgstr "Thanks, chat! Before you share a poll, find the question. See you next time!"
+msgid "On est à 67 %. Donc, environ deux sur trois ont été…"
+msgstr "It says 67%. So about two in three were…"
+
+msgctxt "dialogue"
+msgid "Attends, attends. Quel verbe tu allais employer ?"
+msgstr "Wait, wait. What verb were you about to use?"
+
+msgctxt "dialogue"
+msgid "« Lues ». Oh, mince. Je viens d’inventer tout un lectorat avec un verbe."
+msgstr "“Read.” Oh no. I just invented an entire readership with one verb."
+
+msgctxt "dialogue"
+msgid "On pouvait les lire. Pour savoir qui les a lues, il faut une autre enquête."
+msgstr "People could read them. To find out who actually did, we need another survey."
+
+msgctxt "dialogue"
+msgid "Merci, Jules. Je remplace « lues » par « accessibles » sur le bandeau."
+msgstr "Thanks, Jules. I’m changing “read” to “accessible” on the banner."
+
+msgctxt "dialogue"
+msgid "Là, on commence à répondre à Mina."
+msgstr "Now we’re getting somewhere with Mina’s question."
+
+msgctxt "dialogue"
+msgid "(Dernière vérification. Il me faut le relevé d’accès aux publications de 2023.)"
+msgstr "(One last check. I need the access figures for papers published in 2023.)"
+
+msgctxt "dialogue"
+msgid "Mina demande si elle pourra lire les travaux depuis chez elle."
+msgstr "Mina asks whether she’ll be able to read the research from home."
+
+msgctxt "dialogue"
+msgid "Justement, j’ai préparé un bandeau. « Deux publications sur trois ont été lues hors des labos. »"
+msgstr "I’ve got a banner ready. “Two in three publications have been read outside the lab.”"
+
+msgctxt "dialogue"
+msgid "Attends ! Avant de diffuser ça, tu me montres ce que le baromètre a vraiment compté ?"
+msgstr "Wait! Before that goes live, will you show me what the Open Science Monitor actually counted?"
+
+msgctxt "dialogue"
+msgid "Prenons la vidéo la plus vue du quartier. L’algorithme a déjà fait la consultation !"
+msgstr "Take the neighbourhood’s most watched video. The algorithm’s done the consultation for us!"
+
+msgctxt "dialogue"
+msgid "Imagine quelqu’un qui passe deux heures dans le bus."
+msgstr "Imagine someone who spends two hours on the bus."
+
+msgctxt "dialogue"
+msgid "Je parie que sa vidéo marcherait bien."
+msgstr "I bet their video would do well."
+
+msgctxt "dialogue"
+msgid "Et si cette personne n’a jamais filmé son trajet ?"
+msgstr "What if they’ve never filmed the journey?"
+
+msgctxt "dialogue"
+msgid "(Deux heures de bus, zéro seconde dans le fil. On pourrait passer à côté.)"
+msgstr "(Two hours on a bus, zero seconds in the feed. We could miss it entirely.)"
+
+msgctxt "dialogue"
+msgid "Mina propose une question sur les loyers. On pourrait commencer par la lire ensemble."
+msgstr "Mina suggests a question about rent. We could start by reading it together."
+
+msgctxt "dialogue"
+msgid "Qu’est-ce que tu voudrais tester ?"
+msgstr "What would you like to test?"
+
+msgctxt "dialogue"
+msgid "Si on comprend tous la même chose quand on la lit. Sinon, on la reformule avec le quartier."
+msgstr "Whether we all understand it the same way. If we don’t, we rewrite it with the neighbours."
+
+msgctxt "dialogue"
+msgid "Et le mois suivant, on recommence à zéro ?"
+msgstr "And next month, back to square one?"
+
+msgctxt "dialogue"
+msgid "On revient leur montrer ce qu’on a changé grâce à eux et pourquoi."
+msgstr "We come back and show them what we changed thanks to them and why."
+
+msgctxt "dialogue"
+msgid "Et on prévoit de les défrayer. Le jeudi soir aussi, leur temps a de la valeur."
+msgstr "And we budget for their expenses. Their time counts on Thursday evenings too."
+
+msgctxt "dialogue"
+msgid "On présente nos conclusions et on vote à main levée."
+msgstr "We present our conclusions and take a show of hands."
+
+msgctxt "dialogue"
+msgid "Et qu’est-ce qu’on publie ensuite ?"
+msgstr "And what do we publish afterwards?"
+
+msgctxt "dialogue"
+msgid "Le résultat, avec la mention « validé scientifiquement » !"
+msgstr "Our findings, stamped “scientifically validated”!"
+
+msgctxt "dialogue"
+msgid "Si j’ai raté mon calcul, il faut combien de mains levées pour qu’il tombe juste ?"
+msgstr "If I got my maths wrong, how many hands would it take to make it right?"
+
+msgctxt "dialogue"
+msgid "(On peut voter sur une priorité. Pour vérifier un calcul, il faut le refaire.)"
+msgstr "(We can vote on a priority. To check a calculation, we have to do it again.)"
+
+msgctxt "dialogue"
+msgid "(Une heure, ça file vite. Comment leur donner vraiment prise sur l’enquête ?)"
+msgstr "(An hour goes fast. How can we give them a real say in the survey?)"
+
+msgctxt "dialogue"
+msgid "La fac nous prête une salle le jeudi soir. Dans le budget, j’ai encore une heure par mois."
+msgstr "The university can lend us a room on Thursday evenings. I’ve got one hour a month left in the budget."
+
+msgctxt "dialogue"
+msgid "On en fait quoi, avec Mina et les gens du quartier ?"
+msgstr "What shall we do with it, with Mina and the neighbours?"
+
+msgctxt "dialogue"
+msgid "Voici un bilan de la recherche française. On devrait pouvoir vérifier ton quart."
+msgstr "Here’s a report on French research. We should be able to check your quarter."
+
+msgctxt "dialogue"
+msgid "Tu peux isoler l’appel générique de 2024 ?"
+msgstr "Can you pick out the 2024 generic call?"
+
+msgctxt "dialogue"
+msgid "Je vois un montant global…"
+msgstr "I can see an overall amount…"
+
+msgctxt "dialogue"
+msgid "Et pour cet appel en particulier, combien de projets ont été retenus ?"
+msgstr "And for this call in particular, how many projects were selected?"
+
+msgctxt "dialogue"
+msgid "(J’ai pris le bilan général. Il fallait celui de la sélection de l’ANR.)"
+msgstr "(I grabbed the general report. I needed the ANR selection results.)"
+
+msgctxt "dialogue"
+msgid "Je viens d’ouvrir le bilan de l’ANR. Sur cet appel, 1 713 projets ont été retenus."
+msgstr "I’ve opened the ANR report. This call selected 1,713 projects."
+
+msgctxt "dialogue"
+msgid "Est-ce que mon « un sur quatre » tient encore debout ?"
+msgstr "Does my “one in four” still hold up?"
+
+msgctxt "dialogue"
+msgid "Oui, ça donne 24,4 %. Et les 811 millions concernent cet appel."
+msgstr "Yes, that works out to 24.4%. And the 811 million is for this call."
+
+msgctxt "dialogue"
+msgid "Tu peux en tirer quoi sur les contrats des équipes ?"
+msgstr "What can you tell from that about the teams’ contracts?"
+
+msgctxt "dialogue"
+msgid "Rien sur leur statut. Si tu veux un poste durable pour le suivi, ça va coûter combien ?"
+msgstr "Nothing about their employment status. How much would a permanent post for follow-up cost?"
+
+msgctxt "dialogue"
+msgid "Bonne question. Je défends ce poste, mais il me reste à chiffrer ma proposition."
+msgstr "Good question. I support that post, but I still need to cost my proposal."
+
+msgctxt "dialogue"
+msgid "Une seconde. C’est un projet sur quatre. Pour parler d’emplois stables, il me manque deux choses."
+msgstr "One second. That’s one project in four. To talk about stable jobs I need two more things."
+
+msgctxt "dialogue"
+msgid "Mon carnet de comptes est ouvert. Qu’est-ce que tu cherches ?"
+msgstr "My books are open. What are you looking for?"
+
+msgctxt "dialogue"
+msgid "Les contrats de l’équipe et les crédits que le labo retrouve chaque année."
+msgstr "The team’s contracts and the funding the lab can count on each year."
+
+msgctxt "dialogue"
+msgid "Voilà. Un projet peut payer l’enquête de départ."
+msgstr "Exactly. A project can pay for the initial survey."
+
+msgctxt "dialogue"
+msgid "Et dix ans plus tard, qui a encore le numéro des étudiants ?"
+msgstr "And ten years later, who still has the students’ numbers?"
+
+msgctxt "dialogue"
+msgid "C’est ça ! Qui aura pu garder le contact avec eux ?"
+msgstr "Exactly! Who’s been able to stay in touch?"
+
+msgctxt "dialogue"
+msgid "Le chat, imaginez quatre labos côte à côte. Dans trois d’entre eux, on éteint la lumière !"
+msgstr "Chat, picture four labs in a row. In three of them, the lights go out!"
+
+msgctxt "dialogue"
+msgid "Dans mon labo, on a déposé deux projets."
+msgstr "My lab submitted two projects."
+
+msgctxt "dialogue"
+msgid "Si l’un des deux passe, tu ferais quoi à ma place ?"
+msgstr "If one gets through, what would you do in my shoes?"
+
+msgctxt "dialogue"
+msgid "J’allumerais…"
+msgstr "I’d switch on…"
+
+msgctxt "dialogue"
+msgid "Quelle moitié de la pièce ?"
+msgstr "Which half of the room?"
+
+msgctxt "dialogue"
+msgid "(J’ai compté deux labos pour deux dossiers qui sortent du même bureau.)"
+msgstr "(I counted two labs for two applications from the same office.)"
+
+msgctxt "dialogue"
+msgid "(Un projet sur quatre… Gare à ce que je vais compter. Des labos, des projets ou des postes ?)"
+msgstr "(One in four… Careful what I count here. Labs, projects or jobs?)"
+
+msgctxt "dialogue"
+msgid "En 2024, l’appel générique de l’ANR a retenu à peu près un projet sur quatre."
+msgstr "In 2024 the French National Research Agency’s generic call selected roughly one project in four."
+
+msgctxt "dialogue"
+msgid "Moi, je voudrais suivre ces étudiants pendant dix ans. Pour ça, il me faut des crédits réguliers."
+msgstr "I’d like to follow these students for ten years. That takes steady funding."
+
+msgctxt "dialogue"
+msgid "Je veux bien, mais avec quel temps, quel argent et quelle équipe ?"
+msgstr "I’m in, but where do we find the time, the money and the team?"
+
+msgctxt "dialogue"
+msgid "Tu viens de me faire sursauter. C’est mot pour mot ce que me demande la personne qui fait tourner mon labo."
+msgstr "You made me jump. That’s exactly what the person who keeps my lab running asks me."
+
+msgctxt "dialogue"
+msgid "Mina écrit qu’elle a refusé une prépa faute de logement. Elle veut bien le raconter en amphi."
+msgstr "Mina says she turned down a prep place because she couldn’t find housing. She’d tell your class about it."
+
+msgctxt "dialogue"
+msgid "Et si on lui proposait aussi d’écrire les questions de l’enquête avec nous ?"
+msgstr "What if we also asked her to help us write the survey questions?"
+
+msgctxt "dialogue"
+msgid "Regarde, j’ai retrouvé des écarts entre les deux milieux."
+msgstr "Look, I found gaps between the two backgrounds."
+
+msgctxt "dialogue"
+msgid "On peut suivre les nouveaux bacheliers de 2024 ?"
+msgstr "Can we follow the students who finished school in 2024?"
+
+msgctxt "dialogue"
+msgid "On a les deux groupes, c’est déjà ça…"
+msgstr "We’ve got both groups, that’s a start…"
+
+msgctxt "dialogue"
+msgid "Mais où se sont-ils inscrits après le bac ?"
+msgstr "But where did they enrol after leaving school?"
+
+msgctxt "dialogue"
+msgid "(Ma page s’arrête juste avant la réponse qu’il me faut.)"
+msgstr "(My page stops just short of the answer I need.)"
+
+msgctxt "dialogue"
+msgid "Voilà les inscriptions de 2024. On compare les inscrits de chaque milieu, d’accord ?"
+msgstr "Here are the 2024 enrolments. We’re comparing those enrolled within each background, agreed?"
+
+msgctxt "dialogue"
+msgid "D’accord. Quelle part va en prépa ?"
+msgstr "Agreed. What share goes into preparatory classes?"
+
+msgctxt "dialogue"
+msgid "Chez les enfants de cadres, 14,1 %. Chez les enfants d’ouvriers, 4,1 %."
+msgstr "Among managers’ children it’s 14.1%. Among manual workers’ children it’s 4.1%."
+
+msgctxt "dialogue"
+msgid "Alors si j’écris « choix des élèves » en dessous…"
+msgstr "So if I write “students’ choices” underneath…"
+
+msgctxt "dialogue"
+msgid "Attends ! Tu as leurs vœux et les offres qu’ils ont reçues ? Moi, je ne les ai pas."
+msgstr "Wait! Do you have their preferences and the offers they got? I don’t."
+
+msgctxt "dialogue"
+msgid "Moi non plus. J’efface « choix ». On va écrire « inscriptions »."
+msgstr "Neither do I. I’ll erase “choices”. Let’s write “enrolments”."
+
+msgctxt "dialogue"
+msgid "Les élèves ont voté avec leurs pieds. Les inscriptions nous disent ce qu’ils préfèrent."
+msgstr "Students voted with their feet. Enrolments tell us what they prefer."
+
+msgctxt "dialogue"
+msgid "C’est une jolie formule. Je peux te poser une question personnelle ?"
+msgstr "Nice turn of phrase. May I ask you a personal question?"
+
+msgctxt "dialogue"
+msgid "Vas-y, tant que c’est pas mon vote…"
+msgstr "Go on, as long as it’s not about my vote…"
+
+msgctxt "dialogue"
+msgid "Dis-moi, la place que tu as acceptée, c’était toujours ton premier choix ?"
+msgstr "Tell me, was the place you accepted always your first choice?"
+
+msgctxt "dialogue"
+msgid "(Ah. La place qu’on accepte peut très bien être son deuxième choix.)"
+msgstr "(Ah. The place you accept could easily be your second choice.)"
+
+msgctxt "dialogue"
+msgid "L’écart est là dès l’entrée. Les jurys de prépa en sont responsables."
+msgstr "The gap’s there at entry. Prep school admissions panels are responsible."
+
+msgctxt "dialogue"
+msgid "Je te confie un jury. Tu as tous les dossiers devant toi."
+msgstr "You’re on a panel. Every application is in front of you."
+
+msgctxt "dialogue"
+msgid "Très bien, je les examine."
+msgstr "All right, I’ll review them."
+
+msgctxt "dialogue"
+msgid "Quelle décision prends-tu sur le dossier que personne n’a osé t’envoyer ?"
+msgstr "What do you decide about the application someone never dared to send you?"
+
+msgctxt "dialogue"
+msgid "(J’accuse le jury sans même savoir qui a postulé.)"
+msgstr "(I’m blaming the panel without even knowing who applied.)"
+
+msgctxt "dialogue"
+msgid "Je remonterais au lycée. Déjà, qui s’imagine en prépa ?"
+msgstr "I’d go back to secondary school. Who can even picture themselves in a prep class?"
+
+msgctxt "dialogue"
+msgid "Et parmi ceux qui y pensent ?"
+msgstr "And among those who can?"
+
+msgctxt "dialogue"
+msgid "Qui dépose un dossier ? Qui reçoit une offre ?"
+msgstr "Who applies? Who gets an offer?"
+
+msgctxt "dialogue"
+msgid "Et une fois la lettre en main, qui peut se payer une chambre sur place ?"
+msgstr "And once they have that letter, who can afford a room nearby?"
+
+msgctxt "dialogue"
+msgid "Ah, voilà qui change tout ! Une aide au logement et une réforme de la sélection ne lèvent pas le même obstacle."
+msgstr "That changes things! Housing aid and admissions reform tackle different obstacles."
+
+msgctxt "dialogue"
+msgid "(J’ai la liste des inscrits. Il faudrait pouvoir rembobiner…)"
+msgstr "(I have the enrolment list. If only I could rewind…)"
+
+msgctxt "dialogue"
+msgid "Après le bac, les enfants de cadres vont plus souvent en prépa que les enfants d’ouvriers."
+msgstr "After school, managers’ children enter preparatory classes more often than manual workers’ children."
+
+msgctxt "dialogue"
+msgid "Si tu voulais comprendre où se fait le tri, tu irais voir à quel moment ?"
+msgstr "If you wanted to find out where the sorting happens, when would you start looking?"
+
+msgctxt "dialogue"
+msgid "J’ai une page qui va nous permettre de vérifier tes chiffres."
+msgstr "I’ve got a page we can use to check your figures."
+
+msgctxt "dialogue"
+msgid "On y voit le diplôme le plus élevé des 25 à 44 ans ?"
+msgstr "Does it show the highest qualification held by 25 to 44-year-olds?"
+
+msgctxt "dialogue"
+msgid "Je vois des étudiants inscrits…"
+msgstr "I can see students enrolled…"
+
+msgctxt "dialogue"
+msgid "Et leur diplôme, ils l’ont déjà obtenu ?"
+msgstr "And have they actually earned their degree yet?"
+
+msgctxt "dialogue"
+msgid "(Je suis à l’entrée de la fac alors que je cherche ce qu’ils ont obtenu à la sortie.)"
+msgstr "(I’m at the university entrance when I need to know what they left with.)"
+
+msgctxt "dialogue"
+msgid "Je vérifie d’abord tes arrondis dans le tableau de l’Insee. On a bien 38,2 % et 6,4 %."
+msgstr "First I’ll check your rounding against the INSEE table. It does say 38.2% and 6.4%."
+
+msgctxt "dialogue"
+msgid "Ah, je respire !"
+msgstr "That’s a relief!"
+
+msgctxt "dialogue"
+msgid "Pas si vite. Pose le doigt sur l’année qui te sert de point de comparaison."
+msgstr "Not so fast. Put your finger on the year you’re comparing it with."
+
+msgctxt "dialogue"
+msgid "Voilà 2023. Et avant…"
+msgstr "Here’s 2023. And before that…"
+
+msgctxt "dialogue"
+msgid "Oh. Il n’y a qu’une année !"
+msgstr "Oh. There’s only one year!"
+
+msgctxt "dialogue"
+msgid "Alors, comment peux-tu lire dans ce tableau que le tri s’accentue ?"
+msgstr "Then how can you tell from this table that the sorting is getting more pronounced?"
+
+msgctxt "dialogue"
+msgid "J’ai présenté ma thèse comme un résultat du tableau. Tu garderas ma correction dans le clip ?"
+msgstr "I passed off my argument as a finding from the table. Will you keep my correction in the clip?"
+
+msgctxt "dialogue"
+msgid "Les quatre mots, Jules… Je peux les couper maintenant ?"
+msgstr "That word, Jules… Can I cut it now?"
+
+msgctxt "dialogue"
+msgid "Je veux bien entendre ta version."
+msgstr "Let’s hear your version."
+
+msgctxt "dialogue"
+msgid "Le supérieur sert à trier les places dans la société. J’ai enlevé « de plus en plus »."
+msgstr "Higher education is used to sort people into their place in society. I cut “increasingly”."
+
+msgctxt "dialogue"
+msgid "Tu gardes les chiffres, pourtant ?"
+msgstr "But you’re keeping the figures?"
+
+msgctxt "dialogue"
+msgid "Oui. Tu m’as donné une photo de 2023. Pour voir si ça empire, il me manque le film."
+msgstr "Yes. You gave me a snapshot of 2023. To see if it’s getting worse, I need the film."
+
+msgctxt "dialogue"
+msgid "Bien vu. Je dois comparer plusieurs générations avant de dire que l’écart se creuse."
+msgstr "Good catch. I need to compare generations before I can say the gap is widening."
+
+msgctxt "dialogue"
+msgid "Tes 6 et 38 %, c’est forcément pour tous les diplômés du supérieur."
+msgstr "Your 6% and 38% have to cover everyone with a higher education qualification."
+
+msgctxt "dialogue"
+msgid "Essaie de descendre jusqu’au bas du tableau."
+msgstr "Try scrolling to the bottom of the table."
+
+msgctxt "dialogue"
+msgid "Je suis sur la dernière ligne."
+msgstr "I’m on the last row."
+
+msgctxt "dialogue"
+msgid "Que lis-tu juste à gauche des deux chiffres ?"
+msgstr "What does it say just to the left of those figures?"
+
+msgctxt "dialogue"
+msgid "(Bac +5 ou plus. Il a lu la bonne ligne, et moi j’ai contesté les yeux fermés.)"
+msgstr "(Master’s level or higher. He read the right row and I objected with my eyes shut.)"
+
+msgctxt "dialogue"
+msgid "(L’écart a de quoi inquiéter. Mais est-ce qu’on l’a vu grandir ?)"
+msgstr "(That gap is worrying. But have we seen it grow?)"
+
+msgctxt "dialogue"
+msgid "En France, en 2023, parmi les 25 à 44 ans, qui avait au moins un bac +5 ?"
+msgstr "In France in 2023, who among 25 to 44-year-olds held a master’s degree or higher?"
+
+msgctxt "dialogue"
+msgid "Environ 38 % des enfants de ménages à dominante cadre ou intermédiaire."
+msgstr "About 38% of children from mainly managerial or intermediate occupation households."
+
+msgctxt "dialogue"
+msgid "Et du côté des ménages à dominante ouvrière ou inactive n’ayant jamais travaillé ?"
+msgstr "And in households mainly made up of manual workers or inactive people who’ve never worked?"
+
+msgctxt "dialogue"
+msgid "On tombe à environ 6 %. C’est cet écart qui me préoccupe."
+msgstr "It drops to about 6%. That gap worries me."
+
+msgctxt "dialogue"
+msgid "« Le supérieur sert de plus en plus à trier les places dans la société. » Je reconnais ta voix."
+msgstr "“Higher education is increasingly used to sort people into their place in society.” I know that voice."
+
+msgctxt "dialogue"
+msgid "C’est bien moi. Et j’entends déjà les quatre mots que j’aurais dû surveiller."
+msgstr "That’s me. And I can already hear the word I should’ve been careful with."
+
+msgctxt "dialogue"
+msgid "Mina propose de faire le test sur une de tes propres phrases."
+msgstr "Mina suggests trying this on one of your own sentences."
+
+msgctxt "dialogue"
+msgid "Maintenant ? Oh, je suis curieux. Laquelle a-t-elle choisie ?"
+msgstr "Right now? Oh, I’m curious. Which one did she pick?"
+
+msgctxt "dialogue"
+msgid "On coupe mon générique."
+msgstr "We cut my intro."
+
+msgctxt "dialogue"
+msgid "Quoi ? Mais j’aimais bien ta musique !"
+msgstr "What? I liked your music!"
+
+msgctxt "dialogue"
+msgid "Moi aussi. À la place, ta réserve en sous-titre et ma meilleure objection."
+msgstr "So did I. Instead, your caveat goes in the subtitles, and my strongest objection stays in."
+
+msgctxt "dialogue"
+msgid "Et le chrono ?"
+msgstr "And the running time?"
+
+msgctxt "dialogue"
+msgid "Vingt secondes pile, avec le désaccord et ses raisons."
+msgstr "Twenty seconds on the dot, with the disagreement and the reasons for it."
+
+msgctxt "dialogue"
+msgid "Premier vrai sacrifice de la soirée. Adieu, petite musique…"
+msgstr "Our first real sacrifice of the evening. Farewell, little tune…"
+
+msgctxt "dialogue"
+msgid "Pour tenir en vingt secondes, je coupe ta réserve. Je mets le cours complet en lien."
+msgstr "To fit twenty seconds I’ll cut your caveat. I’ll link the full lecture."
+
+msgctxt "dialogue"
+msgid "Disons que dans le cours, je parle des volontaires."
+msgstr "Let’s say in the lecture I’m talking about volunteers."
+
+msgctxt "dialogue"
+msgid "Dans le clip, ça devient « tout le monde ». Lequel des deux va circuler ?"
+msgstr "In the clip it turns into “everyone”. Which version will get shared?"
+
+msgctxt "dialogue"
+msgid "Le clip, sans doute…"
+msgstr "The clip, probably…"
+
+msgctxt "dialogue"
+msgid "(Un lien sous la vidéo ne répare pas une phrase fausse dans la vidéo.)"
+msgstr "(A link below the video doesn’t fix a false statement in it.)"
+
+msgctxt "dialogue"
+msgid "Je passe en boucle le moment où on se coupe la parole."
+msgstr "I’ll loop the bit where we talk over each other."
+
+msgctxt "dialogue"
+msgid "Ah, celui où tu dis « mais » et moi « attends » ?"
+msgstr "Ah, where you say “but” and I say “wait”?"
+
+msgctxt "dialogue"
+msgid "Parfait, les deux camps sont dans la vidéo !"
+msgstr "Perfect, both sides are in the video!"
+
+msgctxt "dialogue"
+msgid "Et quelqu’un qui la découvre saura sur quoi on se dispute ?"
+msgstr "Will a first-time viewer know what we’re arguing about?"
+
+msgctxt "dialogue"
+msgid "(J’ai gardé la dispute et coupé le sujet. Joli montage.)"
+msgstr "(I kept the argument and cut the issue. Nice editing.)"
+
+msgctxt "dialogue"
+msgid "(Je ne choisis pas ce qui défile chez lui. Mais les ciseaux, c’est moi qui les tiens.)"
+msgstr "(I don’t choose what goes into his feed. I do hold the scissors, though.)"
+
+msgctxt "dialogue"
+msgid "Mina a résumé mon cours en vingt secondes. Son clip tourne en boucle dans ma bulle."
+msgstr "Mina summed up my lecture in twenty seconds. Her clip is everywhere in my bubble."
+
+msgctxt "dialogue"
+msgid "Et le mien, où je te critique ?"
+msgstr "And mine, where I challenge you?"
+
+msgctxt "dialogue"
+msgid "Jamais vu. Comment faire court sans enfermer le public dans la version qui lui plaît ?"
+msgstr "Never seen it. How do we keep it brief without trapping people in the version they like?"
+
+msgctxt "dialogue"
+msgid "J’ai un chiffre pour ton effet d’entraînement."
+msgstr "I’ve got a number for that bandwagon effect."
+
+msgctxt "dialogue"
+msgid "Avant le chiffre, une question. Qui a attribué le premier vote ?"
+msgstr "Before the number, a question. Who gave the first vote?"
+
+msgctxt "dialogue"
+msgid "Je cherche dans le protocole…"
+msgstr "I’m checking the procedure…"
+
+msgctxt "dialogue"
+msgid "Et qui s’est assuré qu’il était attribué au hasard ?"
+msgstr "And who made sure it was assigned at random?"
+
+msgctxt "dialogue"
+msgid "(Aucun vote ici. Où est passée l’expérience sur les notes ?)"
+msgstr "(No votes here. Where’s that experiment on ratings?)"
+
+msgctxt "dialogue"
+msgid "Sur un site d’actualité, des chercheurs ont justement distribué un premier vote positif au hasard."
+msgstr "On a news site, researchers actually handed out an initial upvote at random."
+
+msgctxt "dialogue"
+msgid "Au hasard ? Alors on peut comparer les notes à la fin !"
+msgstr "At random? Then we can compare the final scores!"
+
+msgctxt "dialogue"
+msgid "Oui. Ce petit coup de pouce a fait monter la note finale de 25 % en moyenne."
+msgstr "Yes. That little boost raised the final score by 25% on average."
+
+msgctxt "dialogue"
+msgid "Un seul vote a fait ça ? Je vais devoir corriger mon exemple."
+msgstr "One vote did that? I’ll have to revise my example."
+
+msgctxt "dialogue"
+msgid "On tente l’expérience ici ?"
+msgstr "Shall we try the experiment here?"
+
+msgctxt "dialogue"
+msgid "Volontiers. Là-bas, ils ont mesuré un effet sur les notes. Ici, on a une hypothèse à tester."
+msgstr "Gladly. They measured an effect on scores there. Here we have a hypothesis to test."
+
+msgctxt "dialogue"
+msgid "On a prévu une voix par compte. Chaque avis est donc indépendant."
+msgstr "We have one vote per account. So every opinion is independent."
+
+msgctxt "dialogue"
+msgid "Mettons que je sois le deuxième à voter."
+msgstr "Let’s say I’m the second person to vote."
+
+msgctxt "dialogue"
+msgid "Je peux voir le choix du premier avant de cliquer ?"
+msgstr "Can I see the first person’s choice before I click?"
+
+msgctxt "dialogue"
+msgid "Oui, mais tu ne peux cliquer qu’une fois…"
+msgstr "Yes, but you only get one click…"
+
+msgctxt "dialogue"
+msgid "(Ma règle empêche les doublons. Elle n’empêche personne de suivre son voisin.)"
+msgstr "(My rule stops duplicate votes. It doesn’t stop anyone following their neighbour.)"
+
+msgctxt "dialogue"
+msgid "Au prochain sondage, on masque le score jusqu’à la fin."
+msgstr "Next poll, we hide the score until the end."
+
+msgctxt "dialogue"
+msgid "Même pour toi ?"
+msgstr "Even from you?"
+
+msgctxt "dialogue"
+msgid "Même moi, je saurai pas quel camp applaudir."
+msgstr "Even I won’t know which side to cheer for."
+
+msgctxt "dialogue"
+msgid "Ça enlève un indice visible. Il en reste un, juste sous ton nez."
+msgstr "That removes one visible clue. There’s another right under your nose."
+
+msgctxt "dialogue"
+msgid "Sous mon… Ah, mon sourire quand je pose la question ?"
+msgstr "Under my… Oh, my smile when I ask the question?"
+
+msgctxt "dialogue"
+msgid "Exactement celui que tu fais là !"
+msgstr "Exactly the one you’re wearing now!"
+
+msgctxt "dialogue"
+msgid "(J’adore tous ces pouces levés. Ça ne veut pas dire que chacun a décidé dans son coin.)"
+msgstr "(I love all those thumbs up. That doesn’t mean everyone decided independently.)"
+
+msgctxt "dialogue"
+msgid "Tiens, tu viens d’épingler un « bien dit ». Regarde la rafale qui suit !"
+msgstr "Look, you just pinned a “well said”. See the flurry that followed?"
+
+msgctxt "dialogue"
+msgid "Tu crois que le premier a pu entraîner les autres ?"
+msgstr "Could the first one have encouraged the rest?"
+
+msgctxt "dialogue"
+msgid "J’ai retrouvé des données sur les habitudes du public."
+msgstr "I’ve found some data on audience habits."
+
+msgctxt "dialogue"
+msgid "Quelle question porte sur la proximité qu’on ressent ?"
+msgstr "Which question asks how close people feel?"
+
+msgctxt "dialogue"
+msgid "On pourrait regarder la fréquence…"
+msgstr "We could look at frequency…"
+
+msgctxt "dialogue"
+msgid "On peut regarder quelqu’un souvent sans jamais se sentir proche de lui, tu sais."
+msgstr "You can watch someone often without ever feeling close to them, you know."
+
+msgctxt "dialogue"
+msgid "(Il me faut une question sur le lien avec un créateur. Ce document ne la pose pas.)"
+msgstr "(I need a question about a connection to a creator. This document doesn’t ask one.)"
+
+msgctxt "dialogue"
+msgid "Pew a demandé à des adultes américains s’ils ressentaient un lien personnel avec un influenceur."
+msgstr "Pew asked US adults whether they felt a personal connection to an influencer."
+
+msgctxt "dialogue"
+msgid "À tous les adultes ?"
+msgstr "All adults?"
+
+msgctxt "dialogue"
+msgid "À ceux qui s’informent régulièrement auprès de ces influenceurs. Tu parierais sur combien ?"
+msgstr "Those who regularly get news from these influencers. Care to take a guess?"
+
+msgctxt "dialogue"
+msgid "Vu la vitesse à laquelle Mina te répond, je dirais la majorité."
+msgstr "Given how quickly Mina replies to you, I’d say a majority."
+
+msgctxt "dialogue"
+msgid "Ils sont 31 % à ressentir ce lien."
+msgstr "It’s 31% who feel that connection."
+
+msgctxt "dialogue"
+msgid "Ah ! Je retire mon pari. Et ça laisse Mina tout à fait libre de penser ce qu’elle veut."
+msgstr "Ah! I withdraw my bet. And that leaves Mina quite free to think whatever she likes."
+
+msgctxt "dialogue"
+msgid "Elle me voit des heures chaque semaine. Moi, je lis deux de ses messages au passage."
+msgstr "She watches me for hours every week. I catch a couple of her messages as they go by."
+
+msgctxt "dialogue"
+msgid "Alors, ce lien, tu le qualifierais comment ?"
+msgstr "So how would you describe that relationship?"
+
+msgctxt "dialogue"
+msgid "On dit « parasocial », je crois. Ça peut compter pour elle même si c’est très déséquilibré."
+msgstr "Parasocial, I think it’s called. It can matter to her even if it’s very one-sided."
+
+msgctxt "dialogue"
+msgid "Et quand tu lui recommandes quelque chose ?"
+msgstr "And when you recommend something to her?"
+
+msgctxt "dialogue"
+msgid "Ça me donne une sacrée raison de peser mes mots."
+msgstr "That gives me a very good reason to choose my words carefully."
+
+msgctxt "dialogue"
+msgid "Mina pourrait voter à ma place. À force, on pense pareil !"
+msgstr "Mina could vote for me. By now we think alike!"
+
+msgctxt "dialogue"
+msgid "Ah, elle te répond. Tu veux lire son message ?"
+msgstr "Oh, she’s replied. Care to read her message?"
+
+msgctxt "dialogue"
+msgid "« Surtout pas. » Ah."
+msgstr "“Absolutely not.” Oh."
+
+msgctxt "dialogue"
+msgid "Elle te connaît assez bien pour te contredire avant même la fin de ta phrase."
+msgstr "She knows you well enough to disagree before you’ve even finished speaking."
+
+msgctxt "dialogue"
+msgid "(Elle connaît mes réponses par cœur. Ça ne veut pas dire qu’elle les partage.)"
+msgstr "(She knows my answers by heart. Doesn’t mean she agrees with them.)"
+
+msgctxt "dialogue"
+msgid "(Son pseudo, sa recette de crêpes… Pour le reste, ça va être vite vu.)"
+msgstr "(Her username, her pancake recipe… It’s a pretty short list.)"
+
+msgctxt "dialogue"
+msgid "Incroyable. Elle arrive même à lire tes silences. Et toi, qu’est-ce que tu sais d’elle ?"
+msgstr "Amazing. She can even read your silences. What do you know about her?"
+
+msgctxt "dialogue"
+msgid "Regarde le chat. « Je savais que tu dirais ça. » Tu n’avais même pas encore répondu !"
+msgstr "Look at chat. “I knew you’d say that.” You hadn’t even answered yet!"
+
+msgctxt "dialogue"
+msgid "Ça, c’est Mina. Elle est là depuis le premier direct."
+msgstr "That’s Mina. She’s been here since the first stream."
+
+msgctxt "dialogue"
+msgid "Je garde mon avis et je publie mes critères. Il va falloir écrire tout petit sur la miniature."
+msgstr "I keep my opinion and publish my criteria. That’s going to mean tiny print on the thumbnail."
+
+msgctxt "dialogue"
+msgid "On m’a dit qu’il y avait de la place sous la vidéo aussi."
+msgstr "I hear there’s some room under the video too."
+
+msgctxt "dialogue"
+msgid "Je te propose de regarder un cas où on a vérifié le résultat."
+msgstr "Let’s look at a case where someone checked the result."
+
+msgctxt "dialogue"
+msgid "Voilà la première équipe. Où est la seconde ?"
+msgstr "There’s the first team. Where’s the second?"
+
+msgctxt "dialogue"
+msgid "Peut-être à la fin, dans les références…"
+msgstr "Maybe at the end, in the references…"
+
+msgctxt "dialogue"
+msgid "Je voudrais juste savoir qui a refait le test."
+msgstr "I’d just like to know who repeated the test."
+
+msgctxt "dialogue"
+msgid "(J’ai trouvé une étude. Ce que je cherche, c’est une réplication.)"
+msgstr "(I found a study. What I need is a replication.)"
+
+msgctxt "dialogue"
+msgid "J’aimerais te montrer ce qui s’est passé quand on a refait les tests de cent études en psychologie."
+msgstr "Let me show you what happened when researchers repeated the tests in a hundred psychology studies."
+
+msgctxt "dialogue"
+msgid "Avant de recommencer, combien avaient un résultat significatif ?"
+msgstr "Before they repeated them, how many had a significant result?"
+
+msgctxt "dialogue"
+msgid "Au départ, 97 %. Je te laisse découvrir le deuxième chiffre."
+msgstr "Originally, 97%. I’ll let you discover the second figure."
+
+msgctxt "dialogue"
+msgid "Seulement 36 % en répétant les tests ? Cet écart me surprend toujours."
+msgstr "Only 36% when they repeated the tests? That gap still surprises me."
+
+msgctxt "dialogue"
+msgid "C’est pour ça que je veux voir ta méthode. J’aimerais comprendre d’où peut venir un tel écart."
+msgstr "That’s why I want to see your method. I’d like to understand how a gap like that can arise."
+
+msgctxt "dialogue"
+msgid "Oui, cherchons ce qui a changé. Ce serait terrible de traiter tous les autres de fraudeurs !"
+msgstr "Yes, let’s find out what changed. Imagine accusing all the others of fraud!"
+
+msgctxt "dialogue"
+msgid "Avant de faire le moindre calcul, publie la liste des campus que tu retiens."
+msgstr "Before you run a single calculation, publish the list of campuses you’re including."
+
+msgctxt "dialogue"
+msgid "Tous les noms, par ordre alphabétique ?"
+msgstr "All the names, in alphabetical order?"
+
+msgctxt "dialogue"
+msgid "Surtout les critères. Pourquoi ceux-là ? Sur quoi tu t’appuies pour écarter les autres ?"
+msgstr "Above all, your criteria. Why those campuses? What rules the others out?"
+
+msgctxt "dialogue"
+msgid "Comme ça, une autre équipe peut reprendre l’analyse."
+msgstr "That way another team can run the analysis again."
+
+msgctxt "dialogue"
+msgid "Et si vous tombez sur deux résultats différents ?"
+msgstr "And if the two teams get different results?"
+
+msgctxt "dialogue"
+msgid "On saura au moins par où commencer à chercher. J’aime bien ta question."
+msgstr "At least we’ll know where to start looking. I like your question."
+
+msgctxt "dialogue"
+msgid "Tu nous as dit ce que tu défends. Côté biais, ça me suffit."
+msgstr "You told us what you stand for. That settles the bias issue for me."
+
+msgctxt "dialogue"
+msgid "Et si je laisse de côté quelques campus ?"
+msgstr "And if I leave out a few campuses?"
+
+msgctxt "dialogue"
+msgid "Lesquels, par exemple ?"
+msgstr "Which ones, for instance?"
+
+msgctxt "dialogue"
+msgid "Ceux où mon idée fonctionne le moins bien. Ma déclaration te suffit toujours ?"
+msgstr "The ones where my idea works worst. Is my disclosure still enough?"
+
+msgctxt "dialogue"
+msgid "(Je sais ce qu’il pense. Je ne sais rien de la façon dont il a choisi ses campus.)"
+msgstr "(I know what he thinks. I know nothing about how he chose his campuses.)"
+
+msgctxt "dialogue"
+msgid "(Il vient de poser ma question mieux que moi. Comment mettre son résultat à l’épreuve ?)"
+msgstr "(He just put my question better than I could. How do we test his findings?)"
+
+msgctxt "dialogue"
+msgid "Laisse-moi deviner ce que tu hésitais à me demander."
+msgstr "Let me guess what you were hesitant to ask me."
+
+msgctxt "dialogue"
+msgid "Si je milite pour la gratuité des études, comment est-ce que je peux encore l’étudier objectivement ?"
+msgstr "If I campaign for free tuition, how can I still study it objectively?"
+
+msgctxt "dialogue"
+msgid "J’ai une enquête qui devrait départager ces deux lectures."
+msgstr "I’ve got a survey that should settle which reading is right."
+
+msgctxt "dialogue"
+msgid "Je suis curieux. Tu peux me lire la première question ?"
+msgstr "I’m curious. Could you read me the first question?"
+
+msgctxt "dialogue"
+msgid "Sur les médias, il y a ce passage…"
+msgstr "There’s this passage on the media…"
+
+msgctxt "dialogue"
+msgid "Et où est-ce qu’on compare les deux attentes du public ?"
+msgstr "And where does it compare those two things the public wants?"
+
+msgctxt "dialogue"
+msgid "(Pas ici. Il me faut les deux questions, côte à côte.)"
+msgstr "(Nowhere on here. I need both questions side by side.)"
+
+msgctxt "dialogue"
+msgid "Attends, Jules. En 2021, le Reuters Institute a justement posé deux questions au public."
+msgstr "Hang on, Jules. In 2021 the Reuters Institute actually asked the public two questions."
+
+msgctxt "dialogue"
+msgid "Deux ? Sur ma diapo, je n’ai qu’une ligne."
+msgstr "Two? I’ve only got one line on my slide."
+
+msgctxt "dialogue"
+msgid "Là, 74 % souhaitent que les médias présentent plusieurs points de vue."
+msgstr "Here, 74% want the media to present several points of view."
+
+msgctxt "dialogue"
+msgid "Et si on demande aux médias de chercher à rester neutres sur tous les sujets ?"
+msgstr "And if the question is whether the media should try to stay neutral on every topic?"
+
+msgctxt "dialogue"
+msgid "On passe à 66 %. Tu tiens toujours à les mettre sur la même ligne ?"
+msgstr "It drops to 66%. Still want them on the same line?"
+
+msgctxt "dialogue"
+msgid "Oh ! J’ai confondu les deux questions dans mon cours."
+msgstr "Oh! I muddled the two questions in my lecture."
+
+msgctxt "dialogue"
+msgid "Je vais refaire cette diapo. Et dire à mon étudiante pourquoi."
+msgstr "I’ll redo that slide. And tell my student why."
+
+msgctxt "dialogue"
+msgid "Si elle réclame plusieurs voix, elle réclame forcément un journal neutre."
+msgstr "If she wants several voices, she must want a neutral paper."
+
+msgctxt "dialogue"
+msgid "Je signe un éditorial. Je cite honnêtement une objection à ma thèse."
+msgstr "I write an editorial. I give a fair account of an objection to my argument."
+
+msgctxt "dialogue"
+msgid "À quel moment mon texte cesse d’être un éditorial ?"
+msgstr "At what point does my piece stop being an editorial?"
+
+msgctxt "dialogue"
+msgid "Eh bien… tu donnes quand même ton avis à la fin."
+msgstr "Well… you still give your opinion at the end."
+
+msgctxt "dialogue"
+msgid "(On peut exposer le désaccord puis prendre position. J’ai confondu les deux attentes.)"
+msgstr "(You can set out the disagreement and then take a side. I confused the two expectations.)"
+
+msgctxt "dialogue"
+msgid "Imagine que demain, j’invite celle qui déteste ta tribune."
+msgstr "Imagine tomorrow I invite someone who hates your piece."
+
+msgctxt "dialogue"
+msgid "Ah ! Et tu lui laisses le micro combien de temps ?"
+msgstr "Ah! And how long does she get the mic?"
+
+msgctxt "dialogue"
+msgid "Assez pour expliquer ce qui la gêne. Tu crois que ça m’oblige à ne plus aimer ton texte ?"
+msgstr "Long enough to explain her objections. Does that mean I have to stop liking your piece?"
+
+msgctxt "dialogue"
+msgid "J’espère bien que non !"
+msgstr "I certainly hope it doesn’t!"
+
+msgctxt "dialogue"
+msgid "On peut donc écouter ses objections et garder un avis."
+msgstr "So we can hear her out and still have an opinion."
+
+msgctxt "dialogue"
+msgid "Tu sais, j’aimerais beaucoup l’entendre, moi aussi."
+msgstr "You know, I’d love to hear her too."
+
+msgctxt "dialogue"
+msgid "(Plusieurs voix dans le même journal… Est-ce qu’elle lui demande d’être neutre ?)"
+msgstr "(Several voices in one paper… Is she asking it to be neutral?)"
+
+msgctxt "dialogue"
+msgid "Une étudiante me disait qu’elle aime lire un journal engagé, mais qu’elle veut y entendre plusieurs voix."
+msgstr "A student told me she likes a paper that takes a stand, but wants to hear several voices in it."
+
+msgctxt "dialogue"
+msgid "Tu lui répondrais qu’elle se contredit ?"
+msgstr "Would you tell her she’s contradicting herself?"
+
+msgctxt "dialogue"
+msgid "Tant que mon vote est secret, personne ne peut me reprocher un parti pris."
+msgstr "As long as my vote’s secret, nobody can accuse me of taking sides."
+
+msgctxt "dialogue"
+msgid "Très bien, je ferme l’isoloir. On est en studio, maintenant."
+msgstr "Very well, I’ll draw the curtain on the polling booth. Back to the studio."
+
+msgctxt "dialogue"
+msgid "Qui a choisi le sujet de ce soir ?"
+msgstr "Who chose tonight’s topic?"
+
+msgctxt "dialogue"
+msgid "Moi… Je vois où tu veux en venir."
+msgstr "I did… I see where you’re going."
+
+msgctxt "dialogue"
+msgid "(Il me demande un choix de rédaction et moi, je lui sors ma carte d’électeur.)"
+msgstr "(He’s asking about an editorial choice and I’m waving my voter card.)"
+
+msgctxt "dialogue"
+msgid "Honnêtement ? Ton texte sur les frais d’inscription m’a convaincu."
+msgstr "Honestly? Your piece on tuition fees won me over."
+
+msgctxt "dialogue"
+msgid "Au point de m’inviter le lendemain ?"
+msgstr "Enough to invite me the next day?"
+
+msgctxt "dialogue"
+msgid "Oui, j’ai choisi quelqu’un qui me plaît. Mais il y a une question qui m’a fait hésiter."
+msgstr "Yes, I picked someone I like. But one question did give me pause."
+
+msgctxt "dialogue"
+msgid "Tu vas me la poser ?"
+msgstr "Are you going to ask me?"
+
+msgctxt "dialogue"
+msgid "Devant tout le monde. Le chat, si je l’oublie, vous me rappelez à l’ordre."
+msgstr "In front of everyone. Chat, hold me to it if I forget."
+
+msgctxt "dialogue"
+msgid "Voilà déjà une promesse qu’ils pourront vérifier ce soir."
+msgstr "There’s a promise they can check on tonight."
+
+msgctxt "dialogue"
+msgid "J’ai prévu vingt minutes chacun. Comme ça, mon biais de départ s’annule."
+msgstr "I’ve given us twenty minutes each. That cancels out my initial bias."
+
+msgctxt "dialogue"
+msgid "Je défends la gratuité pendant vingt minutes. Puis tu prends la parole…"
+msgstr "I argue for free tuition for twenty minutes. Then you take over…"
+
+msgctxt "dialogue"
+msgid "Pour dire pourquoi ta tribune me plaît."
+msgstr "To explain what I like about your piece."
+
+msgctxt "dialogue"
+msgid "Et après quarante minutes sur la même thèse, qui a-t-on entendu défendre l’autre ?"
+msgstr "After forty minutes on the same side, who have we heard argue the other one?"
+
+msgctxt "dialogue"
+msgid "(J’ai partagé le temps. Ça ne change rien au choix de mon invité.)"
+msgstr "(I split the time. That doesn’t change how I picked my guest.)"
+
+msgctxt "dialogue"
+msgid "(J’avais même surligné la dernière phrase… Qu’est-ce que je dois raconter au chat ?)"
+msgstr "(I even highlighted the last sentence… How much do I owe chat?)"
+
+msgctxt "dialogue"
+msgid "J’ai signé une tribune pour la gratuité des études. Le lendemain, j’avais ton invitation."
+msgstr "I signed an opinion piece calling for free higher education. The next day I got your invitation."
+
+msgctxt "dialogue"
+msgid "Tu crois aux coïncidences, toi ?"
+msgstr "Do you believe in coincidences?"
+
+msgctxt "dialogue"
+msgid "J’aimerais qu’à la fin, personne ne sache ce que je mets dans l’urne."
+msgstr "By the end, I’d like my vote to be a mystery to everyone."
+
+msgctxt "dialogue"
+msgid "Garde ton bulletin. Moi, ce qui m’intrigue, c’est ton carnet d’adresses."
+msgstr "Keep your ballot to yourself. I’m more curious about your address book."
+
+msgctxt "dialogue"
+msgid "Bonsoir le chat ! Pour ce dernier live, j’accueille Jules Goza, maître de conférences et…"
+msgstr "Evening, chat! For our final stream, please welcome Jules Goza, university lecturer and…"
+
+msgctxt "dialogue"
+msgid "Et premier râleur de la soirée, je le crains."
+msgstr "And the first person to complain tonight, I’m afraid."
+
+msgctxt "dialogue"
+msgid "Il a corrigé ma miniature avant même de dire bonjour !"
+msgstr "He corrected my thumbnail before he even said hello!"
+
+msgctxt "dialogue"
+msgid "J’ai juste ajouté un point d’interrogation à « 100 % neutre ». Tu me laisses le défendre ?"
+msgstr "I just added a question mark to “100% neutral”. May I make a case for it?"
+
+msgctxt "dialogue"
+msgid "Tu as tout le direct. Par contre, le titre de la rediff, je le choisis."
+msgstr "You’ve got the whole stream. I get to pick the title for the replay, though."
+
+msgctxt "dialogue"
+msgid "Tiens, tiens… On pourrait presque commencer par là."
+msgstr "Interesting… We could almost start right there."
+
+msgctxt "dialogue"
+msgid "Garantir un temps égal"
+msgstr "Guarantee equal airtime"
+
+msgctxt "dialogue"
+msgid "Expliquer mon invitation"
+msgstr "Explain why I invited him"
+
+msgctxt "dialogue"
+msgid "Garder le vote secret"
+msgstr "Keep the ballot secret"
+
+msgctxt "dialogue"
+msgid "Inviter ma contradictrice"
+msgstr "Give my critic the mic"
+
+msgctxt "dialogue"
+msgid "Fusionner les deux attentes"
+msgstr "Merge the two preferences"
+
+msgctxt "dialogue"
+msgid "S’en tenir à sa déclaration"
+msgstr "Rely on his disclosure"
+
+msgctxt "dialogue"
+msgid "Publier les critères"
+msgstr "Publish the criteria"
+
+msgctxt "dialogue"
+msgid "En faire ma porte-parole"
+msgstr "Let her speak for me"
+
+msgctxt "dialogue"
+msgid "Reconnaître l’asymétrie"
+msgstr "Acknowledge the imbalance"
+
+msgctxt "dialogue"
+msgid "Cacher le score au départ"
+msgstr "Hide the score at first"
+
+msgctxt "dialogue"
+msgid "Compter des avis indépendants"
+msgstr "Count independent views"
+
+msgctxt "dialogue"
+msgid "Garder le clash en boucle"
+msgstr "Loop the clash"
+
+msgctxt "dialogue"
+msgid "Mettre le cours en lien"
+msgstr "Just link the lecture"
+
+msgctxt "dialogue"
+msgid "Garder la limite à l’écran"
+msgstr "Keep the caveat on screen"
+
+msgctxt "dialogue"
+msgid "Contester les deux chiffres"
+msgstr "Challenge both figures"
+
+msgctxt "dialogue"
+msgid "Couper « de plus en plus »"
+msgstr "Cut “increasingly”"
+
+msgctxt "dialogue"
+msgid "Suivre les candidatures"
+msgstr "Track applications"
+
+msgctxt "dialogue"
+msgid "Attribuer l’écart aux jurys"
+msgstr "Put the gap down to panels"
+
+msgctxt "dialogue"
+msgid "Lire les préférences"
+msgstr "Read off preferences"
+
+msgctxt "dialogue"
+msgid "Compter les labos perdants"
+msgstr "Count the losing labs"
+
+msgctxt "dialogue"
+msgid "Distinguer postes et projets"
+msgstr "Separate jobs from projects"
+
+msgctxt "dialogue"
+msgid "Faire valider nos résultats"
+msgstr "Have them approve results"
+
+msgctxt "dialogue"
+msgid "Construire la question"
+msgstr "Design the question together"
+
+msgctxt "dialogue"
+msgid "Suivre le sujet le plus vu"
+msgstr "Follow the most viewed topic"

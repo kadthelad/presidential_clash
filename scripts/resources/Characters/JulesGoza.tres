@@ -1,0 +1,69 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/entities/goza_neutral.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/entities/goza_happy.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/entities/goza_exasperated.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/entities/goza_shocked.png" id="4"]
+
+[sub_resource type="AtlasTexture" id="base_1"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 1920, 983)
+margin = Rect2(0, 97, 0, 97)
+
+[sub_resource type="AtlasTexture" id="base_2"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 1920, 983)
+margin = Rect2(0, 97, 0, 97)
+
+[sub_resource type="AtlasTexture" id="base_3"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 1920, 983)
+margin = Rect2(0, 97, 0, 97)
+
+[sub_resource type="AtlasTexture" id="base_4"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 1920, 983)
+margin = Rect2(0, 97, 0, 97)
+
+[resource]
+animations = [{
+"frames": [{"duration": 1.0, "texture": SubResource("base_1")}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_2")}],
+"loop": 1,
+"name": &"speaking",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_3")}],
+"loop": 1,
+"name": &"argue",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_2")}],
+"loop": 1,
+"name": &"appeal",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_3")}],
+"loop": 1,
+"name": &"smug",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_4")}],
+"loop": 1,
+"name": &"prooven_wrong",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_4")}],
+"loop": 1,
+"name": &"countered",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": SubResource("base_4")}],
+"loop": 1,
+"name": &"shock",
+"speed": 5.0
+}]

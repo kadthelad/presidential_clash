@@ -22,6 +22,7 @@ var show_thanks_in_menu := false
 @onready var chapters: Array[Chapter] = [
 	load("res://scripts/resources/Chapters/Chapitre1.tres"),
 	load("res://scripts/resources/Chapters/Chapitre2.tres"),
+	load("res://scripts/resources/Chapters/Chapitre3.tres"),
 ]
 var current_chapter_index := 0
 var current_chapter: Chapter:

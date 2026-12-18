@@ -134,38 +134,154 @@ func _start_tutorial() -> void:
 
 # === Barre du bas ===
 
+var _language: Button
+var _sound: Button
+var _power: Button
+var _clock: Label
+var _muted := false
+static var _last_volume := 50
+
 func _build_taskbar() -> void:
 	var margin := MarginContainer.new()
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
-	margin.add_theme_constant_override("margin_left", 16)
-	margin.add_theme_constant_override("margin_right", 16)
-	margin.add_theme_constant_override("margin_top", 6)
-	margin.add_theme_constant_override("margin_bottom", 6)
+	for side in ["left", "right"]:
+		margin.add_theme_constant_override("margin_" + side, 16)
+	margin.add_theme_constant_override("margin_top", 5)
+	margin.add_theme_constant_override("margin_bottom", 5)
 	taskbar.add_child(margin)
-
-	var row := UiKit.make_hbox(16)
+	var row := UiKit.make_hbox(14)
 	margin.add_child(row)
 
-	var chapter: Chapter = GameGlobal.current_chapter
-	_subject_label = UiKit.make_label(tr("COMPUTER_SUBJECT") % (chapter.get_subject() if chapter else ""), 17, UiKit.COLOR_ACCENT)
-	_subject_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	_subject_label = UiKit.make_label("", 16, UiKit.COLOR_ACCENT)
 	_subject_label.clip_text = true
 	_subject_label.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
 	_subject_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	row.add_child(_subject_label)
-
-	_folder_label = UiKit.make_label("", 17, UiKit.COLOR_TEXT)
-	_folder_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	row.add_child(_folder_label)
-
-	_credibility_label = UiKit.make_label("", 17, UiKit.COLOR_TEXT)
-	_credibility_label.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	row.add_child(_credibility_label)
-
+	_folder_label = UiKit.make_label("", 16)
+	_credibility_label = UiKit.make_label("", 16)
 	_credibility_bar = UiKit.make_bar(UiKit.COLOR_BLUE)
+	_credibility_bar.custom_minimum_size = Vector2(106, 14)
 	_credibility_bar.max_value = Debat.MAX_CREDIBILITY
-	_credibility_bar.size_flags_vertical = Control.SIZE_SHRINK_CENTER
-	row.add_child(_credibility_bar)
+	for control: Control in [_subject_label, _folder_label, _credibility_label, _credibility_bar]:
+		control.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		row.add_child(control)
+	row.add_child(VSeparator.new())
+
+	var tray := UiKit.make_hbox(5)
+	row.add_child(tray)
+	_power = _tray_button(tray, "Power", _confirm_return)
+	_power.draw.connect(_draw_power)
+	_language = _tray_button(tray, "Language", _switch_language)
+	_language.custom_minimum_size.x = 50
+	var wifi := Control.new()
+	wifi.custom_minimum_size.x = 32
+	wifi.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	wifi.draw.connect(_draw_wifi.bind(wifi))
+	tray.add_child(wifi)
+	_sound = _tray_button(tray, "Sound", _toggle_sound)
+	_sound.draw.connect(_draw_sound)
+	_clock = UiKit.make_label("", 14)
+	_clock.custom_minimum_size.x = 106
+	_clock.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_clock.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	_clock.add_theme_constant_override("line_spacing", 0)
+	tray.add_child(_clock)
+	var timer := Timer.new()
+	timer.wait_time = 1.0
+	timer.timeout.connect(_refresh_clock)
+	taskbar.add_child(timer)
+	timer.start()
+	_refresh_clock()
+	_refresh_tray()
+
+func _tray_button(parent: Control, id: String, action: Callable) -> Button:
+	var button := Button.new()
+	button.name = id
+	button.custom_minimum_size = Vector2(40, 40)
+	button.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
+	button.add_theme_font_override("font", UiKit.body_font())
+	button.add_theme_font_size_override("font_size", 16)
+	button.add_theme_stylebox_override("normal", UiKit.flat(Color(1, 1, 1, 0.07), 12, Color.TRANSPARENT, 0, 0))
+	button.add_theme_stylebox_override("hover", UiKit.flat(Color("48536b"), 12, Color.TRANSPARENT, 0, 0))
+	button.add_theme_stylebox_override("pressed", UiKit.flat(Color("344567"), 12, Color.TRANSPARENT, 0, 0))
+	button.pressed.connect(action)
+	parent.add_child(button)
+	return button
+
+func _draw_power() -> void:
+	var center := _power.size / 2
+	_power.draw_arc(center + Vector2.DOWN, 9, -PI * 0.32, PI * 1.32, 32, Color.WHITE, 2.4, true)
+	_power.draw_line(center + Vector2.UP * 11, center, Color.WHITE, 2.4, true)
+
+func _draw_wifi(icon: Control) -> void:
+	var base := icon.size / 2 + Vector2.DOWN * 8
+	for radius in [7, 12, 17]:
+		icon.draw_arc(base, radius, PI * 1.24, PI * 1.76, 24, Color.WHITE, 2.2, true)
+	icon.draw_circle(base, 2.2, Color.WHITE, true, -1, true)
+
+func _draw_sound() -> void:
+	var c := _sound.size / 2
+	var color := Color("ff847e") if _muted else Color.WHITE
+	var speaker := PackedVector2Array()
+	for point in [Vector2(-11,-4),Vector2(-7,-4),Vector2(-1,-9),Vector2(-1,9),Vector2(-7,4),Vector2(-11,4)]:
+		speaker.append(c + point)
+	_sound.draw_colored_polygon(speaker, color)
+	if _muted:
+		for sign_y in [-1, 1]:
+			_sound.draw_line(c + Vector2(3, 4 * sign_y), c + Vector2(11, -4 * sign_y), color, 2, true)
+	else:
+		for radius in [7, 12]:
+			_sound.draw_arc(c + Vector2.LEFT, radius, -0.78, 0.78, 18, color, 2, true)
+
+func _refresh_clock() -> void:
+	var now := Time.get_datetime_dict_from_system()
+	_clock.text = "%02d : %02d\n%02d / %02d / %04d" % [now.hour, now.minute, now.day, now.month, now.year]
+	if _muted != AudioServer.is_bus_mute(0):
+		_refresh_sound()
+
+func _refresh_tray() -> void:
+	var chapter: Chapter = GameGlobal.current_chapter
+	_subject_label.text = tr("COMPUTER_SUBJECT") % (chapter.get_subject() if chapter else "")
+	_subject_label.tooltip_text = _subject_label.text
+	_language.text = "ENG" if TranslationServer.get_locale().begins_with("en") else "FRA"
+	_language.tooltip_text = tr("TASKBAR_LANGUAGE")
+	_power.tooltip_text = tr("TASKBAR_POWER")
+	_refresh_sound()
+
+func _refresh_sound() -> void:
+	_muted = AudioServer.is_bus_mute(0)
+	_sound.tooltip_text = tr("TASKBAR_UNMUTE") if _muted else tr("TASKBAR_MUTE")
+	_sound.queue_redraw()
+
+func _switch_language() -> void:
+	GameSettings.data["game"]["language"] = "fr" if TranslationServer.get_locale().begins_with("en") else "en"
+	GameSettings.apply_game()
+	_save_tray_settings()
+
+func _toggle_sound() -> void:
+	if AudioServer.is_bus_mute(0):
+		GameSettings.data["sound"]["master"] = _last_volume
+	else:
+		_last_volume = maxi(1, GameSettings.data["sound"]["master"])
+		GameSettings.data["sound"]["master"] = 0
+	GameSettings.apply_sound()
+	_refresh_sound()
+	_save_tray_settings()
+
+func _save_tray_settings() -> void:
+	var window: AppWindow = _app_icons["APP_SETTINGS"].application_instance
+	if is_instance_valid(window):
+		window.app.load_settings(GameSettings.data)
+	if GameSettings.save_settings() != OK:
+		show_toast(tr("SETTINGS_SAVE_ERROR"), UiKit.COLOR_BAD)
+
+func _confirm_return() -> void:
+	if GameGlobal.is_scene_loader_busy or _is_live_popup_open:
+		return
+	var buttons: Array[String] = [tr("RECOVERY_MAIN_MENU"), tr("NEW_GAME_CONFIRM_NO")]
+	var choice: int = await SceneUtils.show_popup(self, tr("TASKBAR_POWER"), tr("TASKBAR_SAVE"), buttons).closed
+	if choice == 0:
+		GameGlobal.save_investigation()
+		GameGlobal.return_to_main_menu()
 
 func _build_toast() -> void:
 	_toast = UiKit.make_panel(Color(0.08, 0.08, 0.1, 0.94), 12, 14.0)
@@ -198,7 +314,7 @@ func _on_music_finished() -> void:
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
-		_subject_label.text = tr("COMPUTER_SUBJECT") % GameGlobal.current_chapter.get_subject()
+		_refresh_tray()
 		_update_credibility_display()
 		_update_folder_label()
 		_toast.hide()
