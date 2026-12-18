@@ -23,10 +23,11 @@ Chaque chapitre se joue en deux temps :
 1. **L'enquête** : sur ton ordinateur, tu cherches des articles et tu tries le vrai du faux.
 2. **Le débat** : tu lances ton live et tu discutes avec ton invité devant ton chat, avec les preuves que tu as gardées.
  
-## Installer et lancer le jeu
+---
+
+# [Télécharger le jeu](https://git.unistra.fr/mordus-inc/vin26-t3-j/-/releases/Presidential_Clash_v1_0_0)
  
-- **Windows** : double-clique sur `VIN26-T3-J.exe`.
-- **Linux** : lance `VIN26-T3-J.x86_64` (si besoin, rends-le exécutable avec `chmod +x VIN26-T3-J.x86_64`).
+
  
 Au menu, choisis **Nouvelle partie** pour commencer, ou **Continuer** pour reprendre où tu t'étais arrêté. Ta partie est **sauvegardée automatiquement**.
  
